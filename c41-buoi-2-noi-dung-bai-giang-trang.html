@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>[Module 3] Buổi 2 - Nội dung bài giảng
+Trang</title>
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:18px;background:#f5f7fb;color:#1e293b;line-height:1.55}
+  .card{background:#fff;border-radius:14px;padding:18px;margin-bottom:14px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+  h1{font-size:1.35rem;margin:0 0 6px} .sub{color:#64748b;font-size:.92rem;margin-bottom:12px}
+  .opt{display:block;width:100%;text-align:left;padding:11px 14px;margin:8px 0;border:1.5px solid #cbd5e1;border-radius:10px;background:#fff;cursor:pointer;font-size:.97rem}
+  .opt:hover{background:#f8fafc} .opt.ok{background:#dcfce7;border-color:#16a34a;color:#14532d;font-weight:600}
+  .opt.bad{background:#fee2e2;border-color:#dc2626;color:#7f1d1d}
+  .exp{display:none;margin-top:8px;padding:10px 12px;background:#f1f5f9;border-radius:8px;font-size:.92rem}
+  .bar{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#0f172a;color:#fff;padding:10px 16px;border-radius:12px;margin-bottom:14px;z-index:5}
+  a.back{color:#93c5fd;text-decoration:none;font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="back" href="./index.html">← Danh sách bài</a>
+  <div id="score">Điểm: 0 / 12</div>
+</div>
+<div class="card">
+  <h1>[Module 3] Buổi 2 - Nội dung bài giảng
+Trang</h1>
+  <div class="sub">Ôn Pretest: 03/01/2027 07:30 PM</div>
+  <ul><li>ATP là nguồn năng lượng trực tiếp duy nhất cho mọi hoạt động của tế bào; 1 phân tử ATP tồn tại rất ngắn và chuyển hóa liên tục thành ADP.</li><li>Giá trị năng lượng khi thiêu đốt trong cơ thể (theo Rubner): Glucid = 4,1 Kcal/g, Protid = 4,1 Kcal/g, Lipid = 9,3 Kcal/g.</li><li>Hiệu suất sử dụng năng lượng của cơ thể khoảng 20%, khoảng 80% hóa năng biến thành nhiệt năng để duy trì thân nhiệt nội môi.</li><li>Tác dụng động lực đặc hiệu (SDA) của thức ăn làm tăng tiêu hao năng lượng: Protid 30%, Lipid 14%, Glucid 6%, hỗn hợp 10%.</li><li>Chuyển hóa cơ sở (CHCS) tăng 10% khi thân nhiệt tăng 1 độ C; tuổi cao làm giảm CHCS; nam cao hơn nữ.</li><li>Điều hòa chuyển hóa năng lượng ở mức tế bào thực hiện qua cơ chế feedback âm tính bởi hàm lượng ADP.</li><li>Bilan năng lượng dương (nhập &gt; xuất) gây béo phì, bilan âm (nhập &lt; xuất) gây gầy sút; điều hòa toàn thân thông qua hệ thần kinh (giao cảm, vùng dưới đồi) và thể dịch (T3, T4, Adrenalin, Insulin, GH...).</li></ul>
+</div>
+<div id="quiz"></div>
+<script>
+const data = [{"q": "Nguồn năng lượng nào sau đây là trực tiếp cung cấp cho mọi hoạt động sống của tế bào cơ thể?", "options": ["Glycogen", "Glucose", "ATP", "Lipid"], "answer": 2, "explain": "Cơ thể chỉ sử dụng được năng lượng dưới dạng ATP, do vậy ATP là nguồn năng lượng trực tiếp cung cấp cho mọi hoạt động của tế bào."}, {"q": "Theo Rubner, giá trị năng lượng khi 1 gram lipid được thiêu đốt hoàn toàn trong cơ thể là bao nhiêu?", "options": ["4,1 calo", "5,1 calo", "9,3 calo", "4,0 calo"], "answer": 2, "explain": "Theo Rubner, 1 gram lipid thiêu đốt trong cơ thể cho 9,3 calo (glucid và protid cho 4,1 calo)."}, {"q": "Tác dụng động lực đặc hiệu (SDA) của chất dinh dưỡng nào làm tiêu hao năng lượng nhiều nhất?", "options": ["Glucid", "Lipid", "Protid", "Vitamin"], "answer": 2, "explain": "Protid làm tiêu hao năng lượng thêm 30% (SDA của protid = 30%), cao nhất trong các chất dinh dưỡng."}, {"q": "Trong điều kiện sinh lý bình thường, khi thân nhiệt tăng lên 1 độ C thì chuyển hóa cơ sở sẽ thay đổi như thế nào?", "options": ["Giảm 10%", "Tăng 10%", "Không đổi", "Tăng 20%"], "answer": 1, "explain": "Sốt hoặc khi thân nhiệt tăng 1 độ C làm chuyển hóa cơ sở tăng 10%."}, {"q": "Yếu tố nào sau đây là cơ chế điều hòa chuyển hóa năng lượng ngay tại mức độ tế bào?", "options": ["Hormon tuyến giáp T3, T4", "Hệ thần kinh giao cảm", "Hàm lượng ADP theo cơ chế feedback", "Vùng dưới đồi"], "answer": 2, "explain": "Nhu cầu năng lượng trong từng tế bào được điều hoà thông qua cơ chế feedback bởi sản phẩm ADP, ADP càng cao tốc độ sinh năng lượng càng tăng."}, {"q": "Hiệu suất sử dụng hóa năng thành các loại công có ích trong cơ thể xấp xỉ bằng:", "options": ["10%", "20%", "50%", "80%"], "answer": 1, "explain": "Khoảng 80% hóa năng sinh ra các loại công được biến thành nhiệt, nghĩa là hiệu suất sử dụng sinh công là khoảng 20%."}, {"q": "Phương pháp đo tiêu hao năng lượng nào có độ chính xác rất cao và được dùng làm phương pháp chuẩn để đánh giá các phương pháp khác?", "options": ["Phương pháp đo gián tiếp qua thông số hô hấp vòng mở", "Phương pháp đo gián tiếp qua thông số hô hấp vòng kín", "Phương pháp đo gián tiếp qua đường tiêu hóa", "Phương pháp đo trực tiếp bằng nhiệt lượng kế"], "answer": 3, "explain": "Phương pháp đo trực tiếp bằng phòng nhiệt lượng kế có độ chính xác rất cao, dùng làm chuẩn nhưng ít dùng do thiết bị cồng kềnh."}, {"q": "Hormon nào sau đây của tuyến trước tuyến yên có tác dụng giảm sử dụng glucose cho mục đích sinh năng lượng và huy động lipid ở mô mỡ?", "options": ["Insulin", "GH (Growth Hormone)", "Glucagon", "Cortisol"], "answer": 1, "explain": "Hormon GH của thùy trước tuyến yên làm giảm sử dụng glucose và huy động năng lượng dự trữ dưới dạng lipid ở các mô mỡ."}, {"q": "Khi bilan năng lượng dương xảy ra, hiện tượng lâm sàng nào sau đây thường xuất hiện ở cơ thể?", "options": ["Giảm trọng lượng nhanh", "Cơ thể gầy sút do thiếu ăn", "Tăng trọng nhanh và béo", "Tiêu hao năng lượng vượt trội năng lượng nạp vào"], "answer": 2, "explain": "Bilan năng lượng dương nghĩa là năng lượng ăn vào lớn hơn năng lượng tiêu hao, khiến cơ thể tăng trọng nhanh và béo."}, {"q": "Bào quan nào trong tế bào là nơi diễn ra quá trình phân giải các chất hóa học trung gian thành CO2 và H2O, đồng thời tổng hợp ATP qua các phản ứng phosphoryl hóa?", "options": ["Bào tương", "Ty lạp thể", "Mạng nội bào tương", "Bộ Golgi"], "answer": 1, "explain": "Tại ty lạp thể, các chất hóa học trung gian phân giải thành CO2 và H2O, phần hóa năng còn lại chuyển thành ATP nhờ phản ứng phosphoryl hóa."}, {"q": "Theo nguyên tắc đo tiêu hao năng lượng gián tiếp qua vòng kín, chất nào được vôi soda trong bình hấp phụ hoàn toàn?", "options": ["Oxy (O2)", "Nitơ (N2)", "CO2 và hơi nước", "Glucose"], "answer": 2, "explain": "Ở phương pháp vòng kín, người đo hít oxy nguyên chất, khí CO2 và hơi nước thở ra được vôi soda trong bình hấp phụ hết."}, {"q": "Yếu tố nào làm giảm mức chuyển hóa cơ sở (CHCS) của cơ thể?", "options": ["Tuổi cao", "Trạng thái lo lắng, căng thẳng", "Sốt", "Nửa sau chu kỳ kinh nguyệt ở phụ nữ"], "answer": 0, "explain": "Tuổi càng cao thì CHCS càng giảm; trong khi sốt, lo lắng, căng thẳng hay nửa sau chu kỳ kinh nguyệt làm tăng CHCS."}];
+let score = 0;
+const root = document.getElementById('quiz');
+data.forEach((item, idx) => {
+  const card = document.createElement('div');
+  card.className = 'card';
+  card.innerHTML = `<div><b>Câu ${idx+1}:</b> ${item.q}</div>`;
+  const exp = document.createElement('div');
+  exp.className = 'exp';
+  exp.textContent = 'Giải thích: ' + item.explain;
+  let answered = false;
+  item.options.forEach((opt, oi) => {
+    const btn = document.createElement('button');
+    btn.className = 'opt';
+    btn.textContent = String.fromCharCode(65 + oi) + '. ' + opt;
+    btn.onclick = () => {
+      if (answered) return;
+      answered = true;
+      const btns = card.querySelectorAll('.opt');
+      if (oi === item.answer) {
+        btn.classList.add('ok');
+        score++;
+        document.getElementById('score').textContent = `Điểm: ${score} / ${data.length}`;
+      } else {
+        btn.classList.add('bad');
+        btns[item.answer].classList.add('ok');
+      }
+      exp.style.display = 'block';
+    };
+    card.appendChild(btn);
+  });
+  card.appendChild(exp);
+  root.appendChild(card);
+});
+</script>
+</body>
+</html>
