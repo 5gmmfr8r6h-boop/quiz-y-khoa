@@ -6,65 +6,256 @@
 <title>[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng
 Trang</title>
 <style>
-  body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:18px;background:#f5f7fb;color:#1e293b;line-height:1.55}
-  .card{background:#fff;border-radius:14px;padding:18px;margin-bottom:14px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-  h1{font-size:1.3rem;margin:0 0 6px} .sub{color:#64748b;font-size:.92rem;margin-bottom:12px}
-  .opt{display:block;width:100%;text-align:left;padding:11px 14px;margin:8px 0;border:1.5px solid #cbd5e1;border-radius:10px;background:#fff;cursor:pointer;font-size:.97rem}
-  .opt:hover{background:#f8fafc} .opt.ok{background:#dcfce7;border-color:#16a34a;color:#14532d;font-weight:600}
+  body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;max-width:800px;margin:0 auto;padding:14px;background:#f1f5f9;color:#0f172a;line-height:1.55}
+  .bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;position:sticky;top:0;background:#0f172a;color:#fff;padding:10px 14px;border-radius:12px;margin-bottom:12px;z-index:10;font-size:.88rem;gap:8px}
+  a.back{color:#93c5fd;text-decoration:none;white-space:nowrap}
+  .timer{background:#dc2626;color:#fff;padding:3px 9px;border-radius:99px;font-weight:700}
+  .card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+  .banner{background:#ecfdf5;border:1.5px solid #10b981;color:#065f46;border-radius:12px;padding:12px 16px;margin-bottom:12px;font-weight:600}
+  h1{font-size:1.25rem;margin:0 0 4px} h3{margin:0 0 10px;font-size:1.05rem}
+  .sub{color:#64748b;font-size:.88rem}
+  .tabs,.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+  .tbtn{border:1.5px solid #cbd5e1;background:#fff;color:#0f172a;padding:7px 12px;border-radius:9px;cursor:pointer;font-size:.86rem;font-weight:600}
+  .tbtn.active{background:#0f172a;color:#fff;border-color:#0f172a}
+  .tbtn.exam{background:#eff6ff;border-color:#2563eb;color:#1d4ed8}
+  .tbtn.submit{background:#16a34a;border-color:#16a34a;color:#fff}
+  select.tbtn{font-weight:500;max-width:100%}
+  .opt{display:block;width:100%;text-align:left;padding:10px 13px;margin:7px 0;border:1.5px solid #cbd5e1;border-radius:10px;background:#fff;cursor:pointer;font-size:.95rem}
+  .opt:hover{background:#f8fafc}
+  .opt.sel{background:#dbeafe;border-color:#2563eb;color:#1e3a8a;font-weight:600}
+  .opt.ok{background:#dcfce7;border-color:#16a34a;color:#14532d;font-weight:600}
   .opt.bad{background:#fee2e2;border-color:#dc2626;color:#7f1d1d}
-  .exp{display:none;margin-top:8px;padding:10px 12px;background:#f1f5f9;border-radius:8px;font-size:.92rem}
-  .bar{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#0f172a;color:#fff;padding:10px 16px;border-radius:12px;margin-bottom:14px;z-index:5;font-size:.92rem}
-  a.back{color:#93c5fd;text-decoration:none}
+  .exp{display:none;margin-top:8px;padding:10px 12px;background:#f8fafc;border-left:3px solid #2563eb;border-radius:6px;font-size:.9rem}
+  .tag{display:inline-block;font-size:.76rem;background:#e2e8f0;color:#334155;padding:2px 8px;border-radius:99px;margin-bottom:6px}
+  .tbl-wrap{overflow-x:auto} table{width:100%;border-collapse:collapse;font-size:.88rem}
+  th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left;vertical-align:top} th{background:#e2e8f0}
+  .hide{display:none}
 </style>
 </head>
 <body>
 <div class="bar">
-  <a class="back" href="./index.html">← Danh sách bài</a>
-  <div id="score">Đúng: 0 / 35 (Đã làm: 0)</div>
+  <a class="back" href="./index.html">← Kho Quiz</a>
+  <div id="timerBadge" class="timer hide">⏱️ 08:00</div>
+  <div id="score">Đúng: 0/35 · Thuộc: 0/35</div>
 </div>
 <div class="card">
   <h1>[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng
 Trang</h1>
-  <div class="sub">Ôn Pretest: 02/01/2027 07:30 PM · 35 câu trọng tâm</div>
-  <ul><li>Độc lực của vi sinh vật được đo bằng các đơn vị MLD và LD50; số lượng vi sinh vật gây bệnh tỷ lệ nghịch với độc lực.</li><li>Nhiễm khuẩn bệnh viện (NKBV) là nhiễm khuẩn xảy ra trong quá trình người bệnh được chăm sóc, điều trị tại cơ sở khám chữa bệnh, loại trừ các bệnh đang có hoặc đang ủ bệnh khi vào viện.</li><li>Tỷ lệ tiêm chủng đạt trên 80% đối tượng chưa có miễn dịch mới có khả năng ngăn ngừa được dịch; vaccine sống giảm độc lực KHÔNG được tiêm cho phụ nữ mang thai hoặc người suy giảm miễn dịch.</li><li>Bảo quản vaccine trong cộng đồng cần duy trì nhiệt độ từ 2°C đến 8°C; vaccine sống bị phá hủy bởi nhiệt độ và ánh sáng, trong khi giải độc tố bị phá hủy nhanh bởi đông lạnh.</li><li>Staphylococcus aureus là cầu khuẩn Gram dương, tụ thành đám như chùm nho, quan trọng nhất có enzym coagulase và catalase phân hủy H2O2 giúp phân biệt với các cầu khuẩn Gram dương khác.</li><li>MRSA (S. aureus đề kháng methicillin) là căn nguyên chủ yếu gây nhiễm trùng bệnh viện, đa đề kháng kháng sinh nhưng còn nhạy cảm với vancomycin.</li><li>Streptococcus pyogenes (liên cầu nhóm A) gây tan máu hoàn toàn (type β), sinh kháng nguyên protein M đặc hiệu type và nhạy cảm với bacitracin.</li><li>Huyết thanh miễn dịch có nguồn gốc động vật có ưu điểm rẻ nhưng tỷ lệ phản ứng cao, tuyệt đối không tiêm tĩnh mạch huyết thanh nguồn gốc động vật.</li></ul>
+  <div class="sub">Ôn Pretest: 02/01/2027 07:30 PM · 35 câu</div>
 </div>
-<div id="quiz"></div>
+<div class="tabs">
+  <button class="tbtn active" id="tabQuiz" onclick="switchTab('quiz')">📝 Làm Quiz</button>
+  <button class="tbtn" id="tabStudy" onclick="switchTab('study')">📊 Trọng tâm & Bảng so sánh</button>
+</div>
+<div id="studyPane" class="hide">
+  <div class="card"><h3>🔑 Trọng tâm dễ ra thi</h3><ul><li>Định nghĩa nhiễm trùng: Tình trạng vi sinh vật gây bệnh xâm nhập và nhân lên trong mô cơ thể dẫn tới xuất hiện hoặc không xuất hiện bệnh nhiễm trùng.</li><li>Đơn vị đo độc lực vi sinh vật: Sử dụng hai đơn vị chuẩn là MLD và LD50.</li><li>Phân loại hình thái nhiễm trùng: Gồm bệnh nhiễm trùng (cấp tính, mạn tính), nhiễm trùng thể ẩn, nhiễm trùng tiềm tàng, và nhiễm trùng chậm.</li><li>Tỷ lệ tiêm chủng cộng đồng: Phải đạt trên 80% đối tượng chưa có miễn dịch mới có khả năng ngăn ngừa dịch; từ 50-80% chỉ giảm bớt nguy cơ; dưới 50% dịch vẫn có thể xảy ra.</li><li>Bảo quản vaccine: Nói chung cần bảo quản nơi khô, tối, lạnh. Trong cộng đồng cần duy trì nhiệt độ từ 2°C đến 8°C. Đông lạnh làm hỏng nhanh vaccine giải độc tố.</li><li>Đặc điểm Tụ cầu vàng (S. aureus): Cầu khuẩn Gram dương, đường kính 0,8 - 1 µm, xếp thành đám như chùm nho, không di động, không sinh nha bào, không có vỏ, sinh enzym catalase giúp phân hủy H2O2.</li><li>Phân loại Liên cầu theo Brown (1919): Dựa vào tính chất tan máu trên môi trường thạch máu gồm tan máu type alpha, beta và gamma.</li><li>Nguyên tắc dùng Huyết thanh miễn dịch: Tuyệt đối không tiêm tĩnh mạch những huyết thanh có nguồn gốc động vật; cần thử phản ứng thoát mẫn (Besredka) trước khi tiêm.</li></ul></div>
+  <div class="card"><h3>📊 Bảng so sánh các khái niệm/đối tượng dễ nhầm trong bài</h3><div class="tbl-wrap"><table><thead><tr><th>Tiêu chí</th><th>Nội độc tố (Endotoxin)</th><th>Ngoại độc tố (Exotoxin)</th><th>Giải độc tố (Toxoid)</th></tr></thead><tbody><tr><td>Bản chất hóa học</td><td>Lipopolysaccharid (gắn liền với vách vi khuẩn Gram âm)</td><td>Protein</td><td>Protein ngoại độc tố đã được xử lý mất độc tính</td></tr><tr><td>Tính kháng nguyên</td><td>Yếu</td><td>Mạnh</td><td>Vẫn giữ tính kháng nguyên mạnh</td></tr><tr><td>Độ bền với nhiệt</td><td>Bền vững với nhiệt</td><td>Không bền vững với nhiệt</td><td>Không còn độc tính nhưng giữ tính kháng nguyên</td></tr><tr><td>Khả năng tạo giải độc tố</td><td>Không biến thành giải độc tố dưới tác dụng của formol</td><td>Có thể biến thành giải độc tố bằng formol ở 40°C</td><td>Chính là giải độc tố dùng làm vaccine phòng bệnh (bạch hầu, uốn ván)</td></tr></tbody></table></div></div>
+</div>
+<div id="quizPane">
+  <div class="tools">
+    <button class="tbtn exam" id="examBtn" onclick="startExam8Min()">⏱️ Thi thử 8 phút (12 câu)</button>
+    <button class="tbtn submit hide" id="submitExamBtn" onclick="submitExam()">✅ Nộp bài ngay</button>
+    <button class="tbtn" onclick="shuffleQuestions()">🔀 Xáo câu</button>
+    <button class="tbtn" onclick="retryWrong()">🔁 Làm lại câu sai (<span id="wrongCnt">0</span>)</button>
+    <button class="tbtn" onclick="resetAll()">↺ Làm lại tất cả</button>
+    <select class="tbtn hide" id="topicFilter" onchange="applyFilter()"></select>
+  </div>
+  <div id="examResult" class="banner hide"></div>
+  <div id="quiz"></div>
+</div>
 <script>
-const data = [{"q": "Theo bài giảng, đơn vị nào được dùng để đo độc lực của vi sinh vật?", "options": ["MLD và LD50", "MIC và MBC", "ID50 và TCID50", "PFU và CFU"], "answer": 0, "explain": "Để đo độc lực của vi sinh vật, bài giảng nêu rõ người ta dùng đơn vị MLD và LD50."}, {"q": "Hình thái nhiễm trùng nào sau đây có đặc điểm vi sinh vật xâm nhập, không kích thích cơ quan nhận cảm, không gây rối loạn cơ chế điều hòa thần kinh và có thể gây bệnh khi sức đề kháng giảm?", "options": ["Nhiễm trùng cấp tính", "Nhiễm trùng thể ẩn", "Nhiễm trùng tiềm tàng", "Nhiễm trùng chậm"], "answer": 2, "explain": "Nhiễm trùng tiềm tàng là tình trạng vi sinh vật tồn tại ở một cơ quan, không kích thích cơ quan nhận cảm và sẽ gây bệnh khi sức đề kháng giảm."}, {"q": "Phát biểu nào sau đây KHÔNG đúng về mối quan hệ giữa số lượng vi sinh vật và độc lực trong việc gây bệnh?", "options": ["Số lượng vi sinh vật tỷ lệ nghịch với độc lực", "Vi sinh vật có độc lực cao chỉ cần số lượng ít", "Vi sinh vật có độc lực thấp phải cần số lượng lớn hơn", "Số lượng vi sinh vật quá ít vẫn có thể dễ dàng gây bệnh"], "answer": 3, "explain": "Bài giảng nêu rõ nếu số lượng vi sinh vật quá ít sẽ bị cơ thể tiêu diệt, không gây được bệnh."}, {"q": "Đặc điểm nào sau đây KHÔNG phải là đối tượng có nguy cơ cao bị nhiễm khuẩn bệnh viện?", "options": ["Bệnh nhân chịu nhiều thủ thuật xâm lấn", "Bệnh nhân phải dùng các thuốc giảm miễn dịch", "Người khỏe mạnh hoàn toàn đến khám sức khỏe định kỳ", "Trẻ em bị suy dinh dưỡng"], "answer": 2, "explain": "NKBV thường gặp ở người suy giảm đề kháng, thủ thuật xâm lấn, suy dinh dưỡng... chứ không phải người khỏe mạnh đi khám định kỳ."}, {"q": "Loại vi khuẩn nào sau đây được bài giảng nêu là đa đề kháng với kháng sinh và có khả năng lây chéo trong bệnh viện?", "options": ["Streptococcus pyogenes", "Acinetobacter baumannii", "Legionella", "Vi khuẩn bạch hầu"], "answer": 1, "explain": "Acinetobacter baumannii là vi khuẩn đa đề kháng với kháng sinh và có khả năng lây chéo trong bệnh viện theo nội dung bài giảng."}, {"q": "Dạng lâm sàng nào của nhiễm khuẩn bệnh viện được đánh giá là nguy hiểm nhất ở hệ hô hấp?", "options": ["Viêm mũi họng", "Viêm phổi", "Viêm amydal", "Viêm xoang"], "answer": 1, "explain": "Bài giảng nêu rõ: trong nhiễm khuẩn bệnh viện ở hệ hô hấp nguy hiểm nhất là viêm phổi."}, {"q": "Biện pháp nào được bài giảng nhấn mạnh là rất quan trọng để ngăn ngừa lây lan vi sinh vật từ bệnh nhân này sang bệnh nhân khác qua tay nhân viên y tế?", "options": ["Đeo khẩu trang y tế", "Rửa tay", "Mang găng tay vô trùng", "Mặc áo choàng"], "answer": 1, "explain": "Bài giảng nêu rửa tay là biện pháp rất quan trọng ngăn ngừa lây lan vi sinh vật qua tay bác sĩ, điều dưỡng."}, {"q": "Kháng nguyên ngoại độc tố của vi khuẩn nào sau đây có bản chất là protein, có tính kháng nguyên mạnh và được xử lý bằng formol ở 40°C để làm giải độc tố sản xuất vaccine?", "options": ["Tụ cầu vàng", "Trực khuẩn mủ xanh", "Bạch hầu, uốn ván", "Acinetobacter baumannii"], "answer": 2, "explain": "Các vaccine phòng bệnh bạch hầu, uốn ván đều là những giải độc tố sản xuất từ ngoại độc tố."}, {"q": "Bản chất hóa học của kháng nguyên vỏ phế cầu hoặc E. coli là gì?", "options": ["Protein", "Polysaccharid đặc hiệu type", "Lipid A", "Glycoprotein"], "answer": 1, "explain": "Kháng nguyên vỏ của phế cầu, E. coli có bản chất là polysaccharid đặc hiệu type."}, {"q": "Ở virus cúm, kháng nguyên ribonucleoprotein là kháng nguyên đặc hiệu gì?", "options": ["Đặc hiệu type", "Đặc hiệu nhóm", "Đặc hiệu loài", "Đặc hiệu cá thể"], "answer": 0, "explain": "Ở virus cúm, ribonucleoprotein là kháng nguyên đặc hiệu type theo nội dung bài giảng."}, {"q": "Để ngăn ngừa được dịch bệnh trong cộng đồng, phạm vi và tỷ lệ tiêm chủng tối thiểu cần đạt bao nhiêu đối tượng chưa có miễn dịch?", "options": ["Dưới 50%", "Từ 50% đến 80%", "Trên 80%", "Đạt đúng 100%"], "answer": 2, "explain": "Tiêm chủng phải đạt trên 80% đối tượng chưa có miễn dịch mới có khả năng ngăn ngừa được dịch."}, {"q": "Đối tượng nào sau đây NGOẠI TRỪ, không được tiêm chủng vaccine sống giảm độc lực?", "options": ["Trẻ em đủ 2 tháng tuổi khỏe mạnh", "Phụ nữ đang mang thai", "Người bị thiếu hụt miễn dịch", "Người đang dùng thuốc ức chế miễn dịch"], "answer": 0, "explain": "Trẻ em khỏe mạnh là đối tượng chỉ định tiêm chủng, trong khi phụ nữ có thai và người suy giảm miễn dịch chống chỉ định với vaccine sống giảm độc lực."}, {"q": "Nhiệt độ bảo quản vaccine trong quá trình sử dụng ở cộng đồng theo bài giảng là bao nhiêu?", "options": ["Từ -20°C đến -10°C", "Từ 2°C đến 8°C", "Từ 15°C đến 25°C", "Từ 37°C trở lên"], "answer": 1, "explain": "Trong quá trình sử dụng ở cộng đồng, vaccine cần được bảo quản ở nhiệt độ từ 2°C đến 8°C."}, {"q": "Loại vaccine nào được sản xuất từ ngoại độc tố của vi khuẩn bằng cách làm mất tính độc nhưng vẫn giữ được tính kháng nguyên?", "options": ["Vaccine chết", "Vaccine sống giảm độc lực", "Vaccine giải độc tố", "Vaccine tái tổ hợp"], "answer": 2, "explain": "Vaccine giải độc tố được sản xuất từ ngoại độc tố bằng cách làm mất tính độc nhưng giữ tính kháng nguyên."}, {"q": "Theo lịch tiêm chủng mở rộng, vaccine BCG phòng lao được tiêm cho trẻ vào thời điểm nào với liều lượng và đường tiêm chuẩn là gì?", "options": ["Sơ sinh, 0.1 ml, trong da", "2 tháng tuổi, 0.5 ml, tiêm bắp", "9 tháng tuổi, 0.5 ml, dưới da", "18 tháng tuổi, 0.5 ml, tiêm bắp"], "answer": 0, "explain": "Vaccine BCG tiêm sơ sinh hoặc bất kỳ lúc nào, liều 0.1 ml, tiêm trong da ở cánh tay trái."}, {"q": "Theo lịch tiêm chủng mở rộng, vaccine phòng bệnh sởi mũi đầu tiên được tiêm cho trẻ khi đủ mấy tháng tuổi?", "options": ["2 tháng tuổi", "4 tháng tuổi", "9 tháng tuổi", "18 tháng tuổi"], "answer": 2, "explain": "Theo bảng tiêm chủng mở rộng, trẻ đủ 9 tháng tuổi được tiêm vaccine sởi (0.5 ml, dưới da)."}, {"q": "Thành phần kháng nguyên globulin miễn dịch chủ yếu có trong huyết thanh miễn dịch nguồn gốc từ người là gì?", "options": ["IgA", "IgE", "IgM", "IgG"], "answer": 3, "explain": "Huyết thanh miễn dịch nguồn gốc từ người là chế phẩm globulin miễn dịch chủ yếu là globulin (IgG)."}, {"q": "Phát biểu nào sau đây là ĐÚNG khi nói về đường đưa huyết thanh miễn dịch vào cơ thể?", "options": ["Tuyệt đối không tiêm tĩnh mạch huyết thanh nguồn gốc động vật", "Có thể tiêm tĩnh mạch thoải mái mọi loại huyết thanh động vật", "Chỉ được dùng đường uống", "Được tiêm qua đường trong da với thể tích lớn"], "answer": 0, "explain": "Bài giảng nhấn mạnh tuyệt đối không tiêm tĩnh mạch những huyết thanh có nguồn gốc động vật."}, {"q": "Phản ứng nguy hiểm nhất khi tiêm huyết thanh miễn dịch có thể dẫn đến tử vong là gì?", "options": ["Sốt nhẹ và mẩn đỏ tại chỗ", "Sốc phản vệ", "Đau khớp nhẹ", "Rét run thoáng qua"], "answer": 1, "explain": "Sốc phản vệ là phản ứng nguy hiểm nhất khi tiêm huyết thanh, người bệnh có thể tử vong."}, {"q": "Staphylococcus aureus dưới kính hiển vi có hình thái và đặc điểm bắt màu nào sau đây?", "options": ["Trực khuẩn Gram âm, đứng thành chuỗi", "Cầu khuẩn Gram dương, xếp thành chùm nho", "Song cầu Gram âm hình hạt cà phê", "Xoắn khuẩn di động mạnh"], "answer": 1, "explain": "S. aureus là cầu khuẩn Gram dương, đường kính 0.8-1 µm, thường đứng thành từng đám như chùm nho."}, {"q": "Tính chất sinh hóa nào giúp phân biệt tụ cầu vàng (Staphylococcus) với các cầu khuẩn Gram dương khác?", "options": ["Sinh nha bào", "Có enzym catalase phân hủy H2O2", "Di động mạnh", "Không phát triển được ở nồng độ muối 10%"], "answer": 1, "explain": "Catalase phân hủy hydrogen peroxide thành nước và oxy giúp phân biệt tụ cầu với các cầu khuẩn Gram dương khác."}, {"q": "Kháng nguyên nào của Staphylococcus aureus có tác dụng gắn kết với globulin miễn dịch và có ở tất cả các chủng tụ cầu vàng?", "options": ["Protein A", "Acid teichoic", "Kháng nguyên vỏ polysaccharid", "Kháng nguyên M"], "answer": 0, "explain": "Protein A có ở tất cả các chủng S. aureus theo nội dung bài giảng."}, {"q": "Căn nguyên chủ yếu gây nhiễm trùng bệnh viện do Staphylococcus aureus kháng thuốc được ký hiệu là gì?", "options": ["VRSA", "MRSA", "VRE", "ESBL"], "answer": 1, "explain": "Căn nguyên chủ yếu gây nhiễm trùng bệnh viện là S. aureus đề kháng methicillin (MRSA)."}, {"q": "Khi chẩn đoán vi sinh vật đối với Staphylococcus aureus gây bệnh, tiêu chuẩn quan trọng nhất dựa vào sự có mặt của các enzym nào?", "options": ["Coagulase và enzym chuyển hóa đường manit", "Catalase và oxidase", "Urease và gelatinase", "DNase và lecithinase"], "answer": 0, "explain": "Tiêu chuẩn chẩn đoán S. aureus gây bệnh quan trọng nhất là có enzym coagulase và enzym chuyển hóa đường manit."}, {"q": "Kháng sinh nào sau đây được bài giảng nêu là còn nhạy cảm đối với các chủng Staphylococcus aureus kháng methicillin (MRSA)?", "options": ["Penicillin", "Methicillin", "Vancomycin", "Oxacillin"], "answer": 2, "explain": "MRSA đề kháng với hầu hết kháng sinh thường dùng nhưng còn nhạy cảm với vancomycin."}, {"q": "Liên cầu nhóm A (Streptococcus pyogenes) gây hiện tượng tan máu nào trên môi trường thạch máu 5%?", "options": ["Tan máu hoàn toàn (type beta)", "Tan máu không hoàn toàn (type alpha)", "Không tan máu (type gamma)", "Tan máu kép"], "answer": 0, "explain": "S. pyogenes trên môi trường thạch máu tạo khuẩn lạc tan máu type beta (tan máu hoàn toàn)."}, {"q": "Dựa vào thành phần nào của vách tế bào vi khuẩn, Lancefield đã chia liên cầu thành 18 nhóm huyết thanh từ A đến H và K đến T?", "options": ["Kháng nguyên protein M", "Kháng nguyên polysaccharid C", "Kháng nguyên vỏ peptid", "Kháng nguyên lông H"], "answer": 1, "explain": "Năm 1930, Lancefield dựa vào kháng nguyên polysaccharid C của vách tế bào để chia liên cầu thành 18 nhóm."}, {"q": "Đặc điểm sinh hóa nào sau đây là của Streptococcus pyogenes?", "options": ["Có enzym catalase dương tính", "Nhạy cảm với bacitracin", "Sinh nha bào chịu nhiệt", "Kháng hoàn toàn với bacitracin"], "answer": 1, "explain": "S. pyogenes không có enzym catalase và nhạy cảm với bacitracin."}, {"q": "Trong ngộ độc thức ăn do tụ cầu vàng, thời gian ủ bệnh và triệu chứng điển hình là gì?", "options": ["Ủ bệnh dài 2-5 ngày, sốt cao và táo bón", "Ủ bệnh ngắn từ 2 đến 6 giờ, nôn và đi ngoài nhiều lần phân toàn nước, không sốt", "Ủ bệnh 1 tuần, liệt cơ toàn thân", "Ủ bệnh 24 giờ, vàng da vàng mắt rõ"], "answer": 1, "explain": "Nhiễm độc thức ăn do tụ cầu có thời gian ủ bệnh ngắn từ 2-6 giờ, nôn và tiêu chảy phân toàn nước, không sốt."}, {"q": "Bệnh nhân nam 40 tuổi bị vết thương phần mềm sâu do tai nạn giao thông, chưa từng tiêm chủng uốn ván trước đây. Ngoài xử trí vết thương, chỉ định huyết thanh miễn dịch nào là phù hợp nhất theo bài giảng?", "options": ["Huyết thanh kháng uốn ván", "Huyết thanh kháng bạch hầu", "Huyết thanh kháng dại", "Huyết thanh kháng viêm gan B"], "answer": 0, "explain": "Chỉ định phòng bệnh uốn ván bằng huyết thanh khi bị thương mà chưa tiêm chủng uốn ván."}, {"q": "Trẻ sơ sinh bị nhiễm trùng da do Staphylococcus aureus có thể gây nên hội chứng lâm sàng đặc trưng nào được mô tả trong bài giảng?", "options": ["Hội chứng màng não mủ", "Hội chứng da phồng rộp (Scalded skin syndrome)", "Hội chứng lỵ cấp", "Hội chứng suy hô hấp cấp tiến triển (ARDS)"], "answer": 1, "explain": "Nhiễm trùng ngoài da do S. aureus có thể gây nên hội chứng phỏng rộp và chốc lở da ở trẻ sơ sinh (Scalded skin syndrome)."}, {"q": "Một bệnh nhân nữ đến cơ sở y tế sau khi bị chó lạ cắn ở vùng gần thần kinh trung ương, vết thương nặng. Ngoài vaccine dại, chỉ định huyết thanh miễn dịch nào cần được đặt ra ngay?", "options": ["Huyết thanh kháng dại", "Huyết thanh kháng uốn ván", "Huyết thanh kháng bạch hầu", "Gammaglobulin bình thường đa hóa trị"], "answer": 0, "explain": "Chỉ định phòng bệnh dại bằng huyết thanh khi bị chó cắn, vết thương nặng, gần thần kinh trung ương."}, {"q": "Trẻ sơ sinh có mẹ bị nhiễm HBV với HBeAg dương tính cần được phòng ngừa nguy cơ nhiễm bằng chế phẩm nào theo bảng chỉ định huyết thanh miễn dịch?", "options": ["Huyết thanh kháng viêm gan B", "Huyết thanh kháng viêm gan A", "Huyết thanh kháng uốn ván", "Gammaglobulin bình thường"], "answer": 0, "explain": "Phòng nguy cơ nhiễm ở trẻ sơ sinh có mẹ bị nhiễm HBV với HBeAg (+) bằng huyết thanh phòng bệnh viêm gan B."}, {"q": "Một phụ nữ mang thai lần đầu đến khám thai và chưa từng có lịch sử tiêm chủng uốn ván trước đó. Theo thông tư hướng dẫn trong bài, lịch tiêm vaccine uốn ván giải độc tố lần 2 được quy định như thế nào?", "options": ["Cách lần 1 ít nhất 1 tháng", "Cách lần 1 ít nhất 6 tháng", "Cách lần 1 ít nhất 1 năm", "Tiêm ngay ngày hôm sau"], "answer": 0, "explain": "Lịch tiêm uốn ván cho người chưa tiêm lần nào: Lần 1 khi có thai lần đầu, lần 2 cách lần 1 ít nhất 1 tháng."}, {"q": "Yếu tố độc lực nào của Staphylococcus aureus có bản chất là protein, hoạt động như prothrombin làm chuyển fibrinogen thành fibrin, gây đông huyết tương và tạo cục máu trong tĩnh mạch?", "options": ["Coagulase", "Hyaluronidase", "Fibrinolysin", "Penicillinase"], "answer": 0, "explain": "Coagulase bản chất là protein, hoạt động như prothrombin làm fibrinogen thành fibrin, làm đông huyết tương."}];
+const rawData = [{"q": "Nội dung nào sau đây định nghĩa chính xác nhất về nhiễm trùng?", "options": ["Tình trạng vi sinh vật gây bệnh xâm nhập và nhân lên trong mô của cơ thể dẫn tới xuất hiện hoặc không xuất hiện bệnh nhiễm trùng.", "Sự tăng sinh của các vi sinh vật dẫn tới phản ứng toàn thân, thông thường biểu hiện là một hội chứng nhiễm khuẩn, nhiễm độc.", "Sự xâm nhập của vi sinh vật vào cơ thể nhưng không gây bất kỳ thay đổi sinh lý bệnh nào.", "Tình trạng vi sinh vật ngoại lai bám trên da và niêm mạc mà không xâm nhập vào mô."], "answer": 0, "explain": "Đúng: Theo mục 1.1, nhiễm trùng là tình trạng vi sinh vật gây bệnh xâm nhập và nhân lên trong mô cơ thể dẫn tới xuất hiện hoặc không xuất hiện bệnh nhiễm trùng. Sai: Các phương án còn lại mô tả chưa đúng hoặc nhầm lẫn với khái niệm nhiễm khuẩn bệnh viện.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Để đo độc lực của vi sinh vật, người ta sử dụng các đơn vị nào sau đây?", "options": ["ID50 và TCID50", "MLD và LD50", "CFU và MIC", "PFU và MBC"], "answer": 1, "explain": "Đúng: Bài giảng nêu rõ để đo độc lực của vi sinh vật, người ta dùng đơn vị MLD và LD50. Sai: Các đơn vị khác dùng để định lượng vi sinh vật hoặc đo nồng độ ức chế kháng sinh chứ không phải đo độc lực trong bài.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Hình thái nhiễm trùng nào được định nghĩa là vi sinh vật xâm nhập, trực tiếp tác động lên cơ quan nhận cảm, cơ thể có khả năng thích ứng, không có triệu chứng lâm sàng nhưng có thay đổi về công thức máu và miễn dịch?", "options": ["Bệnh nhiễm trùng mạn tính", "Nhiễm trùng tiềm tàng", "Nhiễm trùng thể ẩn", "Nhiễm trùng chậm"], "answer": 2, "explain": "Đúng: Nhiễm trùng thể ẩn là trường hợp vi sinh vật tác động lên cơ quan nhận cảm nhưng cơ thể thích ứng, thay đổi máu và miễn dịch nhưng không có triệu chứng lâm sàng. Sai: Tiềm tàng không kích thích cơ quan nhận cảm; chậm có thời gian ủ bệnh rất dài (phong, HIV); cấp/mạn tính có triệu chứng lâm sàng rõ.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Phát biểu nào sau đây đúng khi nói về mối quan hệ giữa độc lực và số lượng vi sinh vật gây bệnh?", "options": ["Số lượng vi sinh vật tỷ lệ thuận với độc lực.", "Số lượng vi sinh vật tỷ lệ nghịch với độc lực.", "Số lượng vi sinh vật không phụ thuộc vào độc lực.", "Vi sinh vật độc lực cao đòi hỏi số lượng lớn mới gây được bệnh."], "answer": 1, "explain": "Đúng: Số lượng vi sinh vật tỷ lệ nghịch với độc lực (độc lực cao chỉ cần số lượng ít, độc lực thấp cần số lượng lớn). Sai: Các phương án tỷ lệ thuận hoặc không phụ thuộc là sai lệch với lý thuyết.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Yếu tố nào sau đây KHÔNG phải là enzym ngoại bào của vi sinh vật được nhắc đến trong bài?", "options": ["Hyaluronidase", "Coagulase", "Catalase", "Fibrinolysin (Streptokinase)"], "answer": 2, "explain": "Đúng: Trong bài, các enzym ngoại bào gồm Hyaluronidase, Coagulase và Fibrinolysin. Catalase là enzym nội bào của tụ cầu vàng giúp phân hủy H2O2. Sai: 3 đáp án còn lại đều nằm trong mục enzym ngoại bào.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Tỷ lệ tiêm chủng tối thiểu trong cộng đồng để có khả năng ngăn ngừa được dịch bệnh là bao nhiêu?", "options": ["Dưới 50%", "Từ 50% đến 80%", "Trên 80%", "Đạt 100%"], "answer": 2, "explain": "Đúng: Tiêm chủng phải đạt trên 80% đối tượng chưa có miễn dịch mới có khả năng ngăn ngừa được dịch. Sai: Dưới 50% dịch vẫn xảy ra, từ 50-80% chỉ giảm bớt nguy cơ.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Loại vaccine nào được sản xuất bằng cách làm mất tính độc của ngoại độc tố nhưng vẫn giữ được tính kháng nguyên bằng formol ở 40°C?", "options": ["Vaccine chết (bất hoạt)", "Vaccine sống giảm độc lực", "Vaccine giải độc tố (Anatoxin)", "Vaccine tái tổ hợp"], "answer": 2, "explain": "Đúng: Vaccine giải độc tố sản xuất từ ngoại độc tố xử lý với formol ở 40°C. Sai: Các loại vaccine khác không dùng phương pháp này.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Nhiệt độ bảo quản vaccine trong quá trình sử dụng ở cộng đồng bắt buộc phải duy trì trong khoảng nào?", "options": ["Từ -20°C đến -10°C", "Từ 2°C đến 8°C", "Từ 15°C đến 25°C", "Dưới 0°C"], "answer": 1, "explain": "Đúng: Trong quá trình sử dụng ở cộng đồng, vaccine cần được bảo quản ở nhiệt độ từ 2°C đến 8°C. Sai: Các mức nhiệt độ khác không đúng chuẩn bảo quản vaccine.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Loại vaccine nào KHÔNG được phép tiêm chủng cho phụ nữ đang mang thai?", "options": ["Vaccine giải độc tố uốn ván", "Vaccine virus sống giảm độc lực", "Vaccine bất hoạt", "Vaccine tái tổ hợp"], "answer": 1, "explain": "Đúng: Theo nguyên tắc sử dụng vaccine, vaccine virus sống giảm độc lực không được tiêm cho phụ nữ mang thai hoặc người suy giảm miễn dịch. Sai: Vaccine uốn ván được tiêm định kỳ cho phụ nữ mang thai.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Đặc điểm hình thái và sinh học nào sau đây là của Staphylococcus aureus (tụ cầu vàng)?", "options": ["Cầu khuẩn Gram âm, xếp chuỗi dài, sinh nha bào.", "Cầu khuẩn Gram dương, xếp thành đám như chùm nho, không sinh nha bào, có enzym catalase.", "Trực khuẩn Gram dương, di động, có vỏ dày.", "Song cầu khuẩn Gram âm hình hạt cà phê."], "answer": 1, "explain": "Đúng: S. aureus là cầu khuẩn Gram dương, đường kính 0,8 - 1 µm, đứng thành đám như chùm nho, không di động, không sinh nha bào, có catalase. Sai: Các đặc điểm khác thuộc vi khuẩn khác (liên cầu xếp chuỗi, Gram âm,...).", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Kháng nguyên nào có ở tất cả các chủng Staphylococcus aureus giúp bám dính vào tổ chức, đặc biệt là van tim?", "options": ["Kháng nguyên polysaccharid C", "Protein A", "Kháng nguyên protein M", "Kháng nguyên H"], "answer": 1, "explain": "Đúng: Tất cả các chủng S. aureus có Protein A (và kháng nguyên adherin giúp bám vào van tim). Sai: Polysaccharid C và kháng nguyên M là của liên cầu; kháng nguyên H là lông của vi khuẩn Gram âm.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Enzym nào của Staphylococcus aureus giúp phân hủy hydrogen peroxide (H2O2) tạo bởi quá trình thực bào và dùng để phân biệt với các cầu khuẩn Gram dương khác?", "options": ["Coagulase", "Hyaluronidase", "Catalase", "Fibrinolysin"], "answer": 2, "explain": "Đúng: Catalase phân hủy H2O2 thành H2O và O2, tính chất này giúp phân biệt tụ cầu với các cầu khuẩn Gram dương khác. Sai: Coagulase làm đông huyết tương; Hyaluronidase phá hủy mô liên kết.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Căn nguyên chủ yếu gây nhiễm trùng bệnh viện do kháng methicillin (MRSA) thuộc về loài vi khuẩn nào?", "options": ["Streptococcus pyogenes", "Staphylococcus aureus", "Pseudomonas aeruginosa", "Acinetobacter baumannii"], "answer": 1, "explain": "Đúng: MRSA là viết tắt của Methicillin resistant Staphylococcus aureus. Sai: Các loài khác không mang tên gọi MRSA.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Liên cầu nhóm A (Streptococcus pyogenes) được phân loại dựa vào kháng nguyên nào trên vách tế bào theo hệ thống của Lancefield?", "options": ["Kháng nguyên polysaccharid C đặc hiệu nhóm", "Kháng nguyên protein M đặc hiệu type", "Kháng nguyên vỏ polysaccharid", "Kháng nguyên lông H"], "answer": 0, "explain": "Đúng: Dựa vào kháng nguyên polysaccharid C, Lancefield chia liên cầu thành các nhóm từ A đến H và K đến T. Sai: Protein M đặc hiệu type (chia nhóm A thành 130 type).", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Yếu tố độc lực nào của Streptococcus pyogenes có bản chất là protein M đặc hiệu type giúp vi khuẩn chống lại thực bào?", "options": ["Streptolysin O", "Kháng nguyên protein M", "Streptolysin S", "Erythrogenic toxin"], "answer": 1, "explain": "Đúng: Kháng nguyên protein M đặc hiệu type (với 130 type ở liên cầu nhóm A) giúp chống lại thực bào. Sai: Streptolysin O/S là dung huyết tố; erythrogenic toxin là độc tố hồng cầu.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Phát biểu nào sau đây là ĐÚNG khi nói về đường đưa huyết thanh miễn dịch vào cơ thể?", "options": ["Luôn luôn tiêm tĩnh mạch để đạt hiệu quả nhanh nhất.", "Huyết thanh thường được đưa vào cơ thể bằng đường tiêm bắp.", "Tuyệt đối không tiêm bắp huyết thanh động vật.", "Có thể tiêm tĩnh mạch tất cả các loại huyết thanh kể cả chưa tinh chế."], "answer": 1, "explain": "Đúng: Huyết thanh thường được đưa vào cơ thể bằng đường tiêm bắp. Sai: Tuyệt đối không tiêm tĩnh mạch huyết thanh có nguồn gốc động vật; chỉ tiêm tĩnh mạch khi huyết thanh đã tinh chế đạt tiêu chuẩn cao và rất hạn chế.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Phản ứng nguy hiểm nhất do tiêm huyết thanh miễn dịch có thể dẫn đến tử vong là gì?", "options": ["Phản ứng tại chỗ (mẩn đỏ, đau)", "Sốt và rét run toàn thân", "Sốc phản vệ", "Đau nhức các khớp"], "answer": 2, "explain": "Đúng: Sốc phản vệ là phản ứng nguy hiểm nhất, người bệnh có thể tử vong khi tiêm huyết thanh. Sai: Phản ứng tại chỗ hoặc sốt nhẹ là các phản ứng thông thường, ít nguy hiểm hơn.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Mục đích của việc tiêm vaccine phối hợp sau khi tiêm huyết thanh miễn dịch là gì?", "options": ["Để tăng cường tác dụng của huyết thanh ngay lập tức.", "Nhằm kích thích cơ thể tạo ra miễn dịch chủ động thay thế lúc miễn dịch thụ động do tiêm huyết thanh hết hiệu lực.", "Để trung hòa hoàn toàn kháng nguyên lạ có trong huyết thanh động vật.", "Nhằm kéo dài thời gian tồn tại của kháng thể ngoại sinh trong máu."], "answer": 1, "explain": "Đúng: Tiêm vaccine phối hợp nhằm kích thích cơ thể tạo miễn dịch chủ động thay thế khi miễn dịch thụ động của huyết thanh hết hiệu lực. Sai: Các đáp án khác không phản ánh đúng mục đích cốt lõi này.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Phát biểu nào sau đây KHÔNG đúng khi nói về các hình thái nhiễm trùng được định nghĩa trong bài giảng?", "options": ["Bệnh nhiễm trùng được chia thành hai loại chính là nhiễm trùng cấp tính và nhiễm trùng mạn tính.", "Nhiễm trùng thể ẩn là tình trạng vi sinh vật xâm nhập, trực tiếp tác động lên cơ quan nhận cảm nhưng cơ thể có khả năng thích ứng nên không có triệu chứng lâm sàng.", "Nhiễm trùng tiềm tàng là tình trạng vi sinh vật tồn tại ở một cơ quan nào đó và khi sức đề kháng giảm thì có thể gây bệnh.", "Nhiễm trùng chậm là loại nhiễm trùng do vi sinh vật có thời gian ủ bệnh rất dài như bệnh do tụ cầu vàng hoặc liên cầu nhóm A."], "answer": 3, "explain": "Đúng: Theo bài giảng, nhiễm trùng chậm là loại nhiễm trùng do một số vi sinh vật có thời gian ủ bệnh thường rất dài như trong nhiễm vi khuẩn phong hoặc HIV, chứ không phải do tụ cầu vàng hay liên cầu nhóm A (vốn gây các bệnh cấp tính hoặc nhiễm trùng mủ điển hình). Sai: Các phương án A, B, C đều phát biểu hoàn toàn chính xác theo đúng định nghĩa từng hình thái nhiễm trùng trong phần 1.2 của tài liệu.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Yếu tố hoặc cơ chế nào sau đây KHÔNG phải là phương thức né tránh đáp ứng miễn dịch của vi sinh vật được nhắc đến trong bài giảng?", "options": ["Vi sinh vật ẩn dật trong tế bào túc chủ.", "Vi sinh vật tiết ra các chất làm mất tác dụng của kháng thể.", "Sự thay đổi kháng nguyên của vi sinh vật.", "Vi sinh vật tự tiết ra enzyme coagulase để làm đông huyết tương người và thỏ."], "answer": 3, "explain": "Đúng: Enzym coagulase giúp làm đông huyết tương tạo cục máu chứ không nằm trong nhóm cơ chế né tránh đáp ứng miễn dịch. Sai: A, B, C đều là ba cơ chế né tránh đáp ứng miễn dịch được liệt kê trực tiếp trong mục 2.1.2 của bài giảng.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Khi nói về các yếu tố độc lực và đặc điểm của virus so với vi khuẩn, phát biểu nào sau đây SAI?", "options": ["Virus là tác nhân xâm nhập nội bào bắt buộc, chỉ nhân lên được khi vào trong tế bào vật chủ để tận dụng vật liệu có sẵn.", "Virus có khả năng làm thay đổi hình thái, cấu trúc và làm cho tế bào vật chủ mất chức năng.", "Tất cả các loại virus đều bắt buộc phải có bao ngoài mang kháng nguyên heamagglutinin (H) hoặc neuraminidase (N).", "Virus có thể gây phá vỡ các tế bào bị xâm nhiễm trong quá trình nhân lên."], "answer": 2, "explain": "Đúng: Khẳng định 'tất cả các loại virus đều bắt buộc phải có bao ngoài...' là sai vì trong phần kháng nguyên của virus (mục 2.2.2), bài giảng nêu rõ capsid chứa phần lớn protein và đóng vai trò quan trọng trong phân loại các virus 'không có bao ngoài'. Sai: Các phương án A, B, D đều là các đặc tính đúng của virus được đề cập trong phần độc lực virus.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Phát biểu nào sau đây KHÔNG đúng về các đặc điểm của nhiễm khuẩn bệnh viện (NKBV) và các đối tượng nguy cơ?", "options": ["Nhiễm khuẩn bệnh viện là loại trừ tất cả các bệnh nhiễm trùng đang có hoặc đang ủ bệnh khi vào viện.", "Nhân viên y tế thường xuyên tiếp xúc với bệnh truyền nhiễm cũng là đối tượng có nguy cơ cao bị nhiễm khuẩn bệnh viện.", "Nhiễm khuẩn ngoại sinh là loại nhiễm khuẩn do các vi khuẩn chí của chính người bệnh gây nên.", "Bệnh nhân phải dùng các thuốc giảm miễn dịch hoặc chịu nhiều thủ thuật xâm lấn nằm trong nhóm nguy cơ cao."], "answer": 2, "explain": "Đúng: Theo bài giảng, nhiễm khuẩn do vi khuẩn chí của chính người bệnh gây nên được định nghĩa là nhiễm khuẩn 'nội sinh', còn nhiễm khuẩn 'ngoại sinh' là do vi sinh vật từ bên ngoài xâm nhập vào. Sai: A, B, D đều phản ánh đúng khái niệm NKBV và nhóm đối tượng nguy cơ cao.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Trong các căn nguyên vi sinh vật thường gây nhiễm khuẩn bệnh viện được liệt kê trong bài giảng, loài nào KHÔNG thuộc nhóm vi khuẩn Gram âm được đề cập?", "options": ["Trực khuẩn mủ xanh (Pseudomonas aeruginosa).", "Acinetobacter baumannii.", "Vi khuẩn Legionella.", "Staphylococcus aureus đề kháng methicillin (MRSA)."], "answer": 3, "explain": "Đúng: Staphylococcus aureus (tụ cầu vàng) là cầu khuẩn Gram dương, không thuộc nhóm trực khuẩn Gram âm gây NTBV như Pseudomonas aeruginosa, Acinetobacter baumannii hay Legionella. Sai: A, B, C đều là các vi khuẩn Gram âm được bài giảng nêu tên trong phần tác nhân gây nhiễm khuẩn bệnh viện.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Phát biểu nào sau đây SAI khi nói về cấu trúc kháng nguyên của vi khuẩn và virus?", "options": ["Kháng nguyên ngoại độc tố của vi khuẩn bạch hầu, uốn ván có bản chất là protein và có thể biến thành giải độc tố bằng formol ở 40 độ C.", "Kháng nguyên lông của một số vi khuẩn Gram âm có bản chất là protein và thường được ký hiệu là kháng nguyên H.", "Kháng nguyên capsid của virus đóng vai trò quan trọng nhất trong việc phân loại các virus có bao ngoài.", "Ribonucleoprotein ở virus cúm là kháng nguyên đặc hiệu type."], "answer": 2, "explain": "Đúng: Kháng nguyên capsid đóng vai trò quan trọng trong phân loại các virus 'không có bao ngoài' chứ không phải virus có bao ngoài. Sai: Các phương án A, B, D đều đúng theo nội dung phần kháng nguyên vi khuẩn và virus.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Theo nguyên tắc sử dụng vaccine được quy định trong bài giảng, phát biểu nào sau đây KHÔNG đúng?", "options": ["Tỷ lệ tiêm chủng trong cộng đồng phải đạt trên 80% đối tượng chưa có miễn dịch mới có khả năng ngăn ngừa được dịch.", "Nếu tỷ lệ tiêm chủng chỉ đạt khoảng 50 - 80%, nguy cơ xảy ra dịch sẽ hoàn toàn được triệt tiêu không còn xuất hiện.", "Phải tiến hành tiêm chủng đón trước mùa dịch.", "Không bao giờ được tiêm vaccine vào đường tĩnh mạch."], "answer": 1, "explain": "Đúng: Bài giảng nêu rõ nếu tỷ lệ tiêm chủng chỉ đạt trong khoảng 50 - 80% thì nguy cơ xảy ra dịch 'chỉ giảm bớt' chứ không phải được triệt tiêu hoàn toàn. Sai: A, C, D đều là các nguyên tắc sử dụng vaccine chính xác có trong tài liệu.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Loại vaccine nào sau đây KHÔNG được xếp vào nhóm vaccine chết hay vaccine bất hoạt theo phân loại trong bài?", "options": ["Vaccine BCG", "Vaccine ho gà", "Vaccine tả", "Vaccine dại"], "answer": 0, "explain": "Đúng: Vaccine BCG được sản xuất từ vi sinh vật sống đã được làm giảm độc lực (Live attenuated), thuộc nhóm vaccine sống giảm độc lực chứ không phải vaccine bất hoạt. Sai: B, C, D đều là các ví dụ điển hình của vaccine chết/bất hoạt được liệt kê trong bài.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Khi nói về các phản ứng và biện pháp đề phòng khi sử dụng huyết thanh miễn dịch, phát biểu nào sau đây SAI?", "options": ["Huyết thanh miễn dịch có thể gây ra phản ứng sốc phản vệ với các triệu chứng nguy hiểm có thể dẫn đến tử vong.", "Tuyệt đối không tiêm tĩnh mạch những huyết thanh có nguồn gốc động vật.", "Mục đích của việc tiêm vaccine phối hợp là để kích thích cơ thể tạo ra miễn dịch chủ động thay thế lúc miễn dịch thụ động hết hiệu lực.", "Phản ứng thoát mẫn (phản ứng Besredka) được thực hiện sau khi đã tiêm xong toàn bộ liều huyết thanh nhằm kiểm tra độ an toàn."], "answer": 3, "explain": "Đúng: Phản ứng thoát mẫn (Besredka) phải được làm 'trước khi tiêm' liều chính để đề phòng phản ứng chứ không phải làm sau khi đã tiêm xong. Sai: A, B, C đều là những kiến thức chuẩn xác được đề cập trong phần huyết thanh miễn dịch.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Bệnh nhân nam, 45 tuổi, vào viện với chẩn đoán viêm phổi bệnh viện. Kết quả xét nghiệm vi sinh định danh là trực khuẩn Gram âm, đa đề kháng với kháng sinh và có khả năng lây chéo mạnh trong bệnh viện. Theo bài giảng, tên vi khuẩn này là gì?", "options": ["Staphylococcus aureus", "Acinetobacter baumannii", "Streptococcus pyogenes", "Streptococcus pneumoniae"], "answer": 1, "explain": "Đúng: Acinetobacter baumannii là trực khuẩn Gram âm được mô tả trong bài là đa đề kháng với kháng sinh và có khả năng lây chéo trong bệnh viện. Sai: S. aureus là cầu khuẩn Gram dương; S. pyogenes và S. pneumoniae là liên cầu khuẩn Gram dương.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Một trẻ em 2 tháng tuổi được đưa đến trạm y tế để tiêm chủng theo chương trình tiêm chủng mở rộng (TCMR). Theo bảng lịch tiêm chủng trong bài giảng, loại vaccine tiêm bắp và đường uống nào sau đây được chỉ định cho trẻ tại thời điểm này?", "options": ["Vaccine BCG tiêm trong da và uống vaccine Sabin lần 1.", "Vaccine 5 trong 1 tiêm bắp mũi 1 và uống vaccine Sabin lần 1 (2 giọt).", "Vaccine sởi tiêm dưới da và uống vaccine tả.", "Vaccine viêm gan B sơ sinh và tiêm giải độc tố uốn ván."], "answer": 1, "explain": "Đúng: Theo Bảng 1.8 của bài giảng, trẻ đủ 2 tháng tuổi sẽ tiêm Vắc xin 5 trong 1 (tiêm bắp mũi 1) và uống vaccine Sabin phòng bại liệt lần 1 (2 giọt). Sai: BCG tiêm ở tuổi sơ sinh; sởi tiêm lúc 9 tháng; viêm gan B sơ sinh tiêm trong 24h đầu.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Một sản phụ mang thai lần đầu đến cơ sở y tế để quản lý thai nghén và được tư vấn tiêm phòng uốn ván theo quy định. Nếu người phụ nữ này chưa từng tiêm chủng trước đây hoặc không nhớ rõ lịch sử tiêm, mũi vaccine uốn ván thứ hai được chỉ định tiêm vào thời điểm nào theo tài liệu?", "options": ["Cách lần 1 ít nhất 1 tháng.", "Cách lần 1 ít nhất 6 tháng.", "Cách lần 1 ít nhất 1 năm.", "Tiêm ngay trong tuần tiếp theo không cần khoảng cách."], "answer": 0, "explain": "Đúng: Theo Bảng 1.10 (Lịch tiêm vaccine uốn ván cho phụ nữ lứa tuổi sinh đẻ), đối với người chưa tiêm hoặc chưa đủ 3 mũi, lần 2 được tiêm cách lần 1 ít nhất 1 tháng. Sai: Các khoảng cách 6 tháng hay 1 năm áp dụng cho các mũi tiếp theo (mũi 3, mũi 4).", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Một bệnh nhân nam vào viện vì nhọt ở vùng mũi họng, sau đó tiến triển nặng, sốt cao, xuất hiện các ổ áp xe ở gan và phổi. Xét nghiệm vi sinh xác định đây là cầu khuẩn Gram dương, tụ thành đám như chùm nho, sinh men catalase dương tính và coagulase dương tính. Căn nguyên gây bệnh phù hợp nhất là:", "options": ["Streptococcus pyogenes", "Staphylococcus aureus", "Pseudomonas aeruginosa", "Acinetobacter baumannii"], "answer": 1, "explain": "Đúng: Các đặc điểm cầu khuẩn Gram dương, tụ thành đám như chùm nho, catalase dương tính, coagulase dương tính và gây áp xe nội tạng là tiêu chuẩn chẩn đoán kinh điển của Staphylococcus aureus (tụ cầu vàng). Sai: S. pyogenes là liên cầu xếp thành chuỗi và catalase âm tính; hai đáp án còn lại là trực khuẩn Gram âm.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Một bệnh nhân bị thương sâu do tai nạn giao thông ngoài đường, chưa từng tiêm phòng uốn ván trước đó. Ngoài việc xử lý vết thương ngoại khoa, bác sĩ chỉ định ngay một chế phẩm giúp cung cấp tức thì kháng thể đặc hiệu để phòng ngừa uốn ván. Chế phẩm y tế đó thuộc nhóm nào?", "options": ["Vaccine giải độc tố uốn ván (Anatoxin)", "Huyết thanh miễn dịch phòng bệnh uốn ván", "Vaccine sống giảm độc lực uốn ván", "Vaccine tái tổ hợp uốn ván"], "answer": 1, "explain": "Đúng: Khi bị thương mà chưa tiêm chủng uốn ván, cần dùng huyết thanh miễn dịch (tạo miễn dịch thụ động giúp cơ thể có ngay kháng thể bất hoạt độc tố) như quy định trong Bảng 1.11. Sai: Vaccine tạo miễn dịch chủ động cần thời gian đáp ứng, không có tác dụng bảo vệ tức thì khi có vết thương cấp tính.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Một trẻ 9 tháng tuổi được đưa tới cơ sở y tế tiêm chủng. Theo lịch tiêm chủng mở rộng hiện hành được nêu trong bài giảng, trẻ ở độ tuổi này được chỉ định tiêm loại vaccine nào sau đây?", "options": ["Vaccine BCG tiêm trong da", "Vaccine sởi tiêm dưới da", "Vaccine 5 trong 1 mũi thứ 3", "Vaccine viêm não Nhật Bản"], "answer": 1, "explain": "Đúng: Theo Bảng 1.8, trẻ đủ 9 tháng tuổi được tiêm vaccine sởi (0,5 ml, tiêm dưới da). Sai: BCG tiêm lúc sơ sinh; mũi 3 vaccine 5 trong 1 tiêm lúc 4 tháng tuổi; viêm não Nhật Bản tiêm cho trẻ từ 1-5 tuổi ở vùng nguy cơ cao.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Một người ăn thức ăn nhiễm khuẩn và xuất hiện triệu chứng nôn mửa nhiều lần, đi ngoài phân toàn nước, thời gian ủ bệnh rất ngắn từ 2 đến 6 giờ và không sốt. Căn nguyên và cơ chế gây ngộ độc thực phẩm trong trường hợp này là gì?", "options": ["Do nhiễm độc tố ruột (enterotoxin) của Staphylococcus aureus.", "Do nhiễm trực khuẩn mủ xanh tiết ra enzyme Fibrinolysin.", "Do liên cầu nhóm A xâm nhập máu gây nhiễm khuẩn huyết.", "Do nội độc tố của Acinetobacter baumannii gây viêm ruột mạn tính."], "answer": 0, "explain": "Đúng: Mục 2.3 phần Tụ cầu vàng nêu rõ nhiễm độc thức ăn do ăn phải thực phẩm nhiễm độc tố ruột của tụ cầu vàng với thời gian ủ bệnh ngắn từ 2-6 giờ, nôn, đi ngoài phân nước, không sốt. Sai: Các phương án khác không phù hợp với bệnh cảnh ngộ độc thức ăn cấp tính do độc tố ruột tụ cầu.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}, {"q": "Một bệnh nhân có chỉ định truyền huyết thanh miễn dịch động vật. Trước khi tiến hành tiêm toàn bộ liều lượng, nhân viên y tế bắt buộc phải thực hiện thao tác quan trọng nào nhằm đề phòng phản ứng nguy hiểm?", "options": ["Làm phản ứng thoát mẫn (phản ứng Besredka)", "Tiêm ngay vaccine phối hợp cùng lúc", "Pha loãng huyết thanh với dung dịch glucose 5%", "Tiêm thẳng vào đường tĩnh mạch chậm"], "answer": 0, "explain": "Đúng: Để đề phòng phản ứng do tiêm huyết thanh, bài giảng yêu cầu phải hỏi tiền sử tiêm và làm phản ứng thoát mẫn (phản ứng Besredka) trước khi tiêm. Sai: Tuyệt đối không tiêm tĩnh mạch huyết thanh động vật; việc tiêm vaccine phối hợp thực hiện sau đó để tạo miễn dịch chủ động chứ không phải thao tác đề phòng sốc trước khi tiêm.", "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"}];
+const STORE_KEY = 'tbump_quiz_' + location.pathname;
+let saved = {wrong: [], mastered: []};
+try { saved = JSON.parse(localStorage.getItem(STORE_KEY) || '{"wrong":[],"mastered":[]}'); } catch(e) {}
+let wrongIds = new Set(saved.wrong || []);
+let masteredIds = new Set(saved.mastered || []);
+
+let current = rawData.map((x, i) => ({...x, _id: i}));
 let score = 0, doneCount = 0;
-const root = document.getElementById('quiz');
-data.forEach((item, idx) => {
-  const card = document.createElement('div');
-  card.className = 'card';
-  card.innerHTML = `<div><b>Câu ${idx+1}:</b> ${item.q}</div>`;
-  const exp = document.createElement('div');
-  exp.className = 'exp';
-  exp.textContent = 'Giải thích: ' + item.explain;
-  let answered = false;
-  item.options.forEach((opt, oi) => {
-    const btn = document.createElement('button');
-    btn.className = 'opt';
-    btn.textContent = String.fromCharCode(65 + oi) + '. ' + opt;
-    btn.onclick = () => {
-      if (answered) return;
-      answered = true;
-      doneCount++;
-      const btns = card.querySelectorAll('.opt');
-      if (oi === item.answer) {
-        btn.classList.add('ok');
-        score++;
-      } else {
-        btn.classList.add('bad');
-        btns[item.answer].classList.add('ok');
-      }
-      document.getElementById('score').textContent = `Đúng: ${score} / ${data.length} (Đã làm: ${doneCount})`;
-      exp.style.display = 'block';
-    };
-    card.appendChild(btn);
+let examMode = false, examSubmitted = false, examChoices = {}, timerHandle = null, secLeft = 480;
+
+function persist() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({wrong: [...wrongIds], mastered: [...masteredIds]})); } catch(e) {}
+}
+
+const topics = [...new Set(rawData.map(x => x.topic).filter(Boolean))];
+const tf = document.getElementById('topicFilter');
+if (topics.length > 1) {
+  tf.classList.remove('hide');
+  tf.innerHTML = '<option value="">Tất cả bài (' + rawData.length + ' câu)</option>' +
+    topics.map(t => `<option value="${t.replace(/"/g,'&quot;')}">${t}</option>`).join('');
+}
+
+function switchTab(name) {
+  document.getElementById('quizPane').classList.toggle('hide', name !== 'quiz');
+  document.getElementById('studyPane').classList.toggle('hide', name !== 'study');
+  document.getElementById('tabQuiz').classList.toggle('active', name === 'quiz');
+  document.getElementById('tabStudy').classList.toggle('active', name === 'study');
+}
+
+function stopTimer() {
+  if (timerHandle) { clearInterval(timerHandle); timerHandle = null; }
+  document.getElementById('timerBadge').classList.add('hide');
+  document.getElementById('submitExamBtn').classList.add('hide');
+}
+
+function updateBar() {
+  const s = examMode && !examSubmitted
+    ? `Đã chọn: ${Object.keys(examChoices).length}/${current.length}`
+    : `Đúng: ${score}/${current.length} · Thuộc: ${masteredIds.size}/${rawData.length}`;
+  document.getElementById('score').textContent = s;
+  document.getElementById('wrongCnt').textContent = wrongIds.size;
+}
+
+function render() {
+  score = 0; doneCount = 0;
+  const root = document.getElementById('quiz');
+  root.innerHTML = '';
+  current.forEach((item, idx) => {
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.dataset.qid = item._id;
+    const tag = topics.length > 1 && item.topic ? `<div class="tag">${item.topic}</div>` : '';
+    card.innerHTML = `${tag}<div><b>Câu ${idx+1}:</b> ${item.q}</div>`;
+    const exp = document.createElement('div');
+    exp.className = 'exp';
+    exp.textContent = item.explain || '';
+    let answered = false;
+
+    item.options.forEach((opt, oi) => {
+      const btn = document.createElement('button');
+      btn.className = 'opt';
+      btn.textContent = String.fromCharCode(65 + oi) + '. ' + opt;
+      btn.onclick = () => {
+        if (examMode) {
+          if (examSubmitted) return;
+          card.querySelectorAll('.opt').forEach(b => b.classList.remove('sel'));
+          btn.classList.add('sel');
+          examChoices[item._id] = oi;
+          updateBar();
+          return;
+        }
+        if (answered) return;
+        answered = true;
+        doneCount++;
+        const btns = card.querySelectorAll('.opt');
+        if (oi === item.answer) {
+          btn.classList.add('ok');
+          score++;
+          wrongIds.delete(item._id);
+          masteredIds.add(item._id);
+        } else {
+          btn.classList.add('bad');
+          if (btns[item.answer]) btns[item.answer].classList.add('ok');
+          wrongIds.add(item._id);
+          masteredIds.delete(item._id);
+        }
+        persist();
+        updateBar();
+        exp.style.display = 'block';
+      };
+      card.appendChild(btn);
+    });
+    card.appendChild(exp);
+    root.appendChild(card);
   });
-  card.appendChild(exp);
-  root.appendChild(card);
-});
+  updateBar();
+}
+
+function startExam8Min() {
+  stopTimer();
+  examMode = true; examSubmitted = false; examChoices = {}; secLeft = 480;
+  document.getElementById('examResult').classList.add('hide');
+  const pool = rawData.map((x, i) => ({...x, _id: i}));
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  current = pool.slice(0, Math.min(12, pool.length));
+  document.getElementById('timerBadge').classList.remove('hide');
+  document.getElementById('submitExamBtn').classList.remove('hide');
+  render();
+  const tick = () => {
+    const m = String(Math.floor(secLeft / 60)).padStart(2, '0');
+    const s = String(secLeft % 60).padStart(2, '0');
+    document.getElementById('timerBadge').textContent = `⏱️ ${m}:${s}`;
+    if (secLeft <= 0) { submitExam(); return; }
+    secLeft--;
+  };
+  tick();
+  timerHandle = setInterval(tick, 1000);
+}
+
+function submitExam() {
+  if (!examMode || examSubmitted) return;
+  examSubmitted = true;
+  const used = 480 - Math.max(0, secLeft);
+  stopTimer();
+  score = 0;
+  document.querySelectorAll('#quiz .card').forEach((card, idx) => {
+    const item = current[idx];
+    const btns = card.querySelectorAll('.opt');
+    const chosen = examChoices[item._id];
+    btns.forEach(b => b.classList.remove('sel'));
+    if (chosen === item.answer) {
+      btns[chosen].classList.add('ok');
+      score++;
+      wrongIds.delete(item._id);
+      masteredIds.add(item._id);
+    } else {
+      if (chosen !== undefined && btns[chosen]) btns[chosen].classList.add('bad');
+      if (btns[item.answer]) btns[item.answer].classList.add('ok');
+      wrongIds.add(item._id);
+      masteredIds.delete(item._id);
+    }
+    card.querySelector('.exp').style.display = 'block';
+  });
+  persist();
+  const pt10 = (score * 10 / current.length).toFixed(1);
+  const mm = Math.floor(used / 60), ss = used % 60;
+  const res = document.getElementById('examResult');
+  res.textContent = `🎯 Kết quả thi thử 8 phút: ${score}/${current.length} câu (${pt10}/10 điểm) · Thời gian: ${mm}p${ss}s`;
+  res.classList.remove('hide');
+  updateBar();
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+function shuffleQuestions() {
+  stopTimer(); examMode = false;
+  document.getElementById('examResult').classList.add('hide');
+  for (let i = current.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [current[i], current[j]] = [current[j], current[i]];
+  }
+  render();
+}
+
+function retryWrong() {
+  stopTimer(); examMode = false;
+  document.getElementById('examResult').classList.add('hide');
+  if (!wrongIds.size) { alert('Tuyệt vời! Hiện không còn câu sai nào.'); return; }
+  current = rawData.map((x, i) => ({...x, _id: i})).filter(x => wrongIds.has(x._id));
+  render();
+}
+
+function resetAll() {
+  stopTimer(); examMode = false;
+  document.getElementById('examResult').classList.add('hide');
+  tf.value = '';
+  current = rawData.map((x, i) => ({...x, _id: i}));
+  render();
+}
+
+function applyFilter() {
+  stopTimer(); examMode = false;
+  document.getElementById('examResult').classList.add('hide');
+  const val = tf.value;
+  current = rawData.map((x, i) => ({...x, _id: i})).filter(x => !val || x.topic === val);
+  render();
+}
+
+render();
 </script>
 </body>
 </html>

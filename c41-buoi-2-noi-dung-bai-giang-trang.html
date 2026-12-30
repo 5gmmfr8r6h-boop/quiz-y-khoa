@@ -6,65 +6,256 @@
 <title>[Module 3] Buổi 2 - Nội dung bài giảng
 Trang</title>
 <style>
-  body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:18px;background:#f5f7fb;color:#1e293b;line-height:1.55}
-  .card{background:#fff;border-radius:14px;padding:18px;margin-bottom:14px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-  h1{font-size:1.3rem;margin:0 0 6px} .sub{color:#64748b;font-size:.92rem;margin-bottom:12px}
-  .opt{display:block;width:100%;text-align:left;padding:11px 14px;margin:8px 0;border:1.5px solid #cbd5e1;border-radius:10px;background:#fff;cursor:pointer;font-size:.97rem}
-  .opt:hover{background:#f8fafc} .opt.ok{background:#dcfce7;border-color:#16a34a;color:#14532d;font-weight:600}
+  body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;max-width:800px;margin:0 auto;padding:14px;background:#f1f5f9;color:#0f172a;line-height:1.55}
+  .bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;position:sticky;top:0;background:#0f172a;color:#fff;padding:10px 14px;border-radius:12px;margin-bottom:12px;z-index:10;font-size:.88rem;gap:8px}
+  a.back{color:#93c5fd;text-decoration:none;white-space:nowrap}
+  .timer{background:#dc2626;color:#fff;padding:3px 9px;border-radius:99px;font-weight:700}
+  .card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+  .banner{background:#ecfdf5;border:1.5px solid #10b981;color:#065f46;border-radius:12px;padding:12px 16px;margin-bottom:12px;font-weight:600}
+  h1{font-size:1.25rem;margin:0 0 4px} h3{margin:0 0 10px;font-size:1.05rem}
+  .sub{color:#64748b;font-size:.88rem}
+  .tabs,.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+  .tbtn{border:1.5px solid #cbd5e1;background:#fff;color:#0f172a;padding:7px 12px;border-radius:9px;cursor:pointer;font-size:.86rem;font-weight:600}
+  .tbtn.active{background:#0f172a;color:#fff;border-color:#0f172a}
+  .tbtn.exam{background:#eff6ff;border-color:#2563eb;color:#1d4ed8}
+  .tbtn.submit{background:#16a34a;border-color:#16a34a;color:#fff}
+  select.tbtn{font-weight:500;max-width:100%}
+  .opt{display:block;width:100%;text-align:left;padding:10px 13px;margin:7px 0;border:1.5px solid #cbd5e1;border-radius:10px;background:#fff;cursor:pointer;font-size:.95rem}
+  .opt:hover{background:#f8fafc}
+  .opt.sel{background:#dbeafe;border-color:#2563eb;color:#1e3a8a;font-weight:600}
+  .opt.ok{background:#dcfce7;border-color:#16a34a;color:#14532d;font-weight:600}
   .opt.bad{background:#fee2e2;border-color:#dc2626;color:#7f1d1d}
-  .exp{display:none;margin-top:8px;padding:10px 12px;background:#f1f5f9;border-radius:8px;font-size:.92rem}
-  .bar{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#0f172a;color:#fff;padding:10px 16px;border-radius:12px;margin-bottom:14px;z-index:5;font-size:.92rem}
-  a.back{color:#93c5fd;text-decoration:none}
+  .exp{display:none;margin-top:8px;padding:10px 12px;background:#f8fafc;border-left:3px solid #2563eb;border-radius:6px;font-size:.9rem}
+  .tag{display:inline-block;font-size:.76rem;background:#e2e8f0;color:#334155;padding:2px 8px;border-radius:99px;margin-bottom:6px}
+  .tbl-wrap{overflow-x:auto} table{width:100%;border-collapse:collapse;font-size:.88rem}
+  th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left;vertical-align:top} th{background:#e2e8f0}
+  .hide{display:none}
 </style>
 </head>
 <body>
 <div class="bar">
-  <a class="back" href="./index.html">← Danh sách bài</a>
-  <div id="score">Đúng: 0 / 35 (Đã làm: 0)</div>
+  <a class="back" href="./index.html">← Kho Quiz</a>
+  <div id="timerBadge" class="timer hide">⏱️ 08:00</div>
+  <div id="score">Đúng: 0/35 · Thuộc: 0/35</div>
 </div>
 <div class="card">
   <h1>[Module 3] Buổi 2 - Nội dung bài giảng
 Trang</h1>
-  <div class="sub">Ôn Pretest: 03/01/2027 07:30 PM · 35 câu trọng tâm</div>
-  <ul><li>ATP là nguồn năng lượng trực tiếp cung cấp cho mọi hoạt động của tế bào; 1 phân tử ATP chỉ tồn tại vài giây và được tổng hợp lại nhờ phân giải P, G, L.</li><li>Giá trị nhiệt lượng khi thiêu đốt hoàn toàn trong cơ thể theo Rubner: 1g glucid cho 4,1 calo, 1g protid cho 4,1 calo, 1g lipid cho 9,3 calo.</li><li>Tác dụng động lực đặc hiệu của thức ăn (SDA): Protid làm tiêu hao năng lượng thêm 30%, Lipid 14%, Glucid 6%, chế độ ăn hỗn hợp là 10%.</li><li>Chuyển hoá cơ sở (CHCS) đo bằng Kcal/m2 da/giờ; sốt làm thân nhiệt tăng 1 độ C thì CHCS tăng 10%; CHCS đạt mức cao nhất lúc 13-16 giờ và thấp nhất lúc 1-4 giờ sáng.</li><li>Hiệu suất sử dụng hóa năng thành các loại công là 20% (80% biến thành nhiệt năng); trong vận cơ có 25% biến thành công cơ học và 75% giải phóng dạng nhiệt.</li><li>Liên kết hóa trị giải phóng 5 Kcal, liên kết giàu năng lượng giải phóng 10-12 Kcal, liên kết lỏng lẻo giải phóng 2 Kcal.</li><li>Điều hòa chuyển hóa năng lượng ở mức tế bào thực hiện thông qua cơ chế feedback bởi hàm lượng ADP; ở mức toàn cơ thể thông qua hệ thần kinh (giao cảm, vùng dưới đồi) và thể dịch (hormon).</li><li>Bilan năng lượng là mối tương quan giữa năng lượng ăn vào và năng lượng tiêu hao; Bilan dương gây béo, Bilan âm gây gầy sút (thiếu ăn, rối loạn hấp thu, sốt).</li></ul>
+  <div class="sub">Ôn Pretest: 03/01/2027 07:30 PM · 35 câu</div>
 </div>
-<div id="quiz"></div>
+<div class="tabs">
+  <button class="tbtn active" id="tabQuiz" onclick="switchTab('quiz')">📝 Làm Quiz</button>
+  <button class="tbtn" id="tabStudy" onclick="switchTab('study')">📊 Trọng tâm & Bảng so sánh</button>
+</div>
+<div id="studyPane" class="hide">
+  <div class="card"><h3>🔑 Trọng tâm dễ ra thi</h3><ul><li>ATP là nguồn năng lượng trực tiếp cung cấp cho mọi hoạt động của tế bào; 1 phân tử ATP chỉ tồn tại vài giây, quá trình điều hòa chuyển hóa năng lượng chính là điều hòa sử dụng và tổng hợp ATP.</li><li>Các dạng liên kết hóa năng giải phóng năng lượng khác nhau: liên kết hóa trị (5 Kcal), liên kết giàu năng lượng (10-12 Kcal), liên kết lỏng lẻo (2 Kcal).</li><li>Hiệu suất sử dụng năng lượng trong cơ thể là 20% (80% hóa năng sinh công biến thành nhiệt năng); nhiệt năng quá 42°C làm biến tính protein và enzym.</li><li>Giá trị nhiệt lượng thiêu đốt hoàn toàn trong cơ thể theo Rubner: 1g glucid cho 4,1 calo, 1g protid cho 4,1 calo, 1g lipid cho 9,3 calo (tỷ lệ Atwater là 4:4:9).</li><li>Chuyển hóa cơ sở (CHCS) đo bằng Kcal/m2 da/giờ; không vận cơ, không tiêu hóa, không điều nhiệt. Thân nhiệt tăng 1°C làm CHCS tăng 10%.</li><li>Tác dụng động lực đặc hiệu của thức ăn (SDA): Protid = 30%, Lipid = 14%, Glucid = 6%, chế độ ăn hỗn hợp = 10%.</li><li>Tiêu hao năng lượng cho phát triển cơ thể: thực nghiệm chứng minh tăng 1 gam trọng lượng cần tiêu hao 3 Kcal năng lượng; mang thai tăng trung bình 60.000 Kcal; nuôi con bú cần thêm 450-550 Kcal/ngày.</li><li>Điều hòa chuyển hóa năng lượng mức tế bào thông qua cơ chế feedback bởi ADP; mức toàn cơ thể thông qua hệ thần kinh (giao cảm, vùng dưới đồi) và hệ thể dịch (hormon tuyến giáp, tuyến thượng thận, tụy, tuyến yên, sinh dục).</li></ul></div>
+  <div class="card"><h3>📊 Bảng so sánh các khái niệm/đối tượng dễ nhầm trong bài</h3><div class="tbl-wrap"><table><thead><tr><th>Tiêu chí</th><th>Glucid (G)</th><th>Protid (P)</th><th>Lipid (L)</th></tr></thead><tbody><tr><td>Năng lượng thiêu đốt thực tế trong cơ thể (Rubner)</td><td>4,1 calo/gram</td><td>4,1 calo/gram</td><td>9,3 calo/gram</td></tr><tr><td>Tác dụng động lực đặc hiệu (SDA)</td><td>6%</td><td>30%</td><td>14%</td></tr><tr><td>Tỷ lệ năng lượng theo Atwater</td><td>4</td><td>4</td><td>9</td></tr><tr><td>Giá trị năng lượng một số thực phẩm (theo 100g)</td><td>Lương thực: 350 calo</td><td>Thịt cá: 100 - 250 calo</td><td>Dầu mỡ: 900 calo</td></tr><tr><td>Khu vực tổng hợp/dự trữ chính trong tế bào</td><td>Bào tương / Glycogen</td><td>Mạng nội bào tương (chất tạo hình)</td><td>Bào tương / Mô mỡ</td></tr></tbody></table></div></div>
+</div>
+<div id="quizPane">
+  <div class="tools">
+    <button class="tbtn exam" id="examBtn" onclick="startExam8Min()">⏱️ Thi thử 8 phút (12 câu)</button>
+    <button class="tbtn submit hide" id="submitExamBtn" onclick="submitExam()">✅ Nộp bài ngay</button>
+    <button class="tbtn" onclick="shuffleQuestions()">🔀 Xáo câu</button>
+    <button class="tbtn" onclick="retryWrong()">🔁 Làm lại câu sai (<span id="wrongCnt">0</span>)</button>
+    <button class="tbtn" onclick="resetAll()">↺ Làm lại tất cả</button>
+    <select class="tbtn hide" id="topicFilter" onchange="applyFilter()"></select>
+  </div>
+  <div id="examResult" class="banner hide"></div>
+  <div id="quiz"></div>
+</div>
 <script>
-const data = [{"q": "Nguồn năng lượng trực tiếp duy nhất cung cấp cho mọi hoạt động của tế bào cơ thể là:", "options": ["Glycogen", "Glucose", "ATP", "Lipid"], "answer": 2, "explain": "Cơ thể chỉ sử dụng được năng lượng dưới dạng ATP cho mọi hoạt động của tế bào."}, {"q": "Theo Rubner, nhiệt lượng giải phóng khi 1 gram chất protid được thiêu đốt trong cơ thể là:", "options": ["4,1 calo", "5,1 calo", "9,3 calo", "3,1 calo"], "answer": 0, "explain": "Theo Rubner, 1g glucid cho 4,1 calo, 1g protid cho 4,1 calo và 1g lipid cho 9,3 calo."}, {"q": "Liên kết giàu năng lượng khi bị phá vỡ sẽ giải phóng ra một lượng năng lượng là:", "options": ["2 Kcal", "5 Kcal", "10-12 Kcal", "15-20 Kcal"], "answer": 2, "explain": "Liên kết hóa trị giải phóng 5 Kcal, liên kết giàu năng lượng giải phóng 10-12 Kcal, liên kết lỏng lẻo giải phóng 2 Kcal."}, {"q": "Tác dụng động lực đặc hiệu (SDA) của chất protid làm tiêu hao năng lượng tăng thêm:", "options": ["6%", "10%", "14%", "30%"], "answer": 3, "explain": "SDA của protid là 30%, của lipid là 14%, của glucid là 6% và hỗn hợp là 10%."}, {"q": "Khi thân nhiệt tăng lên 1 độ C thì mức chuyển hoá cơ sở (CHCS) sẽ tăng lên:", "options": ["5%", "10%", "15%", "20%"], "answer": 1, "explain": "Trong các tình trạng bệnh lý, sốt làm tăng CHCS, khi thân nhiệt tăng 1 độ C thì CHCS tăng 10%."}, {"q": "Trong ngày, mức chuyển hoá cơ sở (CHCS) đạt giá trị cao nhất vào khoảng thời gian nào?", "options": ["1 - 4 giờ sáng", "7 - 9 giờ sáng", "13 - 16 giờ chiều", "20 - 22 giờ tối"], "answer": 2, "explain": "Nhịp ngày đêm làm CHCS cao nhất lúc 13-16 giờ và thấp nhất lúc 1-4 giờ sáng."}, {"q": "Trong quá trình vận cơ, tỷ lệ phần trăm hóa năng biến thành công cơ học của co cơ là:", "options": ["20%", "25%", "75%", "80%"], "answer": 1, "explain": "Trong vận cơ, 25% hóa năng chuyển thành công cơ học và 75% giải phóng dưới dạng nhiệt."}, {"q": "Đơn vị chuẩn dùng để đo chuyển hoá cơ sở là:", "options": ["Kcal/kg thể trọng/phút", "Kcal/m2 da/giờ", "Kalo/ngày", "KJ/kg/giờ"], "answer": 1, "explain": "Chuyển hóa cơ sở được tính bằng đơn vị Kcal/m2 da/giờ hoặc KJ/m2 da/giờ."}, {"q": "Theo thực nghiệm, để tăng thêm 1 gam trọng lượng cơ thể thì cần tiêu hao một năng lượng là:", "options": ["1 Kcal", "2 Kcal", "3 Kcal", "4 Kcal"], "answer": 2, "explain": "Thực nghiệm chứng minh để tăng 1 gam trọng lượng thì cần tiêu hao 3 Kcal năng lượng."}, {"q": "Quá trình phân giải các chất trung gian thành CO2 và H2O để tổng hợp ATP diễn ra chủ yếu tại bào quan nào của tế bào?", "options": ["Bào tương", "Ty lạp thể", "Mạng nội bào tương", "Bộ máy Golgi"], "answer": 1, "explain": "Tại ty lạp thể, các chất hóa học trung gian được phân giải thành CO2 và H2O và sinh ra ATP nhờ photphoryl hóa."}, {"q": "Hormon nào của tuyến tụy có tác dụng làm tăng thiêu đốt glucose ở tế bào?", "options": ["Insulin", "Glucagon", "Adrenalin", "Cortisol"], "answer": 0, "explain": "Insulin làm tăng thiêu đốt glucose ở tế bào, trong khi glucagon thúc đẩy phân giải glycogen thành glucose."}, {"q": "Hormon nào của thùy trước tuyến yên có tác dụng giảm sử dụng glucose và huy động năng lượng dự trữ dạng lipid ở mô mỡ?", "options": ["TSH", "GH", "ACTH", "Prolactin"], "answer": 1, "explain": "Hormon GH làm giảm sử dụng glucose cho sinh năng lượng và huy động năng lượng dự trữ dạng lipid ở các mô mỡ."}, {"q": "Phương pháp đo tiêu hao năng lượng nào dựa vào nguyên tắc đo lượng nhiệt tỏa ra từ cơ thể qua dòng nước chảy qua phòng?", "options": ["Phương pháp vòng mở", "Phương pháp vòng kín", "Phương pháp đo trực tiếp", "Phương pháp đo qua tiêu hóa"], "answer": 2, "explain": "Phương pháp đo trực tiếp sử dụng phòng nhiệt lượng kế để đo lượng nhiệt cơ thể làm nóng dòng nước chảy qua."}, {"q": "Trong cơ chế điều hòa chuyển hóa năng lượng ở mức tế bào, chất nào đóng vai trò điều hòa ngược (feedback) làm tăng tốc độ phản ứng sinh năng lượng khi nồng độ của nó tăng cao?", "options": ["ATP", "ADP", "CO2", "Glucose"], "answer": 1, "explain": "Nhu cầu năng lượng được điều hòa qua feedback bởi ADP; hàm lượng ADP càng cao thì tốc độ phản ứng sinh năng lượng càng tăng."}, {"q": "Bilan năng lượng âm xảy ra khi nào?", "options": ["Năng lượng ăn vào bằng năng lượng tiêu hao", "Năng lượng ăn vào lớn hơn năng lượng tiêu hao", "Năng lượng ăn vào nhỏ hơn năng lượng tiêu hao", "Cơ thể tăng trọng nhanh và béo lên"], "answer": 2, "explain": "Bilan năng lượng âm là khi năng lượng ăn vào nhỏ hơn tiêu hao, gây gầy sút, thường do thiếu ăn, rối loạn hấp thu, sốt."}, {"q": "Trung tâm cao cấp của hệ thần kinh thực vật có ảnh hưởng trực tiếp tới chuyển hóa năng lượng và điều nhiệt là:", "options": ["Vỏ não", "Vùng dưới đồi", "Tiểu não", "Cầu não"], "answer": 1, "explain": "Vùng dưới đồi là trung tâm cao cấp của hệ thần kinh thực vật, có trung tâm điều nhiệt nên ảnh hưởng tới chuyển hóa năng lượng."}, {"q": "Lượng sữa trung bình mà người mẹ cần bài tiết mỗi ngày khi nuôi con bú là:", "options": ["100 - 200 ml", "300 - 400 ml", "500 - 600 ml", "800 - 1000 ml"], "answer": 2, "explain": "Khi nuôi con, người mẹ cần bài tiết sữa trung bình là 500 - 600 ml sữa mỗi ngày."}, {"q": "Năng lượng tiêu hao trung bình mỗi ngày cần cung cấp thêm cho người mẹ đang cho con bú để bài tiết sữa là:", "options": ["100 - 200 Kcal", "250 - 350 Kcal", "450 - 550 Kcal", "700 - 800 Kcal"], "answer": 2, "explain": "Năng lượng tiêu hao cho bài tiết sữa khoảng 450 - 550 Kcal mỗi ngày, là số năng lượng cần cung cấp thêm."}, {"q": "Tổng năng lượng tiêu hao tăng lên trung bình cho toàn bộ một lần mang thai là khoảng:", "options": ["10 000 Kcal", "30 000 Kcal", "60 000 Kcal", "100 000 Kcal"], "answer": 2, "explain": "Tất cả năng lượng tiêu hao cho một lần mang thai tăng lên trung bình khoảng 60 000 Kcal."}, {"q": "Giá trị sinh nhiệt của 1 lít oxy trong điều kiện cơ sở (dùng trong phương pháp vòng kín) là:", "options": ["4,100 Kcal", "4,825 Kcal", "5,047 Kcal", "9,300 Kcal"], "answer": 1, "explain": "Giá trị sinh nhiệt của 1 lít oxy trong điều kiện cơ sở là 4,825 Kcal."}, {"q": "Phát biểu nào sau đây KHÔNG đúng về chuyển hóa năng lượng trong cơ thể?", "options": ["Năng lượng không sinh ra thêm và không mất đi mà chỉ chuyển hóa", "Cơ thể có một bộ máy riêng để chuyển hóa năng lượng chung cho toàn cơ thể", "Hóa năng thức ăn là nguồn năng lượng duy nhất cung cấp cho cơ thể", "ATP là nguồn năng lượng trực tiếp cung cấp cho mọi hoạt động của tế bào"], "answer": 1, "explain": "Cơ thể không có một bộ máy riêng để chuyển hóa năng lượng chung, mà nó xảy ra ở mọi tế bào."}, {"q": "Trong các chất dinh dưỡng đưa vào cơ thể, chất nào sau đây NGOẠI TRỪ (không phải là chất sinh năng lượng)?", "options": ["Glucid", "Protid", "Lipid", "Vitamin"], "answer": 3, "explain": "Chỉ có glucid, protid, lipid là những chất cung cấp năng lượng, còn vitamin và muối khoáng không sinh năng lượng."}, {"q": "Các yếu tố sau đây đều làm tăng chuyển hoá cơ sở (CHCS), NGOẠI TRỪ:", "options": ["Tuổi cao", "Sốt", "Ưu năng tuyến giáp", "Trạng thái lo lắng, căng thẳng"], "answer": 0, "explain": "Tuổi càng cao thì chuyển hóa cơ sở càng giảm, chứ không làm tăng CHCS."}, {"q": "Các nguyên nhân sau đây làm tiêu hao năng lượng cho sự phát triển cơ thể, NGOẠI TRỪ:", "options": ["Cơ thể đang trưởng thành", "Phục hồi sau ốm", "Luyện tập thân thể", "Ngủ sâu ban đêm"], "answer": 3, "explain": "Ngủ sâu ban đêm làm giảm chuyển hóa cơ sở và giảm tiêu hao năng lượng, không thuộc tiêu hao cho phát triển cơ thể."}, {"q": "Hormon nào sau đây của tuyến nội tiết KHÔNG có tác dụng làm tăng chuyển hóa năng lượng?", "options": ["T3, T4 (tuyến giáp)", "Adrenalin (tủy thượng thận)", "Insulin (tuyến tụy)", "GH (thùy trước tuyến yên - giảm sử dụng glucose)"], "answer": 3, "explain": "Hormon GH làm giảm sử dụng glucose cho sinh năng lượng, không phải hormon làm tăng chuyển hóa năng lượng trực tiếp như T3, T4, Adrenalin, Insulin."}, {"q": "Các dạng năng lượng sinh công trong cơ thể bao gồm các dạng sau, NGOẠI TRỪ:", "options": ["Năng lượng sinh công hóa học", "Năng lượng sinh công cơ học", "Nhiệt năng", "Năng lượng sinh công điện"], "answer": 2, "explain": "Nhiệt năng là dạng năng lượng không sinh công, không thuộc nhóm năng lượng sinh công."}, {"q": "Các yếu tố ảnh hưởng tới tiêu hao năng lượng trong vận cơ bao gồm, NGOẠI TRỪ:", "options": ["Cường độ của vận cơ", "Tư thế vận cơ trong lao động", "Mức độ thành thạo trong vận cơ", "Nhịp sinh học ngày đêm"], "answer": 3, "explain": "Nhịp ngày đêm ảnh hưởng tới chuyển hóa cơ sở, không phải là yếu tố ảnh hưởng trực tiếp đến tiêu hao năng lượng trong vận cơ."}, {"q": "Phương pháp đo gián tiếp tiêu hao năng lượng qua các thông số hô hấp bao gồm các phương pháp sau, NGOẠI TRỪ:", "options": ["Phương pháp vòng mở", "Phương pháp vòng kín", "Phương pháp phòng nhiệt lượng kế", "Phương pháp đo thương số hô hấp qua túi thở"], "answer": 2, "explain": "Phương pháp phòng nhiệt lượng kế là phương pháp đo trực tiếp, không phải phương pháp hô hấp gián tiếp."}, {"q": "Một bệnh nhân nam 30 tuổi đến khám vì gầy sút cân nhanh, ăn nhiều nhưng vẫn sụt cân, nhịp tim nhanh. Bác sĩ chẩn đoán bệnh nhân có rối loạn chuyển hóa năng lượng do ưu năng tuyến giáp. Cơ chế làm tăng chuyển hóa năng lượng của hormon tuyến giáp (T3, T4) là gì?", "options": ["Thúc đẩy quá trình oxy hóa ở các ty lạp thể", "Tăng phân giải glycogen thành glucose ở gan", "Thúc đẩy chuyển acid amin thành glucid", "Giảm sử dụng glucose và huy động lipid"], "answer": 0, "explain": "Hormon tuyến giáp (T3, T4) thúc đẩy quá trình oxy hóa ở các ty lạp thể nên làm tăng chuyển hoá năng lượng."}, {"q": "Một vận động viên đang chạy đua cự ly ngắn, năng lượng tích trữ dưới dạng ATP trong cơ bắp bị tiêu hao nhanh chóng. Theo lý thuyết về chuyển hóa năng lượng trong vận cơ, tỷ lệ năng lượng hóa năng chuyển thành công cơ học co cơ chiếm bao nhiêu?", "options": ["20%", "25%", "75%", "90%"], "answer": 1, "explain": "Trong các hoạt động vận cơ, 25% hóa năng chuyển thành công cơ học của co cơ và 75% giải phóng dạng nhiệt."}, {"q": "Khi tiến hành đo năng lượng tiêu hao bằng phương pháp vòng mở trong 10 phút, thể tích khí oxy tiêu thụ tính được là 4 lít, thể tích CO2 sinh ra là 4 lít. Thương số hô hấp (R) và giá trị sinh nhiệt của oxy tương ứng là:", "options": ["R = 0,8 - sinh nhiệt 4,80", "R = 1,0 - sinh nhiệt 5,047", "R = 0,7 - sinh nhiệt 4,69", "R = 1,2 - sinh nhiệt 5,20"], "answer": 1, "explain": "Thương số hô hấp R = VCO2/VO2 = 4/4 = 1, giá trị sinh nhiệt của oxy tương ứng trong bài giảng là 5,047."}, {"q": "Một người lao động nặng lâu năm có kỹ thuật tay nghề rất thành thạo so với người mới học việc cùng làm một công việc. Hiện tượng tiêu hao năng lượng cho vận cơ ở người thành thạo thấp hơn là do:", "options": ["Số cơ co không cần thiết được bớt đi nhờ sự thành thạo", "Tư thế lao động chưa thoải mái", "Cường độ lao động tăng cao hơn", "Quá trình oxy hóa tại ty lạp thể bị ức chế"], "answer": 0, "explain": "Mức độ thành thạo càng cao thì tiêu hao năng lượng càng thấp vì số cơ co không cần thiết bớt đi."}, {"q": "Một sinh viên y khoa thức khuya ôn thi căng thẳng, lo lắng trước kỳ thi. Hiện trạng này làm tăng chuyển hóa cơ sở chủ yếu thông qua cơ chế nào?", "options": ["Tăng tiết epinephrin và tăng trương lực cơ dù nghỉ ngơi", "Giảm trương lực thần kinh giao cảm và giãn cơ", "Giảm nồng độ hormon tuyến giáp trong máu", "Tăng tích lũy lipid ở các mô mỡ"], "answer": 0, "explain": "Lo lắng và căng thẳng làm tăng CHCS do làm tăng tiết epinephrin và tăng trương lực cơ dù nghỉ ngơi."}, {"q": "Trẻ em trong giai đoạn tuổi dậy thì có sự thay đổi về mức chuyển hóa cơ sở (CHCS) theo lứa tuổi được mô tả trong bài giảng là:", "options": ["CHCS tăng rất cao không ổn định", "CHCS giảm ít hơn so với các lứa tuổi khác", "CHCS hằng định tuyệt đối như người trưởng thành", "CHCS tăng cao đột ngột rồi ngừng hẳn"], "answer": 1, "explain": "Bài giảng nêu rõ ở tuổi dậy thì và trước dậy thì CHCS giảm ít hơn."}, {"q": "Một bệnh nhân bị ngộ độc nặng dẫn đến thân nhiệt tăng quá 42 độ C, các protein trong tế bào bị biến tính đặc biệt là các enzym. Hậu quả trực tiếp đối với nhiệt năng trong cơ thể là:", "options": ["Nhiệt năng không còn được tạo ra nữa", "Nhiệt năng là dạng năng lượng phải được thường xuyên loại trừ khỏi cơ thể nhưng khi quá cao sẽ gây biến tính protein", "Nhiệt năng được chuyển hóa hoàn toàn thành công cơ học", "Nhiệt năng tăng sinh ATP bù trừ cho tế bào"], "answer": 1, "explain": "Thân nhiệt vượt quá 42 độ C làm protein biến tính, nhiệt năng là dạng năng lượng phải được thường xuyên loại trừ khỏi cơ thể."}];
+const rawData = [{"q": "Nguồn năng lượng trực tiếp duy nhất cung cấp cho mọi hoạt động của tế bào trong cơ thể là chất nào?", "options": ["Glucid", "ATP", "Lipid", "Protid"], "answer": 1, "explain": "Đúng: ATP là chất giàu năng lượng, là nguồn trực tiếp cung cấp cho mọi hoạt động của tế bào. Sai: Glucid, lipid, protid phải qua quá trình phân giải để tổng hợp thành ATP rồi cơ thể mới sử dụng được.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Khi phá vỡ liên kết giàu năng lượng trong phân tử hóa học, mức năng lượng giải phóng ra là bao nhiêu?", "options": ["2 Kcalo", "5 Kcal", "10-12 Kcalo", "15-20 Kcal"], "answer": 2, "explain": "Đúng: Liên kết giàu năng lượng giải phóng 10-12 Kcalo. Sai: 5 Kcal là liên kết hóa trị, 2 Kcal là liên kết lỏng lẻo, 15-20 Kcal không khớp với bài giảng.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Hiệu suất sử dụng hóa năng thành các loại công trong cơ thể (phần trăm hóa năng sinh công) chiếm tỷ lệ bao nhiêu?", "options": ["20%", "25%", "75%", "80%"], "answer": 0, "explain": "Đúng: 80% hóa năng sinh ra các loại công biến thành nhiệt, do đó hiệu suất sử dụng công là 20%. Sai: 25% là tỷ lệ hóa năng chuyển thành công cơ học trong vận cơ, 75% và 80% không phải hiệu suất sử dụng chung.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Theo Rubner, nhiệt lượng của 1 gram lipid khi được thiêu đốt trong cơ thể là bao nhiêu?", "options": ["3,0 calo", "4,1 calo", "5,1 calo", "9,3 calo"], "answer": 3, "explain": "Đúng: Theo Rubner, 1 gram lipid cho 9,3 calo. Sai: 4,1 calo là của glucid và protid, 5,1 calo là giá trị thiêu đốt protid bằng bom nhiệt lượng kế, 3,0 calo không đúng số liệu bài giảng.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Tác dụng động lực đặc hiệu (SDA) của protid làm tiêu hao năng lượng tăng thêm bao nhiêu phần trăm?", "options": ["6%", "10%", "14%", "30%"], "answer": 3, "explain": "Đúng: Protid làm tiêu hao năng lượng thêm 30% (SDA protein = 30%). Sai: 6% là của glucid, 14% là của lipid, 10% là SDA chung của chế độ ăn hỗn hợp.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Đơn vị đo chuẩn của chuyển hoá cơ sở (CHCS) thuận tiện cho chẩn đoán và điều trị là gì?", "options": ["Kcal/Kg thể trọng/1 phút", "Kcal/m2 da/giờ", "Kcal/24 giờ", "KJ/Kg/giờ"], "answer": 1, "explain": "Đúng: Đơn vị đo CHCS là Kcal/m2 da/giờ (hoặc KJ/m2 da/giờ). Sai: Kcal/Kg/phút là đơn vị tính năng lượng vận cơ, các đáp án khác không đúng đơn vị chuẩn của CHCS.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Trong điều kiện bệnh lý, khi thân nhiệt tăng lên 1°C thì mức chuyển hoá cơ sở (CHCS) sẽ thay đổi như thế nào?", "options": ["Tăng 1%", "Giảm 1%", "Tăng 10%", "Giảm 10%"], "answer": 2, "explain": "Đúng: Sốt làm tăng CHCS, khi thân nhiệt tăng 1°C thì CHCS tăng 10%. Sai: Các đáp án tăng 1%, giảm 1% hoặc giảm 10% sai lệch với số liệu bài giảng.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Theo kết quả thực nghiệm, để tăng 1 gam trọng lượng cơ thể thì cần tiêu hao bao nhiêu năng lượng?", "options": ["1 Kcal", "3 Kcal", "4,1 Kcal", "9,3 Kcal"], "answer": 1, "explain": "Đúng: Thực nghiệm chứng minh để tăng 1 gam trọng lượng cần tiêu hao 3 Kcal năng lượng. Sai: 1 Kcal, 4,1 Kcal và 9,3 Kcal không phải là số liệu năng lượng cho phát triển tăng trọng lượng này.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Năng lượng tiêu hao trung bình mỗi ngày cho quá trình bài tiết sữa khi người mẹ đang cho con bú là bao nhiêu?", "options": ["100 - 200 Kcal", "250 - 350 Kcal", "450 - 550 Kcal", "60.000 Kcal"], "answer": 2, "explain": "Đúng: Năng lượng tiêu hao bài tiết sữa trung bình mỗi ngày khoảng 450 - 550 Kcal. Sai: 60.000 Kcal là tổng năng lượng tăng lên cho toàn bộ một lần mang thai, các mức khác sai số.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Phương pháp đo tiêu hao năng lượng trực tiếp (phòng nhiệt lượng kế) dựa trên nguyên tắc nào?", "options": ["Đo lượng oxy tiêu thụ và CO2 sinh ra", "Đo lượng nhiệt thoát ra khỏi cơ thể làm nóng dòng nước", "Lấy năng lượng ăn vào trừ năng lượng bài tiết qua phân", "Đo thương số hô hấp qua mặt nạ van một chiều"], "answer": 1, "explain": "Đúng: Đo trực tiếp đo lượng nhiệt cơ thể làm nóng dòng nước chảy qua phòng để tính lượng nhiệt tỏa ra. Sai: Đo oxy tiêu thụ, CO2 hoặc khẩu phần là nguyên tắc của phương pháp đo gián tiếp.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Trong phương pháp đo gián tiếp qua thông số hô hấp vòng kín (đo chuyển hóa cơ sở), chất nào được sử dụng để hấp phụ hoàn toàn khí CO2 và hơi nước?", "options": ["Natri chloride", "Vôi soda", "Đồng sulfate", "Axit sulfuric"], "answer": 1, "explain": "Đúng: Vôi soda trong bình có tác dụng hấp phụ hết CO2 và hơi nước ở chu trình vòng kín. Sai: Các chất hóa học khác không được dùng cho mục đích này trong bài giảng.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Cơ chế điều hòa chuyển hóa năng lượng ở mức tế bào được thực hiện thông qua cơ chế feedback bởi sản phẩm nào?", "options": ["ATP", "ADP", "AMP", "CO2"], "answer": 1, "explain": "Đúng: Nhu cầu năng lượng được điều hòa qua feedback bởi sản phẩm ADP; hàm lượng ADP càng cao tốc độ phản ứng sinh năng lượng càng tăng. Sai: ATP là chất sinh năng lượng, AMP và CO2 không phải trung tâm cơ chế feedback này.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Hormon nào của tuyến tụy có tác dụng làm tăng thiêu đốt glucose ở tế bào?", "options": ["Insulin", "Glucagon", "Adrenalin", "Cortisol"], "answer": 0, "explain": "Đúng: Insulin làm tăng thiêu đốt glucose ở tế bào. Sai: Glucagon thúc đẩy phân giải glycogen ở gan thành glucose, adrenalin và cortisol thuộc tuyến thượng thận.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Hormon nào của thùy trước tuyến yên có tác dụng giảm sử dụng glucose cho mục đích sinh năng lượng và huy động năng lượng dự trữ dưới dạng lipid ở các mô mỡ?", "options": ["TSH", "GH", "ACTH", "Prolactin"], "answer": 1, "explain": "Đúng: Hormon GH của thùy trước tuyến yên làm giảm sử dụng glucose, huy động lipid ở mô mỡ. Sai: TSH, ACTH, Prolactin có chức năng nội tiết khác không khớp với phát biểu trên.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Khái niệm phản ánh mối tương quan ổn định giữa năng lượng ăn vào và năng lượng tiêu hao được gọi là gì?", "options": ["Chuyển hóa cơ sở", "Bilan năng lượng", "Thương số hô hấp", "Tác dụng động lực đặc hiệu"], "answer": 1, "explain": "Đúng: Bilan năng lượng là mối tương quan giữa năng lượng ăn vào và năng lượng tiêu hao. Sai: CHCS, thương số hô hấp hay SDA là các chỉ số thành phần khác.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Thời điểm nào trong nhịp ngày đêm có mức chuyển hoá cơ sở (CHCS) đạt giá trị cao nhất?", "options": ["1 - 4 giờ sáng", "7 - 9 giờ sáng", "13 - 16 giờ trong ngày", "21 - 23 giờ đêm"], "answer": 2, "explain": "Đúng: CHCS cao nhất lúc 13 - 16 giờ trong ngày. Sai: 1 - 4 giờ sáng là lúc CHCS thấp nhất, các khung giờ khác không phải mốc cực đại trong bài giảng.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Khi môi trường xung quanh ở điều kiện lạnh, sự tiêu hao năng lượng của cơ thể thay đổi như thế nào?", "options": ["Phải tăng lên để bù cho số nhiệt năng bị khuếch tán ra môi trường", "Giảm xuống để giữ nhiệt", "Không thay đổi", "Giảm quá trình chuyển hóa để chống lạnh"], "answer": 0, "explain": "Đúng: Môi trường lạnh làm tiêu hao năng lượng tăng lên để bù nhiệt năng khuếch tán. Sai: Giảm xuống hoặc không thay đổi sẽ làm hạ thân nhiệt; giảm chuyển hóa là phản ứng ở môi trường nóng.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Nguyên nhân gây ra các bệnh lý rối loạn chuyển hóa năng lượng thường do nguyên nhân nào sau đây?", "options": ["Rối loạn hoạt động nội tiết", "Thừa oxy trong máu", "Tăng tiết nước bọt", "Giảm thông số hô hấp vòng mở"], "answer": 0, "explain": "Đúng: Rối loạn chuyển hóa năng lượng thường do rối loạn hoạt động nội tiết (như ưu/nhược tuyến giáp, tuyến yên, tuyến tụy). Sai: Các yếu tố khác không phải nguyên nhân chủ yếu gây bệnh lý chuyển hóa năng lượng theo bài giảng.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Theo bài giảng, trong các phát biểu sau về đặc điểm của các dạng năng lượng trong cơ thể, phát biểu nào sau đây KHÔNG ĐÚNG?", "options": ["Nhiệt năng là dạng năng lượng không sinh công và được sinh ra trực tiếp từ hóa năng tế bào.", "Liên kết hóa trị khi bị phá vỡ giải phóng mức năng lượng là 5 Kcal.", "Liên kết lỏng lẻo khi bị phá vỡ giải phóng mức năng lượng là từ 10 đến 12 Kcalo.", "Tế bào sống không có bộ máy sử dụng nhiệt để sinh công."], "answer": 2, "explain": "Đúng: Liên kết lỏng lẻo chỉ giải phóng 2 Kcal, trong khi mức 10-12 Kcalo là của liên kết giàu năng lượng. Do đó C sai. Sai: Các phương án A, B, và D đều hoàn toàn chính xác theo mục 1.1 và 1.5 của bài giảng.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Khi xem xét các khu vực diễn ra quá trình chuyển hóa năng lượng tại tế bào, phát biểu nào sau đây là SAI?", "options": ["Tại bào tương, các chất hấp thu hầu hết được chuyển thành các chất hóa học trung gian và một phần thành hóa năng của ATP.", "Tại ty lạp thể, các chất hóa học trung gian được phân giải thành CO2 và H2O nhờ các phản ứng photphoryl hóa.", "Tại mạng nội bào tương, ATP cung cấp năng lượng để tổng hợp các chất tạo hình, chất dự trữ và chất bài tiết.", "Tại màng tế bào, quá trình tổng hợp ATP diễn ra chủ yếu để cung cấp cho việc duy trì điện thế nghỉ."], "answer": 3, "explain": "Đúng: Bài giảng chỉ đề cập chuyển hóa năng lượng diễn ra ở 3 khu vực là bào tương, ty lạp thể và mạng nội bào tương; không nhắc đến việc tổng hợp ATP chủ yếu tại màng tế bào. Sai: Các phương án A, B, C đều bám sát nội dung mục 3 của bài giảng.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Trong các yếu tố ảnh hưởng đến mức chuyển hóa cơ sở (CHCS), yếu tố nào sau đây NGOẠI TRỪ làm tăng hoặc thay đổi CHCS theo chiều hướng được liệt kê trong bài giảng?", "options": ["Trạng thái lo lắng và căng thẳng làm tăng CHCS.", "Tình trạng vô cảm, trầm cảm hoặc lúc ngủ làm giảm CHCS.", "Giai đoạn nửa sau của chu kỳ kinh nguyệt làm giảm CHCS.", "Tình trạng sốt làm tăng CHCS (thân nhiệt tăng 1°C thì CHCS tăng 10%)."], "answer": 2, "explain": "Đúng: Theo bài giảng, ở nửa sau của chu kỳ kinh nguyệt và khi có thai thì CHCS cao hơn bình thường (tăng chứ không phải giảm). Do đó C là phát biểu SAI. Sai: Các phương án A, B, D đều đúng với nội dung bài giảng về CHCS.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Khi phân tích các nguyên nhân làm tiêu hao năng lượng cho vận cơ và các yếu tố ảnh hưởng, phát biểu nào sau đây là SAI?", "options": ["Cường độ vận cơ càng lớn thì tiêu hao năng lượng càng cao.", "Tư thế trong lao động càng thoải mái dễ chịu thì số cơ co càng ít và năng lượng tiêu hao càng ít.", "Mức độ thành thạo trong vận cơ càng cao thì tiêu hao năng lượng cho vận cơ càng cao.", "Trong vận cơ, 25% hóa năng chuyển thành công cơ học của co cơ và 75% giải phóng dưới dạng nhiệt."], "answer": 2, "explain": "Đúng: Mức độ thành thạo trong vận cơ càng cao thì tiêu hao năng lượng càng THẤP (vì số cơ co không cần thiết bớt đi), chứ không phải cao hơn. Do đó C sai. Sai: Các phương án A, B, D đúng với mục 4.1.2.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Về tác dụng động lực đặc hiệu (SDA) của thức ăn, phát biểu nào sau đây KHÔNG ĐÚNG?", "options": ["SDA của protein làm tiêu hao năng lượng tăng thêm 30%.", "SDA của lipid làm tiêu hao năng lượng tăng thêm 14%.", "SDA của glucid làm tiêu hao năng lượng tăng thêm 6%.", "Với chế độ ăn hỗn hợp, SDA chung của cơ thể chiếm khoảng 25%."], "answer": 3, "explain": "Đúng: Theo bài giảng, với chế độ ăn hỗn hợp thì SDA chung chỉ là 10%, không phải 25%. Do đó D là phát biểu sai. Sai: Các phương án A, B, C đều khớp hoàn toàn với số liệu trong mục 4.1.4.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Trong các cơ chế điều hòa chuyển hóa năng lượng ở mức toàn cơ thể thông qua hệ nội tiết, phát biểu nào sau đây là SAI?", "options": ["Hormon tuyến giáp (T3, T4) thúc đẩy quá trình oxy hóa ở các ty lạp thể nên làm tăng chuyển hóa năng lượng.", "Hormon tuyến tủy thượng thận (Adrenalin, Noradrenalin) làm tăng phân giải glycogen thành glucose.", "Hormon GH của thùy trước tuyến yên làm tăng sử dụng glucose cho mục đích sinh năng lượng.", "Hormon tuyến vỏ thượng thận thúc đẩy chuyển axit amin thành glucid."], "answer": 2, "explain": "Đúng: Hormon GH của thùy trước tuyến yên có tác dụng GIẢM sử dụng glucose cho mục đích sinh năng lượng và huy động năng lượng dự trữ dưới dạng lipid ở các mô mỡ. Do đó C sai. Sai: A, B, D đúng với mục 6.2.2.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Khi xem xét các phương pháp đo tiêu hao năng lượng, phát biểu nào sau đây về phương pháp đo trực tiếp (phòng nhiệt lượng kế) là KHÔNG ĐÚNG?", "options": ["Dựa trên nguyên tắc năng lượng tiêu hao khỏi cơ thể ở tất cả các dạng đều chuyển thành nhiệt năng.", "Nhiệt lượng cơ thể làm nóng dòng nước chảy qua phòng để tính lượng nhiệt tỏa ra.", "Phương pháp này có độ chính xác rất cao và được sử dụng làm phương pháp chuẩn để đánh giá các phương pháp khác.", "Phương pháp đòi hỏi thiết bị đơn giản, gọn nhẹ và đối tượng đo có thể thực hiện dễ dàng trong vài giờ."], "answer": 3, "explain": "Đúng: Nhược điểm của phương pháp này là đòi hỏi thiết bị đo phức tạp, cồng kềnh, đối tượng đo phải làm việc trong phòng nhiều ngày. Do đó D sai. Sai: A, B, C đều đúng theo mục 5.1.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Trong phương pháp đo gián tiếp qua thông số hô hấp vòng kín (đo chuyển hóa cơ sở), phát biểu nào sau đây mô tả SAI về đặc điểm của phương pháp?", "options": ["Người đo hô hấp trong một chu trình khép kín và hít oxy nguyên chất trong bình chứa.", "Khi thở ra, khí CO2 và hơi nước được vôi soda trong bình hấp phụ hết.", "Phương pháp này cho phép đo trực tiếp lượng CO2 sinh ra để tính chính xác thương số hô hấp.", "Dựa vào giá trị sinh nhiệt của 1 lít oxy trong điều kiện cơ sở là 4,825 KCal để tính năng lượng tiêu hao."], "answer": 2, "explain": "Đúng: Theo bài giảng, phương pháp vòng kín KHÔNG biết được lượng CO2 sinh ra nên không tính được thương số hô hấp. Do đó C sai. Sai: A, B, D đúng với mục 5.2.1.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Khi đánh giá về Bilan năng lượng và các trạng thái chuyển hóa năng lượng của cơ thể, phát biểu nào sau đây NGOẠI TRỪ?", "options": ["Bilan năng lượng dương nghĩa là năng lượng ăn vào lớn hơn năng lượng tiêu hao.", "Bilan năng lượng dương giúp cơ thể tăng trọng nhanh và béo lên.", "Bilan năng lượng âm nghĩa là năng lượng ăn vào nhỏ hơn năng lượng tiêu hao, thường gặp khi thiếu ăn, sốt.", "Cả Bilan năng lượng âm hoặc dương đều là trạng thái lý tưởng được cơ thể duy trì để tăng sức khỏe tối ưu."], "answer": 3, "explain": "Đúng: Theo bài giảng, 'Cả Bilan năng lượng âm hoặc dương đều không có lợi cho cơ thể'. Do đó D là phát biểu sai. Sai: A, B, C đúng với nội dung mục 6.2.2.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Một bệnh nhân nam 35 tuổi đến khám tại Bệnh viện Đa khoa Đại học Y Dược Thái Bình với các triệu chứng gầy sút cân nhanh mặc dù ăn uống tốt, nhịp tim nhanh, thân nhiệt tăng nhẹ. Dựa vào sinh lý chuyển hóa năng lượng, nguyên nhân nào sau đây giải thích phù hợp nhất cho tình trạng gầy sút của bệnh nhân?", "options": ["Bilan năng lượng dương do ưu năng tuyến giáp làm tăng quá trình oxy hóa.", "Bilan năng lượng âm do ưu năng tuyến giáp làm tăng mạnh mức chuyển hóa năng lượng.", "Bilan năng lượng âm do nhược năng tuyến tụy làm giảm hoàn toàn dự trữ glycogen.", "Bilan năng lượng dương do tăng tiết hormon GH làm huy động lipid mô mỡ."], "answer": 1, "explain": "Đúng: Ưu năng tuyến giáp làm tăng chuyển hóa cơ sở và tăng tiêu hao năng lượng, khiến năng lượng tiêu hao vượt quá năng lượng ăn vào (Bilan năng lượng âm), dẫn đến gầy sút cân. Sai: A sai vì đây là Bilan âm; C và D không khớp hoàn toàn với bệnh cảnh ưu năng tuyến giáp.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Một phụ nữ mang thai ở những tháng cuối đến tư vấn dinh dưỡng tại phòng khám. Theo các dữ liệu sinh lý năng lượng trong bài giảng, năng lượng tiêu hao trung bình tăng lên ước tính cho TOÀN BỘ quá trình mang thai này là bao nhiêu?", "options": ["Khoảng 15.000 Kcal.", "Khoảng 30.000 Kcal.", "Khoảng 60.000 Kcal.", "Khoảng 120.000 Kcal."], "answer": 2, "explain": "Đúng: Bài giảng nêu rõ tổng năng lượng tiêu hao cho một lần mang thai tăng lên trung bình khoảng 60.000 Kcal. Sai: Các đáp án 15.000, 30.000 và 120.000 Kcal không khớp với số liệu trong bài.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Một sản phụ đang trong thời kỳ nuôi con bằng sữa mẹ, trung bình mỗi ngày bài tiết khoảng 550 ml sữa. Theo bài giảng, mức năng lượng cần cung cấp thêm cho người mẹ này mỗi ngày là bao nhiêu để bù đắp lượng năng lượng tiêu hao cho quá trình bài tiết sữa?", "options": ["Khoảng 100 - 200 Kcal.", "Khoảng 250 - 350 Kcal.", "Khoảng 450 - 550 Kcal.", "Khoảng 700 - 800 Kcal."], "answer": 2, "explain": "Đúng: Bài giảng quy định năng lượng tiêu hao cho quá trình bài tiết sữa trung bình mỗi ngày khoảng 450 - 550 Kcal. Sai: Các mức 100-200, 250-350 và 700-800 Kcal không đúng với dữ liệu bài giảng.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Trong một nghiên cứu thực nghiệm trên động vật tại trường Đại học Y Dược Thái Bình, các nhà nghiên cứu muốn tính toán năng lượng tiêu hao cho sự phát triển cơ thể. Nếu một con vật thí nghiệm tăng thêm 2 gam trọng lượng cơ thể, lượng năng lượng cần tiêu hao là bao nhiêu?", "options": ["2 Kcal.", "3 Kcal.", "6 Kcal.", "9 Kcal."], "answer": 2, "explain": "Đúng: Theo thực nghiệm trong bài giảng, để tăng 1 gam trọng lượng cơ thể thì cần tiêu hao 3 Kcal, vậy tăng 2 gam cần 2 x 3 = 6 Kcal. Sai: Các đáp án 2, 3 và 9 Kcal sai phép tính hoặc sai hằng số.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Tiến hành đo tiêu hao năng lượng bằng phương pháp vòng mở trong 10 phút, thu được thể tích khí thở ra là 100 lít với thành phần khí O2 hít vào là 20%, O2 thở ra là 16%; CO2 hít vào là 0%, CO2 thở ra là 4%. Thương số hô hấp (RER) và giá trị sinh nhiệt của oxy tương ứng là bao nhiêu?", "options": ["RER = 0,71; giá trị sinh nhiệt là 4,686 Kcal.", "RER = 0,85; giá trị sinh nhiệt là 4,800 Kcal.", "RER = 1,0; giá trị sinh nhiệt của oxy là 5,047 Kcal.", "RER = 1,20; giá trị sinh nhiệt là 5,300 Kcal."], "answer": 2, "explain": "Đúng: Thể tích O2 tiêu thụ = (20%-16%)*100 = 4 lít; Thể tích CO2 sinh ra = (4%-0%)*100 = 4 lít. Thương số hô hấp = 4/4 = 1. Giá trị sinh nhiệt tương ứng với RER = 1 là 5,047 (theo ví dụ cụ thể trong mục 5.2.1). Sai: Các phương án khác sai thương số hô hấp hoặc sai hằng số sinh nhiệt.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Một người bệnh có thân nhiệt tăng lên tới 40°C do tình trạng nhiễm trùng nặng (thân nhiệt bình thường là 37°C). Dựa vào các yếu tố ảnh hưởng đến chuyển hóa cơ sở, mức chuyển hóa cơ sở của bệnh nhân này sẽ thay đổi như thế nào so với bình thường?", "options": ["Tăng lên 10%.", "Tăng lên 20%.", "Tăng lên 30%.", "Không thay đổi."], "answer": 2, "explain": "Đúng: Thân nhiệt tăng 1°C làm CHCS tăng 10%. Ở bệnh nhân này, thân nhiệt tăng 3°C (từ 37°C lên 40°C), do đó mức CHCS sẽ tăng lên 3 x 10% = 30%. Sai: Các mức 10%, 20% hoặc không đổi là tính sai dựa trên công thức độ chênh lệch thân nhiệt.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Xét về cơ chế điều hòa chuyển hóa năng lượng ở mức tế bào, khi một tế bào cơ đang co bóp mạnh thực hiện công cơ học, hàm lượng chất nào trong tế bào tăng lên sẽ đóng vai trò kích thích (feedback) làm tăng tốc độ phản ứng sinh năng lượng?", "options": ["ATP (Adenosin Triphosphat).", "ADP (Adenosin Diphosphat).", "Glucose tự do.", "Glycogen dự trữ."], "answer": 1, "explain": "Đúng: Nhu cầu năng lượng trong tế bào được điều hòa qua cơ chế feedback bởi sản phẩm tiêu tốn năng lượng là ADP; hàm lượng ADP càng cao thì tốc độ phản ứng sinh năng lượng càng tăng (mục 6.1). Sai: ATP là chất dự trữ/cung cấp trực tiếp; glucose và glycogen không phải là tín hiệu feedback trực tiếp này.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}, {"q": "Một sinh viên năm thứ hai thực hiện khẩu phần ăn kiêng nghiêm ngặt dẫn đến tình trạng năng lượng ăn vào liên tục thấp hơn mức năng lượng cơ thể tiêu hao trong nhiều tuần. Theo sinh lý chuyển hóa năng lượng, cơ thể sinh viên này sẽ rơi vào trạng thái nào?", "options": ["Bilan năng lượng dương, tích lũy mỡ dưới da tăng lên.", "Bilan năng lượng âm, gây gầy sút và giảm trọng lượng cơ thể.", "Bilan năng lượng cân bằng do cơ thể tự động hạ thấp CHCS về bằng 0.", "Bilan năng lượng dương do tăng tổng hợp protein từ cơ."], "answer": 1, "explain": "Đúng: Năng lượng ăn vào nhỏ hơn năng lượng tiêu hao gọi là Bilan năng lượng âm, làm cơ thể gầy sút và giảm trọng lượng (mục 6.2.2). Sai: A và D là mô tả của bilan dương; C là sai về mặt sinh lý vì CHCS không thể hạ về 0.", "topic": "[Module 3] Buổi 2 - Nội dung bài giảng\nTrang"}];
+const STORE_KEY = 'tbump_quiz_' + location.pathname;
+let saved = {wrong: [], mastered: []};
+try { saved = JSON.parse(localStorage.getItem(STORE_KEY) || '{"wrong":[],"mastered":[]}'); } catch(e) {}
+let wrongIds = new Set(saved.wrong || []);
+let masteredIds = new Set(saved.mastered || []);
+
+let current = rawData.map((x, i) => ({...x, _id: i}));
 let score = 0, doneCount = 0;
-const root = document.getElementById('quiz');
-data.forEach((item, idx) => {
-  const card = document.createElement('div');
-  card.className = 'card';
-  card.innerHTML = `<div><b>Câu ${idx+1}:</b> ${item.q}</div>`;
-  const exp = document.createElement('div');
-  exp.className = 'exp';
-  exp.textContent = 'Giải thích: ' + item.explain;
-  let answered = false;
-  item.options.forEach((opt, oi) => {
-    const btn = document.createElement('button');
-    btn.className = 'opt';
-    btn.textContent = String.fromCharCode(65 + oi) + '. ' + opt;
-    btn.onclick = () => {
-      if (answered) return;
-      answered = true;
-      doneCount++;
-      const btns = card.querySelectorAll('.opt');
-      if (oi === item.answer) {
-        btn.classList.add('ok');
-        score++;
-      } else {
-        btn.classList.add('bad');
-        btns[item.answer].classList.add('ok');
-      }
-      document.getElementById('score').textContent = `Đúng: ${score} / ${data.length} (Đã làm: ${doneCount})`;
-      exp.style.display = 'block';
-    };
-    card.appendChild(btn);
+let examMode = false, examSubmitted = false, examChoices = {}, timerHandle = null, secLeft = 480;
+
+function persist() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({wrong: [...wrongIds], mastered: [...masteredIds]})); } catch(e) {}
+}
+
+const topics = [...new Set(rawData.map(x => x.topic).filter(Boolean))];
+const tf = document.getElementById('topicFilter');
+if (topics.length > 1) {
+  tf.classList.remove('hide');
+  tf.innerHTML = '<option value="">Tất cả bài (' + rawData.length + ' câu)</option>' +
+    topics.map(t => `<option value="${t.replace(/"/g,'&quot;')}">${t}</option>`).join('');
+}
+
+function switchTab(name) {
+  document.getElementById('quizPane').classList.toggle('hide', name !== 'quiz');
+  document.getElementById('studyPane').classList.toggle('hide', name !== 'study');
+  document.getElementById('tabQuiz').classList.toggle('active', name === 'quiz');
+  document.getElementById('tabStudy').classList.toggle('active', name === 'study');
+}
+
+function stopTimer() {
+  if (timerHandle) { clearInterval(timerHandle); timerHandle = null; }
+  document.getElementById('timerBadge').classList.add('hide');
+  document.getElementById('submitExamBtn').classList.add('hide');
+}
+
+function updateBar() {
+  const s = examMode && !examSubmitted
+    ? `Đã chọn: ${Object.keys(examChoices).length}/${current.length}`
+    : `Đúng: ${score}/${current.length} · Thuộc: ${masteredIds.size}/${rawData.length}`;
+  document.getElementById('score').textContent = s;
+  document.getElementById('wrongCnt').textContent = wrongIds.size;
+}
+
+function render() {
+  score = 0; doneCount = 0;
+  const root = document.getElementById('quiz');
+  root.innerHTML = '';
+  current.forEach((item, idx) => {
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.dataset.qid = item._id;
+    const tag = topics.length > 1 && item.topic ? `<div class="tag">${item.topic}</div>` : '';
+    card.innerHTML = `${tag}<div><b>Câu ${idx+1}:</b> ${item.q}</div>`;
+    const exp = document.createElement('div');
+    exp.className = 'exp';
+    exp.textContent = item.explain || '';
+    let answered = false;
+
+    item.options.forEach((opt, oi) => {
+      const btn = document.createElement('button');
+      btn.className = 'opt';
+      btn.textContent = String.fromCharCode(65 + oi) + '. ' + opt;
+      btn.onclick = () => {
+        if (examMode) {
+          if (examSubmitted) return;
+          card.querySelectorAll('.opt').forEach(b => b.classList.remove('sel'));
+          btn.classList.add('sel');
+          examChoices[item._id] = oi;
+          updateBar();
+          return;
+        }
+        if (answered) return;
+        answered = true;
+        doneCount++;
+        const btns = card.querySelectorAll('.opt');
+        if (oi === item.answer) {
+          btn.classList.add('ok');
+          score++;
+          wrongIds.delete(item._id);
+          masteredIds.add(item._id);
+        } else {
+          btn.classList.add('bad');
+          if (btns[item.answer]) btns[item.answer].classList.add('ok');
+          wrongIds.add(item._id);
+          masteredIds.delete(item._id);
+        }
+        persist();
+        updateBar();
+        exp.style.display = 'block';
+      };
+      card.appendChild(btn);
+    });
+    card.appendChild(exp);
+    root.appendChild(card);
   });
-  card.appendChild(exp);
-  root.appendChild(card);
-});
+  updateBar();
+}
+
+function startExam8Min() {
+  stopTimer();
+  examMode = true; examSubmitted = false; examChoices = {}; secLeft = 480;
+  document.getElementById('examResult').classList.add('hide');
+  const pool = rawData.map((x, i) => ({...x, _id: i}));
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  current = pool.slice(0, Math.min(12, pool.length));
+  document.getElementById('timerBadge').classList.remove('hide');
+  document.getElementById('submitExamBtn').classList.remove('hide');
+  render();
+  const tick = () => {
+    const m = String(Math.floor(secLeft / 60)).padStart(2, '0');
+    const s = String(secLeft % 60).padStart(2, '0');
+    document.getElementById('timerBadge').textContent = `⏱️ ${m}:${s}`;
+    if (secLeft <= 0) { submitExam(); return; }
+    secLeft--;
+  };
+  tick();
+  timerHandle = setInterval(tick, 1000);
+}
+
+function submitExam() {
+  if (!examMode || examSubmitted) return;
+  examSubmitted = true;
+  const used = 480 - Math.max(0, secLeft);
+  stopTimer();
+  score = 0;
+  document.querySelectorAll('#quiz .card').forEach((card, idx) => {
+    const item = current[idx];
+    const btns = card.querySelectorAll('.opt');
+    const chosen = examChoices[item._id];
+    btns.forEach(b => b.classList.remove('sel'));
+    if (chosen === item.answer) {
+      btns[chosen].classList.add('ok');
+      score++;
+      wrongIds.delete(item._id);
+      masteredIds.add(item._id);
+    } else {
+      if (chosen !== undefined && btns[chosen]) btns[chosen].classList.add('bad');
+      if (btns[item.answer]) btns[item.answer].classList.add('ok');
+      wrongIds.add(item._id);
+      masteredIds.delete(item._id);
+    }
+    card.querySelector('.exp').style.display = 'block';
+  });
+  persist();
+  const pt10 = (score * 10 / current.length).toFixed(1);
+  const mm = Math.floor(used / 60), ss = used % 60;
+  const res = document.getElementById('examResult');
+  res.textContent = `🎯 Kết quả thi thử 8 phút: ${score}/${current.length} câu (${pt10}/10 điểm) · Thời gian: ${mm}p${ss}s`;
+  res.classList.remove('hide');
+  updateBar();
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+function shuffleQuestions() {
+  stopTimer(); examMode = false;
+  document.getElementById('examResult').classList.add('hide');
+  for (let i = current.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [current[i], current[j]] = [current[j], current[i]];
+  }
+  render();
+}
+
+function retryWrong() {
+  stopTimer(); examMode = false;
+  document.getElementById('examResult').classList.add('hide');
+  if (!wrongIds.size) { alert('Tuyệt vời! Hiện không còn câu sai nào.'); return; }
+  current = rawData.map((x, i) => ({...x, _id: i})).filter(x => wrongIds.has(x._id));
+  render();
+}
+
+function resetAll() {
+  stopTimer(); examMode = false;
+  document.getElementById('examResult').classList.add('hide');
+  tf.value = '';
+  current = rawData.map((x, i) => ({...x, _id: i}));
+  render();
+}
+
+function applyFilter() {
+  stopTimer(); examMode = false;
+  document.getElementById('examResult').classList.add('hide');
+  const val = tf.value;
+  current = rawData.map((x, i) => ({...x, _id: i})).filter(x => !val || x.topic === val);
+  render();
+}
+
+render();
 </script>
 </body>
 </html>
