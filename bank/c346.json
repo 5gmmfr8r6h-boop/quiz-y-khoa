@@ -435,6 +435,441 @@
           "topic": "[Đề Kháng Ký chủ] ĐKKC2 (VS2): Đại cương vi sinh vật, cầu khuẩn gây bệnh thường gặp - Nội dung bài giảng mở rộng\nTrang"
         }
       ]
+    },
+    "c346-buoi-1-noi-dung-bai-giang-mo-rong-trang.html": {
+      "title": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang",
+      "key_points": [
+        "Lịch sử VSV y học gắn liền với các mốc: Leeuwenhoek (kính hiển vi >200 lần), Jenner (chủng mủ đậu bò phòng đậu mùa), Pasteur (sáng lập VSV học, vaccine than - tả - dại), Koch (VK than - lao - tả, môi trường đặc), Yersin (VK dịch hạch ở Hồng Kông), Ivanowski (virus khảm thuốc lá), Fleming (penicillin năm 1928 từ Penicillium notatum).",
+        "Dịch tễ học bệnh nhiễm trùng gồm nguồn truyền nhiễm (bên ngoài và bên trong), 4 đường xâm nhập chính (hô hấp, tiêu hóa, da, sinh dục; ngoài ra có kết mạc như Chlamydia trachomatis và nhau thai), môi giới côn trùng tiết túc (muỗi, rận, bọ chét) và khối cảm thụ.",
+        "Cấu trúc vách tế bào quyết định tính chất bắt màu Gram và chia vi khuẩn thành 4 nhóm (Gram+, Gram-, không có vách như Mycoplasma, nhuộm đặc biệt như Mycobacterium và Treponema); vách Gram+ dày 20-30 nm, vách Gram- mỏng ~10 nm nhưng có màng ngoài chứa LPS và khoảng chu chất chứa beta-lactamase.",
+        "Cấu trúc đặc biệt tăng độc lực và đề kháng: vỏ làm bão hòa opsonin hóa nên cản trở thực bào (phân type huyết thanh phế cầu); nha bào hình thành trong 7-10 giờ, vách (cortex) peptidoglycan giúp loại nước tăng đề kháng nhiệt, chỉ bị tiêu diệt khi hấp 120°C trong 15-30 phút hoặc sấy khô 165°C trong 2 giờ.",
+        "Số liệu cấu trúc & hóa học vi khuẩn: NST vòng của E. coli dài 1 mm (gấp 1000 lần VK), KLPT 3×10^9 dalton, 4,6×10^6 cặp base nitơ; ribosom gồm 50S (ARNr 5S + 31 polypeptid) và 30S (ARNr 16S + 21 polypeptid); màng TBC gồm phospholipid 30-40% và protein 60-70%; glucid chiếm 10-30% chất rắn và mang tính đặc hiệu chẩn đoán.",
+        "Dinh dưỡng & hô hấp vi khuẩn: vận chuyển chủ động đi ngược gradient nồng độ và tiêu tốn ATP; hiếu khí tuyệt đối có chuỗi cytochrom và cytochrom oxidase (nhận e- là O2), kỵ khí tuyệt đối nhận e- là chất vô cơ (nitrat, sulfat, carbonat), hiếu kỵ khí tùy tiện lên men (nhận e- là chất hữu cơ như pyruvat), vi hiếu khí cần O2 ở mức 5-10%.",
+        "Điều kiện lý hóa & phát triển: đa số VK gây bệnh thích hợp 37°C, pH 6,5-7,5; riêng Listeria nhân lên gần 0°C, E. coli phát triển pH 4,5-8, VK tả chịu pH = 9; VK không sinh nha bào bị tiêu diệt ở >60°C; chu kỳ phân đôi thường là 30 phút; phát triển môi trường lỏng qua 4 giai đoạn (thích ứng, tăng hàm số mũ, dừng tối đa, suy tàn).",
+        "Đại cương virus: kích thước 10-300 nm (chỉ thấy ở KHVĐT), chỉ chứa 1 loại acid nucleic (1-2% KLPT, ADN thường 2 sợi, ARN thường 1 sợi), không có enzym hô hấp/chuyển hóa nên bắt buộc ký sinh nội bào; nhân lên qua 5 giai đoạn (hấp phụ, xâm nhập, tổng hợp, lắp ráp, giải phóng)."
+      ],
+      "quiz": [
+        {
+          "q": "Nhà bác học nào đã phát hiện ra các vi khuẩn than, lao, tả, đồng thời sử dụng môi trường đặc để phân lập vi khuẩn và nêu nguyên tắc xác định căn nguyên gây nhiễm trùng?",
+          "options": [
+            "Louis Pasteur",
+            "Alexandre Yersin",
+            "Robert Koch",
+            "Edward Jenner"
+          ],
+          "answer": 2,
+          "explain": "Đúng: Robert Koch (bác sĩ người Đức) phát hiện vi khuẩn than, lao, tả, dùng môi trường đặc phân lập vi khuẩn và nêu nguyên tắc xác định căn nguyên. Sai: Louis Pasteur sáng lập VSV học và làm vaccine than, tả, dại; Alexandre Yersin phát hiện vi khuẩn dịch hạch ở Hồng Kông; Edward Jenner phát minh chủng mủ đậu bò phòng đậu mùa.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Nhận định nào sau đây đúng về các bệnh nhiễm trùng hiện nay và tác dụng có lợi của vi sinh vật?",
+          "options": [
+            "H. pylori là vi khuẩn mới phát hiện gần đây gây viêm loét dạ dày, còn bệnh đậu mùa đã được xóa bỏ trên toàn thế giới nhờ vaccine",
+            "V. cholerae O139 là tác nhân virus gây dịch tả mới nổi nhưng hiện đã được thanh toán hoàn toàn",
+            "Các vi khuẩn ký sinh bình thường trên cơ thể người hoàn toàn vô hại và không bao giờ gây bệnh dù gặp điều kiện thuận lợi",
+            "Hiện nay thuốc kháng virus đã sử dụng điều trị nhưng chưa hề xuất hiện tình trạng virus kháng thuốc"
+          ],
+          "answer": 0,
+          "explain": "Đúng: H. pylori (gây viêm loét dạ dày) và V. cholerae O139 (gây dịch tả) là các vi khuẩn mới được phát hiện gần đây, và đậu mùa là bệnh do virus đã được xóa bỏ toàn cầu. Sai: V. cholerae O139 là vi khuẩn (không phải virus) và chưa bị thanh toán; vi sinh vật ký sinh bên trong có thể gây bệnh khi gặp điều kiện thuận lợi; đã xuất hiện các chủng virus kháng thuốc.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Trong dịch tễ học bệnh nhiễm trùng, tác nhân nào sau đây được nêu là ví dụ xâm nhập vào cơ thể qua đường kết mạc ngoài 4 đường truyền nhiễm chính?",
+          "options": [
+            "Vibrio cholerae O139",
+            "Chlamydia trachomatis",
+            "Helicobacter pylori",
+            "Leptospira"
+          ],
+          "answer": 1,
+          "explain": "Đúng: Ngoài 4 đường chính (hô hấp, tiêu hóa, da, sinh dục), vi sinh vật có thể xâm nhập qua kết mạc (điển hình là Chlamydia trachomatis) và qua nhau thai. Sai: V. cholerae O139 và H. pylori là vi khuẩn gây bệnh đường tiêu hóa; Leptospira là xoắn khuẩn có móc ở hai đầu được nêu trong phần hình thể.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Về cấu trúc nhân và ribosom của vi khuẩn, nhận định nào sau đây chính xác?",
+          "options": [
+            "Nhiễm sắc thể E. coli dài 1 mm nhưng plasmid luôn có kích thước lớn hơn nhiễm sắc thể để đảm bảo sao chép độc lập",
+            "Ribosom 50S gồm ARNr 16S và 21 polypeptid, còn ribosom 30S gồm ARNr 5S và 31 polypeptid",
+            "Mọi vi khuẩn đều bắt buộc chứa ít nhất một plasmid để tổng hợp protein thiết yếu cho sự sống",
+            "Nhiễm sắc thể của E. coli có khối lượng phân tử 3×10^9 dalton, chứa 4,6×10^6 cặp base nitơ và ribosom 50S gồm ARNr 5S kèm 31 polypeptid"
+          ],
+          "answer": 3,
+          "explain": "Đúng: Nhân là 1 NST vòng chứa 1 DNA xoắn kép (ở E. coli dài 1 mm, KLPT 3×10^9 dalton, 4,6×10^6 cặp base nitơ); ribosom 50S gồm ARNr 5S + 31 polypeptid. Sai: Plasmid nhỏ hơn NST rất nhiều; cấu tạo 50S và 30S bị đảo ngược ở phương án B; chỉ một số vi khuẩn có plasmid và chức năng tổng hợp protein do ribosom đảm nhiệm.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Đặc điểm cấu trúc và chức năng nào đúng với màng tế bào chất của vi khuẩn?",
+          "options": [
+            "Gồm hai lớp phospholipid chiếm 30-40% và protein chiếm 60-70% khối lượng màng; tạo nếp gấp mạc thể (mesosom) nhiều ở vi khuẩn Gram dương",
+            "Dưới kính hiển vi điện tử gồm hai lớp sáng (phospho) xen giữa một lớp tối (lipid) nhờ đầu phosphat kỵ nước",
+            "Không chứa các enzym của chuỗi hô hấp vì toàn bộ chuỗi hô hấp nằm hoàn toàn ở khoảng chu chất",
+            "Là cấu trúc cứng rắn nằm phía ngoài vách tế bào để chống lại các thay đổi của áp lực thẩm thấu"
+          ],
+          "answer": 0,
+          "explain": "Đúng: Màng TBC có phospholipid (30-40%), protein (60-70%) và lõm vào tạo mạc thể (nhiều ở VK Gram+), tham gia phân bào. Sai: KHVĐT thấy 2 lớp tối (phospho ưa nước) xen giữa 1 lớp sáng (lipid kỵ nước); màng TBC là nơi chứa enzym chuỗi hô hấp và coenzym; màng TBC nằm trong vách tế bào.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Tại sao vi khuẩn Gram âm có khả năng phá hủy kháng sinh nhóm beta-lactam tại khoảng chu chất và gây độc lực đặc trưng?",
+          "options": [
+            "Do vách vi khuẩn Gram âm thuần nhất, có lớp peptidoglycan dày 20-30 nm ngăn kháng sinh thấm vào",
+            "Do vi khuẩn Gram âm không có vách peptidoglycan giống Mycoplasma nên không chịu tác động của beta-lactam",
+            "Do khoảng chu chất nằm giữa màng tế bào chất và màng ngoài chứa enzym như beta-lactamase, còn màng ngoài mang phân tử lipopolysaccharid (LPS)",
+            "Do lớp peptidoglycan mỏng ~10 nm nằm ở mặt ngoài cùng của tế bào và trực tiếp tiết ra enzym lysozyme"
+          ],
+          "answer": 2,
+          "explain": "Đúng: Vách VK Gram- có lớp peptidoglycan mỏng (~10 nm), phía ngoài có màng ngoài mang LPS; giữa màng TBC và màng ngoài là chu chất chứa enzym như beta-lactamase phá hủy beta-lactam. Sai: Peptidoglycan dày 20-30 nm là của Gram+; không có vách là Mycoplasma; peptidoglycan nằm bên trong màng ngoài và chịu tác động của lysozyme/beta-lactam.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Cơ chế nào giúp lớp vỏ (capsule) làm tăng độc lực của vi khuẩn gây bệnh như phế cầu?",
+          "options": [
+            "Ức chế sự xâm nhập của kháng sinh bằng cách chứa enzym beta-lactamase đậm đặc ở bề mặt ngoài",
+            "Làm bão hòa opsonin hóa nên hạn chế hoặc ngăn cản quá trình thực bào của cơ thể chủ",
+            "Ngăn cản sự mất nước khi gặp nhiệt độ cao, cho phép vi khuẩn sống sót ở 120°C trong 15 phút",
+            "Tổng hợp các sợi protein xoắn giúp vi khuẩn di động nhanh thoát khỏi đại thực bào"
+          ],
+          "answer": 1,
+          "explain": "Đúng: Vỏ có tác dụng làm bão hòa opsonin hóa nên hạn chế/ngăn cản sự thực bào, làm tăng độc lực và mang kháng nguyên đặc hiệu (chia type huyết thanh phế cầu). Sai: Beta-lactamase nằm ở khoảng chu chất của Gram-; chống nhiệt 120°C là đặc tính nha bào; di động là chức năng của lông.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Về lông (flagella) và pili của vi khuẩn, phát biểu nào sau đây là ĐÚNG?",
+          "options": [
+            "Pili có kích thước lớn hơn lông, quan sát trực tiếp dễ dàng bằng kính hiển vi quang học thông thường",
+            "Lông có ở hầu hết vi khuẩn Gram âm và sự tổng hợp lông luôn do gen trên plasmid kiểm soát",
+            "Lông là sợi protein xoắn giúp vi khuẩn di động, có thể quan sát qua KHV quang học khi nhuộm Leifson với fuchsine kiềm",
+            "Pili chung do gen nằm trên plasmid kiểm soát, còn pili giới tính (pili F) do gen trên nhiễm sắc thể kiểm soát"
+          ],
+          "answer": 2,
+          "explain": "Đúng: Lông là sợi protein xoắn giúp di động, xem dưới KHVĐT hoặc KHV quang học sau khi nhuộm tăng đường kính bằng kỹ thuật Leifson với fuchsine kiềm. Sai: Pili ngắn và mảnh hơn lông (chỉ thấy ở KHVĐT); pili chung do gen ở NST kiểm soát, còn pili F do gen ở plasmid kiểm soát.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Thành phần nào trong cấu trúc nha bào chịu trách nhiệm chính giúp loại bớt nước trong lõi để tăng đề kháng nhiệt độ, và điều kiện đúng để tiêu diệt nha bào là gì?",
+          "options": [
+            "Vách (cortex) bản chất peptidoglycan giữa 2 lớp màng; tiêu diệt bằng hấp 120°C trong 15-30 phút hoặc sấy khô 165°C trong 2 giờ",
+            "Áo nha bào (spore coat); tiêu diệt dễ dàng bằng đun sôi ở nhiệt độ trên 60°C trong vài phút",
+            "Lớp màng thứ nhất bao ngoài thể cơ bản; tiêu diệt bằng sấy khô 120°C trong 15-30 phút",
+            "Lớp màng thứ hai tham gia nảy mầm; tiêu diệt bằng hấp 165°C trong 2 giờ"
+          ],
+          "answer": 0,
+          "explain": "Đúng: Vách (cortex) bản chất peptidoglycan giữa 2 lớp màng giúp loại bớt nước trong lõi để tăng đề kháng nhiệt; muốn diệt nha bào phải hấp 120°C (15-30 phút) hoặc sấy khô 165°C (2 giờ). Sai: Áo nha bào chủ yếu cản trở enzym/hóa chất và >60°C chỉ diệt được vi khuẩn không sinh nha bào; phương án C và D nhầm lẫn giữa thông số hấp và sấy khô.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Trong cấu tạo hóa học của vi khuẩn (nước 75-85%, chất rắn 15-25%), thành phần chất rắn nào có tính đặc hiệu nên được ứng dụng trong chẩn đoán vi khuẩn?",
+          "options": [
+            "Lipid (chiếm 1-4% thành phần rắn)",
+            "Các chất khoáng (chiếm 1-13% thành phần rắn)",
+            "Glucid (chiếm 10-30% thành phần rắn)",
+            "Nước tự do bên trong tế bào chất"
+          ],
+          "answer": 2,
+          "explain": "Đúng: Glucid chiếm 10-30% thành phần rắn, có tính đặc hiệu của vi khuẩn nên được dùng trong chẩn đoán vi khuẩn. Sai: Lipid (1-4%) không đặc hiệu cho vi khuẩn; chất khoáng (1-13%) gồm các ion/nguyên tố vô cơ; nước không thuộc thành phần rắn.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Đặc điểm nào phân biệt đúng cơ chế vận chuyển chủ động với khuếch tán phức tạp (khuếch tán hỗ trợ) ở vi khuẩn?",
+          "options": [
+            "Vận chuyển chủ động chỉ xảy ra khi nồng độ chất bên ngoài tế bào cao hơn bên trong và không tốn năng lượng",
+            "Vận chuyển chủ động đi ngược độ chênh nồng độ, tiêu tốn năng lượng từ ATP và chịu ảnh hưởng bởi sự bão hòa, cạnh tranh vị trí bám",
+            "Khuếch tán phức tạp rất phổ biến ở vi khuẩn không màng nhân, giúp nồng độ chất bên trong vượt xa bên ngoài",
+            "Khuếch tán đơn giản luôn cần kênh protein chọn lọc cho các phân tử kích thước lớn trên 0,8 nm"
+          ],
+          "answer": 1,
+          "explain": "Đúng: Vận chuyển chủ động đưa phân tử/ion ngược gradient nồng độ (thấp đến cao), tốn ATP, protein màng vừa là chất mang vừa là enzym đặc hiệu nên chịu bão hòa và cạnh tranh. Sai: Phương án A mô tả vận chuyển thụ động; khuếch tán hỗ trợ hiếm gặp ở đơn bào không màng nhân (trừ glycerol) và không vượt quá nồng độ ngoài; lỗ màng khuếch tán đơn giản có đường kính <0,8 nm.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Nhóm vi khuẩn nào sau đây có khả năng nhân lên được ở nhiệt độ gần 0°C và vi khuẩn nào phát triển được ở môi trường kiềm (pH = 9)?",
+          "options": [
+            "Vi khuẩn tả phát triển ở gần 0°C; E. coli phát triển tối ưu ở pH = 9",
+            "Đa số vi khuẩn gây bệnh phát triển ở gần 0°C; Listeria phát triển ở pH = 9",
+            "E. coli phát triển ở gần 0°C; các vi khuẩn không sinh nha bào sống tốt ở trên 60°C",
+            "Listeria nhân lên được ở nhiệt độ gần 0°C; vi khuẩn tả phát triển được ở pH = 9"
+          ],
+          "answer": 3,
+          "explain": "Đúng: Một số vi khuẩn như Listeria có thể nhân lên gần 0°C, và vi khuẩn tả phát triển được ở pH kiềm (pH = 9). Sai: E. coli phát triển ở pH từ 4,5 đến 8; đa số vi khuẩn gây bệnh thích hợp 37°C, pH 6,5-7,5; vi khuẩn không sinh nha bào bị tiêu diệt ở >60°C.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "So sánh các kiểu hô hấp của vi khuẩn, nhận định nào sau đây là ĐÚNG?",
+          "options": [
+            "Vi khuẩn kỵ khí tuyệt đối có toàn bộ chuỗi cytochrom và dùng O2 phân tử làm chất nhận điện tử cuối cùng",
+            "Vi khuẩn hiếu kỵ khí tùy tiện luôn bắt buộc có chuỗi cytochrom và dùng nitrat, sulfat làm chất nhận điện tử khi lên men",
+            "Vi khuẩn kỵ khí tuyệt đối không có cytochrom oxidase và không có toàn bộ chuỗi cytochrom, chất nhận điện tử cuối cùng là chất vô cơ (nitrat, sulfat, carbonat)",
+            "Vi khuẩn vi hiếu khí đòi hỏi nồng độ O2 khí trời hoàn toàn (khoảng 21%) để sinh trưởng"
+          ],
+          "answer": 2,
+          "explain": "Đúng: Vi khuẩn kỵ khí tuyệt đối không có cytochrom oxidase và toàn bộ chuỗi cytochrom; chất nhận e- cuối là chất vô cơ như nitrat, sulfat, carbonat. Sai: Dùng O2 và có chuỗi cytochrom là hiếu khí tuyệt đối; hiếu kỵ khí tùy tiện lên men không có chuỗi cytochrom và nhận e- là chất hữu cơ (pyruvat trong lên men glucose); vi hiếu khí đòi hỏi nồng độ O2 từ 5-10%.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Về chuyển hóa, hình thái khuẩn lạc và danh pháp vi khuẩn, kết luận nào sau đây CHÍNH XÁC?",
+          "options": [
+            "Pyruvat là chất trung tâm trong chuyển hóa đường; khuẩn lạc dạng R có bề mặt lồi lõm, khô, xù xì, dễ tách từng mảng; tên chi viết hoa, tên loài không viết hoa và đều in nghiêng",
+            "Trong chuyển hóa đạm, acid amin được chuyển hóa ngược thành albumin để làm nguyên liệu giải phóng năng lượng",
+            "Khuẩn lạc dạng M có đặc điểm dẹt, khô, xù xì và không nhầy dính",
+            "Đánh giá tương đồng kiểu gen chỉ dựa vào hình thể khuẩn lạc và sự nhạy cảm với kháng sinh"
+          ],
+          "answer": 0,
+          "explain": "Đúng: Pyruvat là chất trung tâm chuyển hóa đường; khuẩn lạc dạng R (rough) dẹt, lồi lõm, khô, xù xì, dễ tách mảng; danh pháp Latin gồm 2 từ in nghiêng (chi viết hoa, loài viết thường). Sai: Chuyển hóa đạm đi từ albumin -> protein -> pepton -> polypeptid -> acid amin; dạng M (mucus) đục, bờ đều, lồi, nhầy dính; hình thể khuẩn lạc và kháng sinh đồ là đặc tính kiểu hình.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Đặc điểm nào đúng về acid nucleic và hai trạng thái tồn tại của virus?",
+          "options": [
+            "Hạt virus chứa đồng thời cả ADN và ARN với tỷ trọng chiếm hơn 50% trọng lượng phân tử",
+            "Acid nucleic chỉ chiếm 1-2% trọng lượng phân tử, mang tính bán kháng nguyên đặc hiệu; ở trạng thái nội bào capsid bị loại bỏ nhưng virus vẫn được coi là virus",
+            "ARN của virus phần lớn ở dạng hai sợi kép, ngược lại ADN của virus chủ yếu ở dạng sợi đơn",
+            "Ở môi trường ngoại bào bên ngoài tế bào sống, virus vẫn tự chủ chuyển hóa năng lượng để nhân lên chậm"
+          ],
+          "answer": 1,
+          "explain": "Đúng: Acid nucleic chiếm 1-2% KLPT, mang mật mã di truyền, quyết định gây bệnh, tính bán kháng nguyên đặc hiệu; khi vào nội bào capsid bị loại bỏ, virus chỉ còn dạng acid nucleotid. Sai: Mỗi virus chỉ có 1 loại (ADN hoặc ARN); ADN phần lớn 2 sợi còn ARN chủ yếu 1 sợi đơn; ở ngoại bào virus bị bất hoạt và không có enzym chuyển hóa/hô hấp.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Về thành phần cấu trúc capsid, bao ngoài (envelop) và enzym của virus, nhận định nào sau đây ĐÚNG?",
+          "options": [
+            "Bao ngoài virus có bản chất hoàn toàn là peptidoglycan giúp virus kháng lại mọi tác nhân hóa lý",
+            "Capsid chỉ có duy nhất một kiểu đối xứng hình khối đa diện ở tất cả các virus gây bệnh cho người",
+            "Virus luôn mang đầy đủ enzym hô hấp và chuyển hóa để tự tổng hợp acid amin từ môi trường",
+            "Bao ngoài có bản chất glucid-lipid-protid tham gia bám dính và tạo kháng nguyên đặc hiệu bề mặt; một số virus có enzym riêng như polymerase, neuraminidase, lysozyme hoặc enzym sao chép ngược"
+          ],
+          "answer": 3,
+          "explain": "Đúng: Bao ngoài (envelop) bản chất glucid-lipid-protid giúp bám dính, ổn định hình thể và tạo KN bề mặt; virus không có enzym chuyển hóa/hô hấp nhưng một số có ADN/ARN polymerase, neuraminidase, lysozyme hoặc RT. Sai: Peptidoglycan là cấu trúc vách vi khuẩn; capsid có 3 kiểu đối xứng (xoắn, khối, phức hợp); virus bắt buộc nhờ tế bào chủ cung cấp acid amin và năng lượng.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Cơ chế hấp phụ và xâm nhập vào tế bào cảm thụ của virus không có bao ngoài khác với virus có bao ngoài và phage ở điểm nào?",
+          "options": [
+            "Virus không có bao ngoài hấp phụ nhờ protein capsid và xâm nhập theo kiểu thực bào; virus có bao ngoài hấp phụ nhờ glycoprotein và xâm nhập theo kiểu hợp nhất màng; phage bơm acid nucleic qua vách vi khuẩn nhờ capsid co bóp",
+            "Virus có bao ngoài hấp phụ nhờ protein capsid và bơm acid nucleic qua màng tế bào chủ mà không hợp nhất màng",
+            "Virus không có bao ngoài luôn xâm nhập bằng cách hòa tan hoàn toàn lớp màng ngoài của tế bào cảm thụ nhờ LPS",
+            "Cả ba nhóm đều xâm nhập bằng cơ chế khuếch tán đơn giản qua các lỗ màng đường kính dưới 0,8 nm"
+          ],
+          "answer": 0,
+          "explain": "Đúng: Hấp phụ qua protein capsid (không bao ngoài) hoặc glycoprotein (có bao ngoài); xâm nhập kiểu thực bào (không bao ngoài), hợp nhất màng (có bao ngoài), hoặc capsid co bóp bơm acid nucleic (phage). Sai: Phương án B đảo lẫn đặc điểm của bao ngoài và phage; virus không chứa LPS; virus có kích thước 10-300 nm không đi qua lỗ màng <0,8 nm.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Trong giai đoạn tổng hợp của quá trình nhân lên, sự khác biệt giữa virus ARN một sợi âm (ARN -), ARN một sợi dương (ARN +) và virus mang enzym sao chép ngược (RT) là gì?",
+          "options": [
+            "ARN (-) trực tiếp đóng vai trò mARN tại ribosom; ARN (+) phải sao chép ngược tạo ADN trung gian",
+            "Enzym sao chép ngược (RT) là ARN polymerase phụ thuộc ADN giúp tổng hợp trực tiếp protein capsid",
+            "ARN (+) trực tiếp làm mARN; ARN (-) cần enzym ARN polymerase phụ thuộc ARN tạo ARN (+); virus có RT (ADN polymerase phụ thuộc ARN) sao chép ngược tạo ADN trung gian",
+            "Virus có acid nucleic là ADN luôn tổng hợp trực tiếp protein capsid ở ngoài màng tế bào mà không cần tạo mARN"
+          ],
+          "answer": 2,
+          "explain": "Đúng: ARN (+) trực tiếp làm khuôn và đóng vai trò mARN; ARN (-) cần ARN polymerase phụ thuộc ARN tạo ARN (+) làm mARN; RT là ADN polymerase phụ thuộc ARN giúp tạo ADN trung gian để tổng hợp ARN virus và mARN. Sai: ARN (-) không thể trực tiếp làm mARN; bản chất RT là ADN polymerase phụ thuộc ARN (không phải ngược lại); virus ADN vẫn phải tổng hợp mARN từ khuôn mẫu ADN.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Các phát biểu sau đây về hình thể và kích thước của vi khuẩn đều đúng, NGOẠI TRỪ:",
+          "options": [
+            "Các cầu khuẩn có đường kính trung bình khoảng 1 μm và được phân thành song cầu, liên cầu, tụ cầu dựa trên cách sắp xếp.",
+            "Các xoắn khuẩn có chiều dài có thể lên tới 30 μm và có thể lượn sóng đều như xoắn khuẩn giang mai hoặc có móc ở hai đầu như Leptospira.",
+            "Các trực khuẩn gây bệnh có kích thước chiều rộng khoảng dưới 1 μm, chiều dài 2 - 5 μm và tất cả đều có khả năng sinh nha bào.",
+            "Xoắn khuẩn hồi quy (Borrelia) có hình sợi lượn sóng không đều nhau, còn kích thước vi khuẩn nói chung được đo bằng đơn vị micromet (1 μm = 1/1000 mm)."
+          ],
+          "answer": 2,
+          "explain": "Đúng: Trực khuẩn có kích thước rộng dưới 1 μm, dài 2 - 5 μm nhưng KHÔNG phải tất cả đều sinh nha bào; trực khuẩn được chia thành 3 nhóm là trực khuẩn không sinh nha bào, trực khuẩn hiếu khí sinh nha bào và trực khuẩn kỵ khí sinh nha bào. Sai: A, B và D đều là các mô tả chính xác về đường kính cầu khuẩn (~1 μm), cách sắp xếp, chiều dài xoắn khuẩn (tới 30 μm), hình thái Treponema, Leptospira, Borrelia và đơn vị micromet.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Phát biểu nào sau đây là SAI khi nói về đóng góp của các nhà khoa học đối với sự phát triển của vi sinh vật y học?",
+          "options": [
+            "Edward Jenner là bác sĩ thú y người Anh phát minh ra phương pháp chủng mủ đậu bò để phòng bệnh đậu mùa vào cuối thế kỷ XVIII.",
+            "Louis Pasteur đã bác bỏ thuyết tự sinh, xác định vai trò của vi sinh vật trong lên men rượu và điều chế thành công vaccine phòng bệnh than, tả, dại.",
+            "Alexandre Yersin là bác sĩ quốc tịch Pháp, gốc Thụy Sĩ đã phát hiện ra vi khuẩn dịch hạch trong một vụ dịch ở Hồng Kông.",
+            "Dimitri Ivanowski là nhà khoa học người Anh phát hiện kháng sinh penicillin từ nấm Penicillium notatum, còn Alexander Fleming phát hiện virus khảm thuốc lá."
+          ],
+          "answer": 3,
+          "explain": "Đúng: D bị tráo đổi đóng góp của hai nhà khoa học; Dimitri Ivanowski là nhà thực vật học người Nga đã phát hiện ra mầm bệnh nhỏ hơn vi khuẩn gây bệnh khảm thuốc lá (virus), còn Alexander Fleming là nhà khoa học người Anh phát hiện ra kháng sinh penicillin từ nấm Penicillium notatum vào năm 1928. Sai: A, B và C đều nêu đúng quốc tịch, lĩnh vực và thành tựu lịch sử của Edward Jenner, Louis Pasteur và Alexandre Yersin.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Nhận định nào sau đây KHÔNG đúng về cấu trúc và quá trình hình thành nha bào của vi khuẩn?",
+          "options": [
+            "Lớp màng thứ nhất bao ngoài thể cơ bản giúp ngăn cản các tác nhân hóa học gây hại cho lõi, còn lớp màng thứ hai tham gia vào quá trình nảy mầm.",
+            "Áo nha bào và lớp áo ngoài đóng vai trò quan trọng trong việc cản trở hầu hết các enzym và tác nhân hóa học tác động tới nha bào.",
+            "Quá trình hình thành nha bào kéo dài khoảng 7 - 10 giờ, trải qua bước tạo tiền nha bào nhờ màng tế bào chất lồng vào ngăn hai bộ gen, và kết thúc khi tế bào mẹ tan ra giải phóng nha bào.",
+            "Trong cấu trúc nha bào, lõi chứa tỷ lệ nước rất cao để duy trì chuyển hóa mạnh, và nha bào ở mọi loài vi khuẩn đều xuất hiện ở chính giữa tế bào mẹ."
+          ],
+          "answer": 3,
+          "explain": "Đúng: D sai ở hai chi tiết là lõi (core) của nha bào có tỷ lệ nước rất THẤP (chứ không phải rất cao) và tùy từng loài vi khuẩn mà nha bào xuất hiện ở giữa hoặc ở gần một cực vi khuẩn (không phải luôn ở chính giữa). Sai: A, B và C đều mô tả đúng chức năng lớp màng thứ nhất, lớp màng thứ hai, áo nha bào/áo ngoài và thời gian cũng như cơ chế hình thành nha bào.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Tất cả các nhận định sau về cấu tạo màng tế bào chất, tế bào chất và thành phần hóa học của vi khuẩn đều đúng, NGOẠI TRỪ:",
+          "options": [
+            "Trong thành phần chất rắn của vi khuẩn, lipid chiếm từ 1 - 4% và không mang tính đặc hiệu cho vi khuẩn, còn chất khoáng chiếm từ 1 - 13%.",
+            "Dưới kính hiển vi điện tử, màng tế bào chất gồm hai lớp sáng (2 lớp phospho) xen giữa là một lớp tối (lớp lipid).",
+            "Tế bào chất chứa tới 80% nước và có thể chứa các hạt glycogen dự trữ năng lượng hoặc hạt vùi polyphosphat ở vi khuẩn bạch hầu.",
+            "Trong cấu tạo hóa học của vi khuẩn, protid chiếm 4 - 80% thành phần rắn, trong đó RNA và DNA chiếm 50% của protid."
+          ],
+          "answer": 1,
+          "explain": "Đúng: B mô tả ngược hình ảnh siêu cấu trúc; dưới kính hiển vi điện tử, màng tế bào chất gồm hai lớp TỐI (2 lớp phospho) xen giữa là một lớp SÁNG (lớp lipid). Sai: A, C và D đều nêu đúng tỷ lệ và tính chất của lipid, chất khoáng, protid (cũng như RNA/DNA trong protid), hàm lượng nước 80% và các hạt dự trữ/hạt vùi trong tế bào chất.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Phát biểu nào sau đây SAI khi nói về cấu trúc, chức năng của vách tế bào vi khuẩn và phân loại dựa trên tính chất vách?",
+          "options": [
+            "Vách vi khuẩn Gram dương thuần nhất và dày khoảng 20 - 30 nm, còn lớp peptidoglycan của vách vi khuẩn Gram âm mỏng hơn (khoảng 10 nm).",
+            "Vách là cấu trúc chắc chắn nằm ngoài màng tế bào chất, có mặt ở tất cả các vi khuẩn không có ngoại lệ và quyết định tính bắt màu khi nhuộm Gram.",
+            "Vách vi khuẩn mang điểm tiếp nhận đặc hiệu của bacteriophage và chịu sự tác động của kháng sinh nhóm beta-lactam cũng như lysozyme trên lớp peptidoglycan.",
+            "Một số vi khuẩn như Mycobacterium và Treponema không nhuộm bằng phương pháp Gram mà phải nhuộm bằng các kỹ thuật đặc biệt."
+          ],
+          "answer": 1,
+          "explain": "Đúng: B sai vì vách không có mặt ở tất cả vi khuẩn không ngoại lệ; nhóm vi khuẩn không có vách điển hình là Mycoplasma. Sai: A nêu đúng độ dày vách Gram dương và lớp peptidoglycan Gram âm; C nêu đúng thụ thể phage và đích tác động của beta-lactam/lysozyme; D nêu đúng tính chất nhuộm đặc biệt của Mycobacterium và Treponema.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Các phát biểu sau đây về cơ chế vận chuyển thụ động (khuếch tán đơn giản và khuếch tán phức tạp) ở vi khuẩn đều đúng, NGOẠI TRỪ:",
+          "options": [
+            "Khuếch tán đơn giản không sử dụng năng lượng và chịu ảnh hưởng bởi tính hòa tan trong lipid của chất, nhiệt độ và độ chênh lệch nồng độ.",
+            "Các lỗ trên màng trong khuếch tán đơn giản thường có đường kính nhỏ hơn 0,8 nm nên chỉ cho nước, các phân tử tan trong nước và ion đi qua.",
+            "Khuếch tán phức tạp (khuếch tán có hỗ trợ) gặp rất phổ biến ở các đơn bào không có màng nhân, giúp đưa nồng độ chất hòa tan bên trong lớn hơn bên ngoài tế bào.",
+            "Glycerol là một trong số ít trường hợp có thể xâm nhập vào tế bào không có màng nhân nhờ cơ chế khuếch tán có hỗ trợ."
+          ],
+          "answer": 2,
+          "explain": "Đúng: C sai ở hai điểm: khuếch tán phức tạp thường gặp ở vi sinh vật có màng nhân như nấm men và HIẾM gặp ở đơn bào không có màng nhân; đồng thời cơ chế này không sử dụng năng lượng nên nồng độ chất hòa tan bên trong KHÔNG bao giờ lớn hơn bên ngoài tế bào. Sai: A, B và D đều chính xác về các yếu tố ảnh hưởng đến khuếch tán đơn giản, kích thước lỗ màng (< 0,8 nm) và ngoại lệ của glycerol.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Nhận định nào sau đây KHÔNG đúng về thang phân loại, kiểu dinh dưỡng và đặc điểm kiểu gen dùng trong phân loại vi khuẩn?",
+          "options": [
+            "Thang phân loại vi khuẩn gồm 8 bậc từ cao đến thấp là Vực, Giới, Ngành, Lớp, Bộ, Họ, Chi/giống và Loài.",
+            "Vi khuẩn quang dị dưỡng sử dụng nguồn năng lượng là ánh sáng và nguồn carbon là chất hữu cơ, còn hóa tự dưỡng sử dụng chất vô cơ và CO2.",
+            "Trong phân loại dựa vào kiểu gen, người ta sử dụng tỷ lệ mol % (G + C), kỹ thuật lai ADN, lai ARN/ADN và so sánh độ tương đồng gen ARN ribosom 16S.",
+            "Vi khuẩn hóa dị dưỡng lấy năng lượng từ ánh sáng và nguồn carbon từ CO2, đồng thời khi phân loại theo kiểu gen không thể áp dụng phương pháp giải trình tự ADN."
+          ],
+          "answer": 3,
+          "explain": "Đúng: D sai hoàn toàn vì vi khuẩn hóa dị dưỡng sử dụng chất hữu cơ làm cả nguồn năng lượng lẫn nguồn carbon (ánh sáng + CO2 là quang tự dưỡng); ngoài ra giải trình tự ADN được ứng dụng để phân loại chính xác hơn và định danh vi khuẩn. Sai: A nêu đúng 8 bậc phân loại; B nêu đúng quang dị dưỡng và hóa tự dưỡng; C nêu đúng các đặc điểm kiểu gen dùng trong phân loại vi khuẩn.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Phát biểu nào sau đây là SAI về hình thể, kích thước, quá trình lắp ráp và giải phóng của virus?",
+          "options": [
+            "Virus gây bệnh cho người có kích thước khoảng 10 - 300 nm và chỉ có thể quan sát được dưới kính hiển vi điện tử.",
+            "Adenovirus và Herpesvirus có hình khối đa diện, virus dại có hình que/trụ, còn bacteriophage có hình chùy.",
+            "Trong giai đoạn lắp ráp, các thành phần capsid và acid nucleic luôn tự động liên kết mà không cần sự tham gia của bất kỳ enzym cấu trúc nào của virus hay tế bào cảm thụ.",
+            "Virus có thể giải phóng khỏi tế bào theo cách phá hủy tế bào giải phóng hàng loạt, hoặc theo kiểu nảy chồi khi protein virus gài vào màng tế bào làm thủng lỗ để giải phóng từ từ."
+          ],
+          "answer": 2,
+          "explain": "Đúng: C sai vì quá trình lắp ráp các thành phần capsid và acid nucleic để tạo thành các hạt virus mới diễn ra nhờ enzym cấu trúc của virus hoặc enzym của tế bào cảm thụ. Sai: A, B và D đều đúng về khoảng kích thước (10 - 300 nm), hình thể điển hình của các nhóm virus và hai phương thức giải phóng khỏi tế bào chủ.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Tất cả các nhận định sau về dịch tễ học và các vấn đề hiện nay của vi sinh vật y học đều đúng, NGOẠI TRỪ:",
+          "options": [
+            "Một số tác nhân vi khuẩn mới được phát hiện trong những thập niên gần đây gồm H. pylori gây viêm loét dạ dày và V. cholerae O139 gây dịch tả.",
+            "Mặc dù đã có vaccine giúp xóa bỏ hoàn toàn bệnh đậu mùa trên toàn thế giới, hiện nay vẫn có nhiều bệnh do virus chưa có vaccine và đã xuất hiện các chủng virus kháng thuốc.",
+            "Tất cả các vi sinh vật gây bệnh lây truyền từ động vật sang người đều bắt buộc phải qua môi giới trung gian là côn trùng tiết túc như muỗi, rận hoặc bọ chét.",
+            "Các virus mới gây bệnh nặng thành dịch và đại dịch gần đây bao gồm HIV/AIDS, cúm gia cầm, SARS-CoV-2, Ebola và virus gây hội chứng hô hấp vùng Trung Đông (MERS)."
+          ],
+          "answer": 2,
+          "explain": "Đúng: C sai vì không phải tất cả các vi sinh vật lây truyền từ động vật sang người đều cần trung gian côn trùng tiết túc; chỉ MỘT SỐ vi sinh vật lây truyền từ người sang người hoặc từ động vật sang người mới phải qua môi giới trung gian là côn trùng tiết túc (muỗi, rận, bọ chét). Sai: A, B và D đều nêu đúng các vi khuẩn mới phát hiện, tình trạng thanh toán bệnh đậu mùa/kháng thuốc kháng virus và các virus mới nổi.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Một bệnh viện cần xử lý lô dụng cụ phẫu thuật kim loại nghi nhiễm nha bào vi khuẩn kỵ khí. Có đề xuất chỉ cần đun dụng cụ ở nhiệt độ trên 60°C là đủ tiêu diệt mọi mầm bệnh. Đánh giá và hướng xử lý nào sau đây là ĐÚNG?",
+          "options": [
+            "Không đồng ý; chỉ các vi khuẩn không phải dạng nha bào mới bị tiêu diệt ở nhiệt độ trên 60°C, còn để tiêu diệt nha bào phải hấp 120°C trong 15 - 30 phút hoặc sấy khô 165°C trong 2 giờ.",
+            "Đồng ý hoàn toàn; vì ở nhiệt độ trên 60°C cả vi khuẩn sinh dưỡng lẫn nha bào đều bị phá hủy hoàn toàn do nước trong lõi bay hơi.",
+            "Không đồng ý; nha bào chỉ có thể bị tiêu diệt khi hạ nhiệt độ xuống dưới 0°C kết hợp ngâm nước muối loãng.",
+            "Không đồng ý; chỉ cần ngâm dung dịch chứa enzym ở 37°C là đủ vì áo nha bào rất dễ bị phân giải bởi hầu hết các enzym thông thường."
+          ],
+          "answer": 0,
+          "explain": "Đúng: A chính xác vì nhiệt độ trên 60°C chỉ tiêu diệt các vi khuẩn không phải dạng nha bào; nha bào có khả năng đề kháng nhiệt rất cao nên muốn tiêu diệt phải hấp ở 120°C trong 15 - 30 phút hoặc sấy khô ở 165°C trong 2 giờ. Sai: B đánh đồng đề kháng nhiệt của nha bào với tế bào sinh dưỡng; C sai vì lạnh dưới 0°C không diệt được nha bào; D sai vì áo nha bào và áo ngoài cản trở hầu hết các enzym và tác nhân hóa học.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Một bệnh nhân trẻ tuổi được chẩn đoán nhiễm khuẩn hô hấp do Mycoplasma. Trong buổi giao ban, một sinh viên đề xuất dùng kháng sinh nhóm beta-lactam hoặc chế phẩm lysozyme với mục đích phá hủy lớp peptidoglycan của tác nhân này. Giải thích nào sau đây đúng nhất về lý do đề xuất đó không hiệu quả?",
+          "options": [
+            "Mycoplasma có lớp peptidoglycan dày 20 - 30 nm giống vi khuẩn Gram dương nên cản trở hoàn toàn tác dụng của kháng sinh nhóm beta-lactam và lysozyme.",
+            "Mycoplasma thuộc nhóm vi khuẩn không có vách tế bào (không có lớp peptidoglycan), do đó không chịu sự tác động của kháng sinh nhóm beta-lactam và lysozyme.",
+            "Mycoplasma có lớp áo nha bào bao quanh dày đặc ngay khi ký sinh trong phổi nên kháng lại mọi enzym lysozyme.",
+            "Mycoplasma là một loại virus có bao ngoài lipid nên không có cấu trúc vách và chỉ đáp ứng với thuốc kháng virus."
+          ],
+          "answer": 1,
+          "explain": "Đúng: B chính xác vì kháng sinh nhóm beta-lactam và lysozyme tác động trên lớp peptidoglycan của vách tế bào, trong khi Mycoplasma là vi khuẩn không có vách. Sai: A nhầm Mycoplasma với vi khuẩn Gram dương; C nhầm với vi khuẩn sinh nha bào; D sai vì Mycoplasma là vi khuẩn, không phải virus.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Tại phòng xét nghiệm vi sinh, kỹ thuật viên cần quan sát dưới kính hiển vi quang học: (1) hạt vùi chứa polyphosphat trong tế bào chất của mẫu nghi vi khuẩn bạch hầu, và (2) lông (flagella) của một chủng trực khuẩn có khả năng di động. Lựa chọn kỹ thuật nào sau đây là ĐÚNG?",
+          "options": [
+            "Quan sát trực tiếp không cần nhuộm vì cả hạt vùi polyphosphat và lông đều có kích thước lớn và bắt màu tự nhiên rõ nét dưới kính hiển vi quang học.",
+            "Dùng kỹ thuật nhuộm Gram thông thường để xem rõ lông và khẳng định hạt vùi polyphosphat không bao giờ quan sát được ở kính hiển vi quang học.",
+            "Áp dụng kỹ thuật Leifson với fuchsine kiềm để phát hiện hạt vùi polyphosphat của vi khuẩn bạch hầu, còn lông chỉ thấy được khi phá vỡ tế bào chất.",
+            "Sử dụng kỹ thuật nhuộm đặc biệt để thấy rõ hạt vùi polyphosphat ở vi khuẩn bạch hầu và áp dụng kỹ thuật Leifson với fuchsine kiềm để làm tăng đường kính của lông khi quan sát trên kính hiển vi quang học."
+          ],
+          "answer": 3,
+          "explain": "Đúng: D chính xác vì hạt vùi chứa polyphosphat ở vi khuẩn bạch hầu nhìn thấy rõ ở kính hiển vi quang học sau khi nhuộm đặc biệt, và lông có thể quan sát dưới kính hiển vi quang học sau khi nhuộm làm tăng đường kính bằng kỹ thuật Leifson với fuchsine kiềm. Sai: A sai vì không nhuộm khó thấy rõ hai cấu trúc này; B sai vì nhuộm Gram không làm hiện rõ lông và hạt vùi vẫn thấy được ở kính hiển vi quang học khi nhuộm đặc biệt; C bị nhầm công dụng của kỹ thuật Leifson.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Một bệnh nhân cao tuổi nằm viện kéo dài, thể trạng suy kiệt và sức đề kháng giảm sút, khởi phát nhiễm trùng do chính các vi khuẩn bình thường cư trú trên niêm mạc đường hô hấp trên và đường tiêu hóa của người bệnh. Phân tích dịch tễ học nào sau đây phù hợp nhất?",
+          "options": [
+            "Nguồn truyền nhiễm có nguồn gốc bên trong cơ thể; bệnh nhân thuộc khối cảm thụ có sức đề kháng kém nên khi gặp điều kiện thuận lợi vi sinh vật phát triển và gây bệnh.",
+            "Nguồn truyền nhiễm có nguồn gốc bên ngoài từ môi trường và bắt buộc xâm nhập qua đường da bị tổn thương do vết cắn hoặc tiêm chích.",
+            "Đây là biểu hiện bình thường của hàng rào sinh học bảo vệ ký chủ nên không được xếp vào nhóm bệnh nhiễm trùng.",
+            "Vi khuẩn cư trú trên niêm mạc hô hấp và tiêu hóa chỉ gây bệnh khi được truyền qua lại nhiều lần thông qua côn trùng tiết túc."
+          ],
+          "answer": 0,
+          "explain": "Đúng: A chính xác vì các vi sinh vật bình thường trên da, niêm mạc hô hấp trên, tiêu hóa khi gặp điều kiện thuận lợi phát triển gây bệnh thuộc nguồn truyền nhiễm bên trong, và người sức đề kháng kém là khối cảm thụ dễ mắc bệnh. Sai: B nhầm sang nguồn truyền nhiễm bên ngoài và đường da; C sai vì vi sinh vật cơ hội vẫn gây bệnh nhiễm trùng khi đề kháng suy giảm; D sai vì không cần trung gian côn trùng tiết túc.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Một cơ sở chế biến thực phẩm sử dụng muối (NaCl) nồng độ cao và đường đậm đặc để ướp thực phẩm, sau đó bảo quản ở nhiệt độ gần 0°C. Nhận định vi sinh vật học nào sau đây giải thích đúng nhất về cơ chế và giới hạn của phương pháp này?",
+          "options": [
+            "Nhiệt độ gần 0°C tiêu diệt hoàn toàn mọi loại vi khuẩn gây bệnh và cả nha bào mà không cần quan tâm đến áp lực thẩm thấu.",
+            "Nồng độ cao của NaCl hoặc đường gây áp lực thẩm thấu ức chế sự phát triển của vi khuẩn, tuy nhiên một số vi khuẩn như Listeria vẫn nhân lên được ở nhiệt độ gần 0°C và vi khuẩn ưa mặn thích nghi được môi trường muối cao.",
+            "Nồng độ NaCl và đường càng cao thì phần lớn vi khuẩn gây bệnh càng sinh trưởng nhanh vì vách tế bào bị mất nước hoàn toàn.",
+            "Ở môi trường gần 0°C chỉ các vi khuẩn chịu nhiệt mới nhân lên mạnh, còn vi khuẩn tả phát triển tối ưu ở môi trường rất acid."
+          ],
+          "answer": 1,
+          "explain": "Đúng: B chính xác vì nồng độ cao của NaCl hoặc đường tạo áp lực thẩm thấu ức chế vi khuẩn (ứng dụng bảo quản thực phẩm), nhưng vẫn có giới hạn là Listeria có thể nhân lên gần 0°C và vi khuẩn ưa mặn thích nghi được môi trường mặn (như nước biển). Sai: A sai vì lạnh gần 0°C không tiêu diệt hoàn toàn VK và nha bào; C sai vì muối/đường cao ức chế đa số VK; D sai vì vi khuẩn chịu nhiệt ưa nhiệt độ cao và vi khuẩn tả phát triển ở pH kiềm (pH = 9).",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Một bệnh nhân có vết loét chảy mủ màu xanh nghi nhiễm trực khuẩn mủ xanh, đồng thời đang điều trị kháng sinh kéo dài làm rối loạn hệ vi khuẩn đường ruột (trong đó có E. coli). Dựa vào kiến thức về chuyển hóa và tổng hợp các chất của vi khuẩn, nhận định nào sau đây ĐÚNG?",
+          "options": [
+            "Màu xanh của vết mủ liên quan đến khả năng tổng hợp sắc tố của trực khuẩn mủ xanh; đồng thời E. coli có khả năng tổng hợp các vitamin B, E, K nên rối loạn hệ vi khuẩn ruột có thể ảnh hưởng tới nguồn vitamin này.",
+            "Sắc tố màu xanh là đặc trưng của tụ cầu còn sắc tố màu vàng là đặc trưng của trực khuẩn mủ xanh; E. coli không có khả năng tổng hợp bất kỳ loại vitamin nào.",
+            "Quá trình chuyển hóa của vi khuẩn không bao giờ tạo ra độc tố hay chất gây sốt, và chất đóng vai trò trung tâm của chuyển hóa đường là pepton.",
+            "Trong chuyển hóa đạm, vi khuẩn biến đổi trực tiếp acid amin thành albumin; còn trong chuyển hóa đường, glucose bị chuyển ngược thành lactose để dự trữ."
+          ],
+          "answer": 0,
+          "explain": "Đúng: A chính xác vì trực khuẩn mủ xanh có khả năng sinh sắc tố màu xanh, còn một số vi khuẩn như E. coli tổng hợp được vitamin B, E, K. Sai: B bị đảo ngược màu sắc tố (tụ cầu vàng, trực khuẩn mủ xanh màu xanh) và phủ nhận khả năng tổng hợp vitamin của E. coli; C sai vì vi khuẩn tổng hợp cả độc tố/chất gây sốt và chất trung tâm chuyển hóa đường là pyruvat (pepton là sản phẩm trung gian chuyển hóa đạm); D đảo ngược chiều chuyển hóa đạm (albumin -> protein -> pepton -> polypeptid -> acid amin) và đường (lactose -> glucose -> este glucose-6-phosphoric -> pyruvat).",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Phòng xét nghiệm vi sinh phân lập được hai mẫu vi khuẩn hình thành lớp màng (biofilm) trên dụng cụ y tế, có đặc điểm kiểu hình gần giống nhau. Để phân loại chính xác đến mức loài và ghi báo cáo theo đúng danh pháp quốc tế, hướng thực hiện nào sau đây là CHUẨN XÁC?",
+          "options": [
+            "Chỉ dựa vào tính chất hình thể cầu/trực/xoắn để kết luận loài và ghi tên chi viết thường, tên loài viết hoa chữ đầu, không in nghiêng.",
+            "Ghi báo cáo bằng một từ tiếng Anh viết hoa toàn bộ (ví dụ: AUREUS) và loại bỏ hoàn toàn các phương pháp di truyền phân tử.",
+            "Chỉ cần định lượng tỷ lệ lipid của hai chủng (không dựa vào ADN) và ghi hai từ Latin in đứng, viết hoa chữ đầu của cả hai từ.",
+            "Kết hợp phân tích đặc điểm kiểu gen (như giải trình tự ADN, tương đồng gen ARN ribosom 16S, lai ADN) và ghi danh pháp bằng hai từ Latin in nghiêng với tên chi viết hoa chữ đầu, tên loài không viết hoa (ví dụ: Staphylococcus aureus)."
+          ],
+          "answer": 3,
+          "explain": "Đúng: D chính xác vì các kỹ thuật kiểu gen (đặc biệt giải trình tự ADN, tương đồng gen ARN ribosom 16S, lai ADN) giúp phân loại chính xác và định danh vi khuẩn, đồng thời quy ước danh pháp quốc tế gồm 2 từ Latin in nghiêng: từ đầu là tên chi viết hoa chữ đầu, từ thứ hai là tên loài không viết hoa. Sai: A, B và C đều sai quy tắc danh pháp quốc tế và chọn sai tiêu chí phân loại (lipid không đặc hiệu cho vi khuẩn, chỉ dựa vào hình thể không đủ định danh loài tương đồng kiểu hình).",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        },
+        {
+          "q": "Khi cấy một lượng vi khuẩn vào môi trường lỏng (canh thang) và theo dõi số lượng theo thời gian, đường cong phát triển lần lượt trải qua 4 giai đoạn: thích ứng (lag), tăng theo hàm số mũ (log), dừng tối đa (stationary) và suy tàn (decline). Kết hợp với đặc điểm sinh sản phân đôi của vi khuẩn, nhận định ứng dụng nào sau đây là ĐÚNG?",
+          "options": [
+            "Vi khuẩn nhân lên nhanh nhất ở giai đoạn tăng theo hàm số mũ (log) nhờ sinh sản phân đôi (nhân phân chia trước, sau đó màng tế bào chất và vách tiến sâu vào chia đôi); với chu kỳ thường khoảng 30 phút, việc nhận biết động học sinh trưởng và sử dụng kháng sinh kịp thời có ý nghĩa quan trọng trong điều trị.",
+            "Ở quá trình phân đôi, vách và màng tế bào chất luôn tách rời hoàn toàn trước rồi nhân mới phân chia sau cùng để chia đều vật chất di truyền.",
+            "Trình tự đúng của vi khuẩn trong môi trường lỏng bắt đầu từ giai đoạn suy tàn (decline), tiếp đến giai đoạn tăng hàm số mũ (log) rồi mới tới giai đoạn thích ứng (lag).",
+            "Tất cả mọi loài vi khuẩn gây bệnh đều có chu kỳ phân đôi cố định đúng 24 giờ và giải phóng tế bào con theo kiểu nảy chồi giống virus có bao ngoài."
+          ],
+          "answer": 0,
+          "explain": "Đúng: A chính xác vì trong môi trường lỏng giai đoạn tăng hàm số mũ (log) là lúc vi khuẩn tăng nhanh nhất theo kiểu phân đôi (nhân phân chia trước, màng tế bào chất và vách tiến sâu vào tế bào chất chia từ một thành hai) với chu kỳ thường khoảng 30 phút. Sai: B đảo ngược trình tự phân chia nhân với màng/vách; C đảo ngược trình tự 4 giai đoạn sinh trưởng; D sai vì chu kỳ phân đôi thường là 30 phút (thay đổi tùy loài, không cố định 24 giờ) và vi khuẩn không nảy chồi như virus có bao ngoài.",
+          "topic": "[Đề Kháng Ký chủ] ĐKKC1 (VS1): Đại cương vi sinh vật - Nội dung bài giảng mở rộng\nTrang"
+        }
+      ]
     }
   }
 }

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>[Module 3] Buổi 1 - Nội dung bài giảng
+Trang</title>
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;max-width:800px;margin:0 auto;padding:14px;background:#f1f5f9;color:#0f172a;line-height:1.55}
+  .bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;position:sticky;top:0;background:#0f172a;color:#fff;padding:10px 14px;border-radius:12px;margin-bottom:12px;z-index:10;font-size:.88rem;gap:8px}
+  a.back{color:#93c5fd;text-decoration:none;white-space:nowrap}
+  .timer{background:#dc2626;color:#fff;padding:3px 9px;border-radius:99px;font-weight:700}
+  .card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+  .banner{background:#ecfdf5;border:1.5px solid #10b981;color:#065f46;border-radius:12px;padding:12px 16px;margin-bottom:12px;font-weight:600}
+  h1{font-size:1.25rem;margin:0 0 4px} h3{margin:0 0 10px;font-size:1.05rem}
+  .sub{color:#64748b;font-size:.88rem}
+  .tabs,.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+  .tbtn{border:1.5px solid #cbd5e1;background:#fff;color:#0f172a;padding:7px 12px;border-radius:9px;cursor:pointer;font-size:.86rem;font-weight:600}
+  .tbtn.active{background:#0f172a;color:#fff;border-color:#0f172a}
+  .tbtn.exam{background:#eff6ff;border-color:#2563eb;color:#1d4ed8}
+  .tbtn.submit{background:#16a34a;border-color:#16a34a;color:#fff}
+  select.tbtn{font-weight:500;max-width:100%}
+  .opt{display:block;width:100%;text-align:left;padding:10px 13px;margin:7px 0;border:1.5px solid #cbd5e1;border-radius:10px;background:#fff;cursor:pointer;font-size:.95rem}
+  .opt:hover{background:#f8fafc}
+  .opt.sel{background:#dbeafe;border-color:#2563eb;color:#1e3a8a;font-weight:600}
+  .opt.ok{background:#dcfce7;border-color:#16a34a;color:#14532d;font-weight:600}
+  .opt.bad{background:#fee2e2;border-color:#dc2626;color:#7f1d1d}
+  .exp{display:none;margin-top:8px;padding:10px 12px;background:#f8fafc;border-left:3px solid #2563eb;border-radius:6px;font-size:.9rem}
+  .tag{display:inline-block;font-size:.76rem;background:#e2e8f0;color:#334155;padding:2px 8px;border-radius:99px;margin-bottom:6px}
+  .tbl-wrap{overflow-x:auto} table{width:100%;border-collapse:collapse;font-size:.88rem}
+  th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left;vertical-align:top} th{background:#e2e8f0}
+  .hide{display:none}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="back" href="./index.html">← Kho Quiz</a>
+  <div id="timerBadge" class="timer hide">⏱️ 08:00</div>
+  <div id="score">Đúng: 0/35 · Thuộc: 0/35</div>
+</div>
+<div class="card">
+  <h1>[Module 3] Buổi 1 - Nội dung bài giảng
+Trang</h1>
+  <div class="sub">Ôn Pretest: 27/12/2026 08:40 PM · 35 câu</div>
+</div>
+<div class="tabs">
+  <button class="tbtn active" id="tabQuiz" onclick="switchTab('quiz')">📝 Làm Quiz</button>
+  <button class="tbtn" id="tabStudy" onclick="switchTab('study')">📊 Trọng tâm & Bảng so sánh</button>
+</div>
+<div id="studyPane" class="hide">
+  <div class="card"><h3>🔑 Trọng tâm dễ ra thi</h3><ul><li>Phân bố nước và các khoang dịch: Dịch nội bào chiếm khoảng 2/3 lượng dịch cơ thể, dịch ngoại bào chiếm khoảng 1/3 (ngăn cách nhau bởi màng tế bào), gồm huyết tương (~5% trọng lượng cơ thể), dịch kẽ (~15%), dịch bạch huyết và dịch xuyên bào (dịch não tủy, dịch nhãn cầu, dịch ổ khớp...). Nước chiếm 45–75% trọng lượng cơ thể (mô mỡ chỉ 10%, các mô khác 70–75%) nên người béo, nữ giới và người cao tuổi có tỷ lệ nước thấp hơn.</li><li>Chênh lệch điện giải và khí giữa ngoại bào – nội bào: Ngoại bào giàu Na+ (142 mEq/l), Cl- (108 mEq/l), HCO3- (28 mEq/l), Ca++ (1,3 mEq/l); nội bào giàu K+ (140 mEq/l), Mg+ (20 mEq/l). Phân áp O2 ngoại bào (35 mmHg) cao hơn nội bào (20 mmHg), trong khi PCO2 nội bào (50 mmHg) cao hơn ngoại bào (46 mmHg).</li><li>Huyết tương và protein huyết tương: Nồng độ protein huyết tương khoảng 7,3 g% (cao gấp 3 lần dịch kẽ), không thoát qua thành mao mạch do trọng lượng phân tử lớn nên tạo áp suất keo 28 mmHg giữ nước trong lòng mạch; đồng thời tham gia đệm pH, dự trữ acid amin, đông máu (fibrinogen do gan sản xuất), miễn dịch dịch thể (gamma globulin: IgA, IgG, IgM, IgD, IgE) và vận chuyển các phân tử nhỏ.</li><li>Cơ chế trao đổi dịch qua thành mao mạch: Tại đầu mao động mạch, lực đẩy ra = áp suất mao mạch (30) + áp suất âm dịch kẽ (3) + áp suất keo dịch kẽ (8) = 41 mmHg &gt; lực giữ nước (28 mmHg), tạo lực lọc +13 mmHg. Tại đầu mao tĩnh mạch, lực đẩy ra = 10 + 3 + 8 = 21 mmHg &lt; 28 mmHg, tạo lực kéo vào 7 mmHg. Khoảng 90% dịch được tái hấp thu về máu, 10% còn lại trở về tuần hoàn qua hệ bạch huyết.</li><li>Dịch bạch huyết và điều hòa dịch kẽ: Lưu lượng lúc nghỉ khoảng 120 ml/giờ, nồng độ protein trung bình 2 g% (gan 6 g%, ruột 3–4 g%, ống ngực 3,5 g%). Mao mạch bạch huyết có sợi dây neo và van một chiều mở vào trong giúp thu nhận protein và dịch thừa; lưu lượng tăng khi áp suất dịch kẽ tăng và nhờ bơm bạch huyết (actin/myosin, co cơ, mạch đập).</li><li>Dịch não tủy (DNT) và hàng rào máu – não: Toàn bộ khoang não–tủy khoảng 1600 ml chứa ~150 ml DNT, bài tiết ~500 ml/ngày. DNT không màu, tỷ trọng 1005, protein 20–30 mg%, &lt;5 bạch cầu lymphocyte/mm³, Na+ tương đương huyết tương, Cl- cao hơn 15%, K+ thấp hơn 40%, glucose thấp hơn 30%. Áp suất nằm 100–200 mmH2O (ngồi 200 mmH2O); van nhung mao màng nhện mở khi áp suất DNT cao hơn xoang tĩnh mạch ~1,5 mmHg; tắc hấp thu bệnh lý làm áp suất tăng tới 400–600 mmH2O.</li><li>Hàng rào máu – DNT/máu – não và dịch nhãn cầu: Hàng rào máu – não thấm mạnh nước, O2, CO2, chất tan trong lipid (rượu, thuốc mê), ít thấm Na+/Cl-, không thấm protein/kháng thể (trừ vùng hypothalamus, tuyến tùng và vùng postrema). Thủy dịch nhãn cầu do u thể mi tiết (2–3 ml/phút theo bài giảng), dẫn lưu qua đồng tử → tiền phòng → góc giác mạc-mống mắt → kênh Schlemm → thủy tĩnh mạch; áp suất nhãn cầu bình thường ~15 mmHg (12–20 mmHg), tăng tới 60–70 mmHg trong bệnh glocom.</li></ul></div>
+  <div class="card"><h3>📊 Bảng so sánh các dịch ngoại bào dễ nhầm lẫn: Huyết tương, Dịch bạch huyết và Dịch não tủy</h3><div class="tbl-wrap"><table><thead><tr><th>Tiêu chí</th><th>Huyết tương</th><th>Dịch bạch huyết</th><th>Dịch não tủy</th></tr></thead><tbody><tr><td>Vị trí và thể tích / tỷ lệ</td><td>Lưu thông trong hệ tuần hoàn; chiếm khoảng 5% trọng lượng cơ thể</td><td>Lưu thông trong hệ bạch mạch, đổ về tĩnh mạch qua ống ngực và ống bạch huyết phải (~1/10 lượng dịch lọc)</td><td>Chứa trong các não thất, bể chứa quanh não, khoang dưới nhện và tủy sống (~150 ml trong 1600 ml khoang não–tủy)</td></tr><tr><td>Nồng độ protein</td><td>Khoảng 7,3 g% (cao gấp 3 lần dịch kẽ)</td><td>Trung bình 2 g% (ở gan 6 g%, ở ruột 3–4 g%, ở ống ngực 3,5 g%)</td><td>Rất thấp: 20–30 mg%</td></tr><tr><td>Đặc điểm dịch và tế bào</td><td>Màu vàng chanh; chứa albumin, globulin (α, β, γ), fibrinogen</td><td>Giàu bạch cầu lymphocyte; vận chuyển mỡ hấp thu (nhất là sau bữa ăn nhiều mỡ) và giữ vi khuẩn tại hạch</td><td>Không màu, tỷ trọng 1005; hầu như không có tế bào (&lt;5 bạch cầu lymphocyte/mm³)</td></tr><tr><td>Thành phần ion / glucose đặc trưng</td><td>Na+ 142 mEq/l; K+ 4,2 mEq/l; Cl- 108 mEq/l; HCO3- 28 mEq/l</td><td>Bắt nguồn từ dịch kẽ đi vào mao mạch bạch huyết; chứa nhiều protein và chất béo hấp thu từ ruột</td><td>So với huyết tương: Na+ tương đương, Cl- cao hơn 15%, K+ thấp hơn 40%, glucose thấp hơn 30%</td></tr><tr><td>Áp suất / lưu lượng</td><td>Áp suất keo 28 mmHg; áp suất mao mạch 30 mmHg (đầu động mạch) và 10 mmHg (đầu tĩnh mạch)</td><td>Lưu lượng bình thường lúc nghỉ ~120 ml/giờ (~1/120.000 tốc độ khuếch tán qua mao mạch)</td><td>Bài tiết ~500 ml/ngày; áp suất nằm 100–200 mmH2O, ngồi 200 mmH2O (bệnh lý tăng tới 400–600 mmH2O)</td></tr><tr><td>Cơ chế tái hấp thu / van</td><td>Tái hấp thu ~90% lượng dịch lọc tại đầu mao tĩnh mạch nhờ áp suất keo huyết tương</td><td>Tế bào nội mô xếp chồng tạo van 1 chiều mở vào trong mao mạch bạch huyết, gắn dây neo với mô liên kết</td><td>Nhung mao màng nhện hoạt động như van 1 chiều vào xoang tĩnh mạch, mở khi áp suất DNT cao hơn ~1,5 mmHg</td></tr></tbody></table></div></div>
+</div>
+<div id="quizPane">
+  <div class="tools">
+    <button class="tbtn exam" id="examBtn" onclick="startExam8Min()">⏱️ Thi thử 8 phút (12 câu)</button>
+    <button class="tbtn submit hide" id="submitExamBtn" onclick="submitExam()">✅ Nộp bài ngay</button>
+    <button class="tbtn" onclick="shuffleQuestions()">🔀 Xáo câu</button>
+    <button class="tbtn" onclick="retryWrong()">🔁 Làm lại câu sai (<span id="wrongCnt">0</span>)</button>
+    <button class="tbtn" onclick="resetAll()">↺ Làm lại tất cả</button>
+    <select class="tbtn hide" id="topicFilter" onchange="applyFilter()"></select>
+  </div>
+  <div id="examResult" class="banner hide"></div>
+  <div id="quiz"></div>
+</div>
+<script>
+const rawData = [{"q": "Vì sao người cao tuổi có tỷ lệ nước so với trọng lượng cơ thể thấp hơn người trẻ tuổi?", "options": ["Do tăng khả năng bài tiết nước qua dịch xuyên bào ở tuổi già", "Do mô mỡ có tỷ lệ nước tới 70–75% bị giảm dần theo tuổi", "Do mô cơ giàu nước được thay thế dần bằng mô mỡ chứa ít nước (chỉ 10%)", "Do thể tích huyết tương giảm xuống dưới 1% trọng lượng cơ thể"], "answer": 2, "explain": "Đúng: Nước chiếm 70–75% ở các mô khác nhưng chỉ chiếm 10% ở mô mỡ; tuổi càng cao mô cơ giàu nước thay thế dần bằng mô mỡ nên tỷ lệ nước giảm. Sai: (0) không có cơ chế tăng bài tiết dịch xuyên bào; (1) mô mỡ chỉ chứa 10% nước, không phải 70–75%; (3) bài giảng không nêu huyết tương giảm dưới 1%.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Phát biểu nào sau đây đúng về sự phân bố và ranh giới ngăn cách các khoang dịch cơ thể?", "options": ["Dịch nội bào chiếm khoảng 2/3 tổng lượng dịch, ngăn cách với dịch ngoại bào bởi màng tế bào", "Huyết tương ngăn cách với dịch kẽ bởi màng tế bào", "Dịch xuyên bào chiếm khoảng 15% trọng lượng cơ thể, gồm dịch não tủy và dịch nhãn cầu", "Dịch ngoại bào chiếm khoảng 2/3 tổng lượng dịch cơ thể"], "answer": 0, "explain": "Đúng: Khoảng 2/3 lượng dịch nằm trong tế bào (nội bào), 1/3 còn lại ở ngoài tế bào (ngoại bào), ngăn cách bởi màng tế bào. Sai: (1) huyết tương ngăn cách với dịch kẽ bởi màng mao mạch; (2) 15% trọng lượng cơ thể là dịch kẽ, dịch xuyên bào chỉ chiếm tỷ lệ rất nhỏ; (3) dịch ngoại bào chiếm 1/3, không phải 2/3.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Cặp chỉ số nào phản ánh ĐÚNG nồng độ ion chủ yếu trong dịch nội bào so với dịch ngoại bào?", "options": ["Na+ nội bào 142 mEq/l; K+ ngoại bào 140 mEq/l", "Cl- nội bào 108 mEq/l; HCO3- nội bào 28 mEq/l", "Ca++ nội bào 1,3 mEq/l; Mg+ ngoại bào 20 mEq/l", "K+ nội bào 140 mEq/l; Na+ ngoại bào 142 mEq/l"], "answer": 3, "explain": "Đúng: Dịch nội bào giàu K+ (140 mEq/l) và Mg+ (20 mEq/l), dịch ngoại bào giàu Na+ (142 mEq/l), Cl- (108 mEq/l), HCO3- (28 mEq/l), Ca++ (1,3 mEq/l). Sai: (0), (1) và (2) đều đảo ngược giữa nồng độ dịch nội bào và ngoại bào.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Theo bảng thành phần dịch cơ thể, chênh lệch phân áp khí O2 và CO2 giữa dịch ngoại bào và dịch nội bào là:", "options": ["PO2 ngoại bào 20 mmHg, nội bào 35 mmHg; PCO2 ngoại bào 50 mmHg, nội bào 46 mmHg", "PO2 ngoại bào 35 mmHg, nội bào 20 mmHg; PCO2 ngoại bào 46 mmHg, nội bào 50 mmHg", "PO2 và PCO2 ở hai khoang dịch luôn bằng nhau do khuếch tán tự do", "PO2 ngoại bào 46 mmHg, nội bào 50 mmHg; PCO2 ngoại bào 35 mmHg, nội bào 20 mmHg"], "answer": 1, "explain": "Đúng: PO2 dịch ngoại bào 35 mmHg > nội bào 20 mmHg; PCO2 dịch ngoại bào 46 mmHg < nội bào 50 mmHg. Sai: (0) đảo ngược giá trị hai khoang; (2) có sự chênh lệch phân áp rõ rệt giữa hai khoang; (3) nhầm lẫn giá trị PO2 và PCO2.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Huyết tương có nồng độ protein cao gấp khoảng 3 lần dịch kẽ (khoảng 7,3 g%) và không thoát dễ dàng ra khỏi mao mạch vào dịch kẽ là vì:", "options": ["Áp suất mao mạch luôn thấp hơn áp suất dịch kẽ nên protein không bị đẩy ra", "Protein huyết tương mang điện tích dương hoàn toàn nên bị đẩy ngược vào lòng mạch", "Trọng lượng phân tử protein lớn nên không qua được thành mao mạch, từ đó tạo áp suất keo 28 mmHg", "Tất cả protein huyết tương đều là kháng thể gắn chặt vào màng tế bào nội mô"], "answer": 2, "explain": "Đúng: Do trọng lượng phân tử lớn nên các protein huyết tương không qua được thành mao mạch, ở lại trong lòng mạch tạo áp suất keo 28 mmHg. Sai: (0) áp suất mao mạch đầu động mạch (30 mmHg) đẩy dịch ra; (1) bài giảng không nêu cơ chế điện tích dương; (3) protein huyết tương gồm albumin, globulin α/β/γ và fibrinogen, không phải chỉ là kháng thể gắn nội mô.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Thành phần nào trong protein huyết tương do gan sản xuất và tham gia trực tiếp vào quá trình đông máu?", "options": ["Fibrinogen", "Gamma globulin (IgA, IgG, IgM, IgD, IgE)", "Alpha-1 globulin", "Ion HCO3- huyết tương"], "answer": 0, "explain": "Đúng: Fibrinogen là yếu tố đông máu do gan sản xuất. Sai: (1) gamma globulin chứa các kháng thể tham gia miễn dịch dịch thể; (2) bài giảng không mô tả alpha-1 globulin tham gia đông máu; (3) HCO3- là ion điện giải, không phải protein đông máu.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Tại đầu mao động mạch, khi áp suất mao mạch là 30 mmHg, áp suất dịch kẽ âm 3 mmHg, áp suất keo dịch kẽ là 8 mmHg và áp suất keo huyết tương là 28 mmHg, áp lực thực đẩy dịch từ lòng mạch ra dịch kẽ bằng bao nhiêu?", "options": ["7 mmHg", "19 mmHg", "35 mmHg", "13 mmHg"], "answer": 3, "explain": "Đúng: Lực đẩy ra = 30 + 3 + 8 = 41 mmHg; lực giữ lại = 28 mmHg; hiệu lực đẩy ra = 41 - 28 = 13 mmHg. Sai: (0) 7 mmHg là lực giữ nước/kéo dịch vào ở đầu mao tĩnh mạch (28 - 21); (1) và (2) tính sai dấu của áp suất âm dịch kẽ hoặc áp suất keo dịch kẽ.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Trong quá trình trao đổi dịch qua thành mao mạch bình thường, tỷ lệ dịch từ dịch kẽ được tái hấp thu trực tiếp trở về máu tại đầu mao tĩnh mạch và tỷ lệ đi vào hệ bạch huyết lần lượt là:", "options": ["50% và 50%", "90% và 10%", "70% và 30%", "100% và 0%"], "answer": 1, "explain": "Đúng: Lực kéo dịch vào ở đầu mao tĩnh mạch (7 mmHg) nhỏ hơn lực đẩy ra ở đầu mao động mạch (13 mmHg), nên trung bình 90% dịch được tái hấp thu về máu qua mao tĩnh mạch, 10% còn lại đi vào hệ bạch huyết. Sai: (0), (2) và (3) không đúng với số liệu bài giảng.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Một bệnh nhân giảm protein huyết tương nặng làm giảm áp suất keo huyết tương dưới mức bình thường (28 mmHg). Hậu quả phù hợp nhất theo cơ chế trao đổi dịch kẽ – bạch huyết là:", "options": ["Lực giữ nước trong lòng mạch giảm, tăng lượng dịch ra dịch kẽ làm tăng áp suất dịch kẽ và tăng lưu lượng dịch bạch huyết", "Toàn bộ dịch kẽ bị kéo ngược vào lòng mạch làm xẹp hệ bạch huyết", "Lưu lượng dịch bạch huyết giảm mạnh do áp suất keo huyết tương giảm", "Áp suất âm dịch kẽ giảm sâu hơn để giữ nước trong lòng mao mạch"], "answer": 0, "explain": "Đúng: Giảm áp suất keo huyết tương làm giảm lực giữ nước trong lòng mạch → dịch đẩy ra dịch kẽ tăng → áp suất dịch kẽ tăng → tăng lưu lượng dịch bạch huyết để bù trừ đưa dịch thừa về tuần hoàn. Sai: (1) ngược chiều tác động của áp suất keo; (2) bài giảng nêu giảm áp suất keo huyết tương làm tăng lưu lượng bạch huyết; (3) áp suất âm dịch kẽ kéo dịch ra khỏi mao mạch, không giữ nước trong lòng mạch.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Nồng độ protein trong dịch bạch huyết có sự khác biệt giữa các cơ quan. Giá trị trung bình ở gan, ở ruột và ở ống ngực lần lượt là:", "options": ["2 g%; 6 g%; 7,3 g%", "3,5 g%; 2 g%; 6 g%", "6 g%; 7,3 g%; 3–4 g%", "6 g%; 3–4 g%; 3,5 g%"], "answer": 3, "explain": "Đúng: Nồng độ protein dịch bạch huyết trung bình là 2 g%, riêng ở gan là 6 g%, ở ruột là 3–4 g%, do đó ở ống ngực trung bình là 3,5 g%. Sai: (0), (1) và (2) đảo lộn vị trí hoặc nhầm với protein huyết tương (7,3 g%).", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Đặc điểm cấu tạo nào của mao mạch bạch huyết giúp protein và dịch thừa từ khoảng kẽ đi vào lòng mạch mà không chảy ngược ra ngoài?", "options": ["Thành mao mạch bạch huyết dày đặc không có khe nối và áp suất âm thấp hơn huyết tương", "Hệ thống cơ vòng trơn ở ngoài mao mạch đóng kín hoàn toàn khi dịch đi qua", "Tế bào nội mô gắn với mô liên kết bằng sợi dây neo và cạnh tế bào phủ lên nhau tạo van mở 1 chiều vào trong", "Cấu tạo giống hệt mao tĩnh mạch với màng đáy dày ngăn protein thấm ngược"], "answer": 2, "explain": "Đúng: Lớp nội mô mao mạch bạch huyết gắn vào mô liên kết xung quanh bằng các sợi dây neo; chỗ nối hai tế bào nội mô phủ lên nhau tạo van mở về phía trong lòng mao mạch, ngăn dịch chảy ngược ra khoảng kẽ. Sai: (0) có khe nối phủ nhau chứ không kín đặc; (1) cơ chế van nội mô chứ không phải cơ vòng trơn ngoài; (3) protein không tái hấp thu được vào mao tĩnh mạch nhưng dễ dàng vào mao mạch bạch huyết.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Ở người bình thường lúc nghỉ ngơi, lưu lượng dịch bạch huyết xấp xỉ bao nhiêu và hoạt động tự co bóp của bơm bạch huyết liên quan đến thành phần nào của tế bào nội mô mạch bạch huyết?", "options": ["500 ml/ngày; liên quan đến sợi collagen và elastin", "120 ml/giờ; liên quan đến chất actin và myosin", "2–3 ml/phút; liên quan đến fibrinogen và albumin", "150 ml/giờ; liên quan đến bạch cầu lymphocyte"], "answer": 1, "explain": "Đúng: Lúc nghỉ ngơi, lưu lượng dịch bạch huyết khoảng 120 ml/giờ (~1/120.000 tốc độ khuếch tán qua mao mạch); tế bào nội mô mạch bạch huyết chứa actin và myosin giúp co bóp nhịp nhàng. Sai: (0) 500 ml/ngày là lượng bài tiết dịch não tủy; (2) 2–3 ml/phút là lượng bài tiết thủy dịch (theo bài giảng); (3) 150 ml là thể tích dịch não tủy.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Đặc điểm nào sau đây ĐÚNG với dịch não tủy (DNT) ở người bình thường?", "options": ["Thể tích khoảng 150 ml, bài tiết khoảng 500 ml/ngày, tỷ trọng 1005, protein 20–30 mg%, <5 lymphocyte/mm³", "Thể tích khoảng 500 ml, bài tiết 150 ml/ngày, tỷ trọng 1020, protein 2 g%", "Thể tích khoảng 1600 ml, có màu vàng chanh và chứa nhiều bạch cầu lymphocyte", "Không có protein và không có tế bào, lưu lượng bài tiết khoảng 120 ml/giờ"], "answer": 0, "explain": "Đúng: Khoang não–tủy ~1600 ml chứa ~150 ml DNT; mỗi ngày bài tiết ~500 ml; DNT không màu, tỷ trọng 1005, protein 20–30 mg%, cho phép <5 bạch cầu lymphocyte/mm³. Sai: (1) đảo ngược thể tích chứa và lượng bài tiết, protein 2 g% là của dịch bạch huyết; (2) 1600 ml là tổng thể tích toàn bộ khoang não–tủy, vàng chanh là huyết tương; (3) vẫn có lượng rất nhỏ protein và <5 lymphocyte/mm³, 120 ml/giờ là lưu lượng bạch huyết.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Khi phân tích xét nghiệm dịch não tủy bình thường để so sánh với huyết tương, nhận định nào sau đây đúng?", "options": ["Na+ cao hơn 15%, Cl- tương đương, K+ thấp hơn 30%, glucose thấp hơn 40%", "Na+ thấp hơn 40%, Cl- thấp hơn 30%, K+ cao hơn 15%, glucose tương đương", "Na+ tương đương, Cl- cao hơn 15%, K+ thấp hơn 40%, glucose thấp hơn 30%", "Tất cả ion và glucose đều tương đương huyết tương vì khuếch tán tự do"], "answer": 2, "explain": "Đúng: So với huyết tương, DNT có Na+ tương đương, Cl- cao hơn 15%, K+ thấp hơn 40% và glucose thấp hơn 30%. Sai: (0) và (1) gán sai tỷ lệ phần trăm cho từng chất; (3) hàng rào máu–DNT có tính thấm chọn lọc nên không tương đương nhau.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Cơ chế nào giúp điều hòa áp suất dịch não tủy hằng định ở mức 100–200 mmH2O (tư thế nằm) và vì sao u não hoặc xuất huyết não có thể đẩy áp suất DNT lên 400–600 mmH2O?", "options": ["DNT được tái hấp thu tự do qua thành mao mạch nhu mô não; u não gây tăng bài tiết DNT quá mức tại tuyến tùng", "Van nhung mao màng nhện mở 1 chiều vào tĩnh mạch khi áp suất DNT cao hơn xoang tĩnh mạch khoảng 1,5 mmHg; bệnh lý cản trở hấp thu tại nhung mao làm tăng áp suất", "Áp suất DNT được giữ ổn định nhờ van 1 chiều của mao mạch bạch huyết; xuất huyết làm tắc ống ngực", "Hàng rào máu–não tự đóng mở theo nhịp tim để hút DNT vào động mạch não"], "answer": 1, "explain": "Đúng: Nhung mao thành tĩnh mạch (màng nhện) đóng vai trò van 1 chiều, mở khi áp suất DNT cao hơn áp suất máu xoang tĩnh mạch ~1,5 mmHg; u não, xuất huyết não hay nhiễm trùng ngăn cản hấp thu tại nhung mao màng nhện khiến áp suất DNT tăng tới 400–600 mmH2O. Sai: (0) không hấp thu tự do qua mao mạch nhu mô hay bài tiết tại tuyến tùng; (2) nhầm cơ chế với ống ngực và bạch huyết; (3) bài giảng không nêu cơ chế động mạch não hút DNT theo nhịp tim.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Phát biểu nào sau đây ĐÚNG về tính thấm và các vùng ngoại lệ của hàng rào máu – não và máu – dịch não tủy?", "options": ["Thấm rất mạnh với protein và kháng thể nhưng không thấm với O2, CO2", "Thấm tự do với ion Na+, Cl- và tất cả các loại thuốc kháng sinh", "Không có bất kỳ vùng ngoại lệ nào trong toàn bộ mô não", "Thấm cao với nước, O2, CO2 và chất tan trong lipid (rượu, chất gây mê); loại trừ vùng hypothalamus, tuyến tùng và vùng postrema"], "answer": 3, "explain": "Đúng: Hàng rào máu–DNT và máu–não thấm cao với nước, O2, CO2, chất hòa tan trong lipid (rượu, thuốc gây mê), ít thấm Na+ và Cl-, không thấm protein/kháng thể/một số thuốc; ngoại lệ không có hàng rào tại vùng hypothalamus, tuyến tùng và vùng postrema. Sai: (0) ngược hoàn toàn về tính thấm; (1) ít thấm Na+/Cl- và cản trở một số thuốc; (2) có 3 vùng ngoại lệ quan trọng phục vụ cảm nhận điều hòa ngược.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Khi thể tích mô não hoặc thể tích máu trong hộp sọ cứng tăng lên, dịch não tủy tham gia giữ áp suất nội sọ ổn định bằng cách nào?", "options": ["Tăng lượng dịch não tủy được tái hấp thu để bù trừ sự tăng thể tích trong hộp sọ", "Giảm tái hấp thu dịch não tủy để đệm thêm xung quanh mô não", "Đóng kín van nhung mao màng nhện để giữ nguyên 150 ml dịch não tủy", "Tăng nhanh tốc độ bài tiết dịch não tủy vượt trên 500 ml/ngày"], "answer": 0, "explain": "Đúng: Theo chức năng thích nghi thể tích hộp sọ, khi thể tích não hoặc máu tăng thì lượng DNT tái hấp thu tăng (và ngược lại khi não/máu giảm thì giảm tái hấp thu) để áp suất hộp sọ luôn ổn định. Sai: (1) giảm tái hấp thu chỉ xảy ra khi thể tích não/máu giảm; (2) và (3) đều làm ứ DNT và gây tăng áp lực nội sọ.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Đường lưu thông sinh lý của thủy dịch và mức áp suất nhãn cầu trong bệnh glocom lần lượt là:", "options": ["Kênh Schlemm → đồng tử → tiền phòng → u thể mi; glocom tăng tới 20–30 mmHg", "U thể mi → hậu phòng → ống ngực → xoang tĩnh mạch; glocom tăng tới 400–600 mmH2O", "U thể mi → đồng tử → tiền phòng → góc giác mạc-mống mắt → kênh Schlemm → thủy tĩnh mạch; glocom tăng tới 60–70 mmHg", "Đám rối màng mạch → góc giác mạc-mống mắt → thủy tĩnh mạch → tiền phòng; glocom tăng tới 15 mmHg"], "answer": 2, "explain": "Đúng: Thủy dịch do u thể mi tiết (2–3 ml/phút theo bài giảng), chảy qua đồng tử → tiền phòng → góc giữa giác mạc và mống mắt → kênh Schlemm → thủy tĩnh mạch (tĩnh mạch ngoài nhãn cầu chỉ chứa thủy dịch); áp suất bình thường ~15 mmHg (12–20 mmHg), trong bệnh glocom tăng tới 60–70 mmHg có thể gây mù mắt sau vài giờ hoặc vài ngày. Sai: (0) ngược chiều lưu thông và sai mức áp suất glocom; (1) nhầm với đường bạch huyết/DNT và áp suất DNT bệnh lý; (3) đám rối màng mạch bài tiết DNT và 15 mmHg là áp suất nhãn cầu bình thường.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Các phát biểu sau đây đều đúng về chức năng sinh lý của protein huyết tương, NGOẠI TRỪ:", "options": ["Hoạt động như những chất đệm giúp điều hòa cân bằng axit - base và duy trì sự hằng định của pH máu", "Là nguồn dự trữ acid amin cung cấp cho các tế bào của cơ thể", "Albumin huyết tương trực tiếp chứa các kháng thể miễn dịch giúp bảo vệ cơ thể theo cơ chế miễn dịch tế bào", "Đóng vai trò chất mang vận chuyển nhiều phân tử nhỏ từ ruột đến gan và đến các mô khác"], "answer": 2, "explain": "Đúng: Thành phần chứa các globulin miễn dịch (kháng thể IgA, IgG, IgM, IgD, IgE) là gamma globulin chứ không phải albumin, và chúng bảo vệ cơ thể theo cơ chế miễn dịch dịch thể chứ không phải miễn dịch tế bào. Sai: Điều hòa pH máu nhờ tác dụng đệm, dự trữ acid amin cho tế bào và làm chất mang vận chuyển phân tử nhỏ từ ruột đến gan rồi đến các mô khác đều là chức năng đúng của protein huyết tương.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Nhận định nào sau đây KHÔNG đúng về tỷ lệ nước và sự phân bố dịch trong cơ thể người?", "options": ["Tỷ lệ nước chiếm khoảng 70 - 75% trong các mô không phải mô mỡ và chỉ chiếm 10% trong mô mỡ", "Nữ giới có tỷ lệ nước so với trọng lượng cơ thể ít hơn nam giới do khối lượng cơ ít hơn và lượng mỡ dưới da nhiều hơn", "Dịch kẽ chiếm khoảng 15% trọng lượng cơ thể, còn huyết tương chiếm khoảng 5% trọng lượng cơ thể", "Tỷ lệ nước so với trọng lượng cơ thể dao động trong khoảng 45 - 75% và hoàn toàn không phụ thuộc vào số lượng mỡ cơ thể"], "answer": 3, "explain": "Đúng: Tỷ lệ nước so với trọng lượng cơ thể dao động trong khoảng 45 - 75% tùy thuộc trực tiếp vào số lượng mỡ của cơ thể (càng nhiều mỡ thì tỷ lệ nước càng thấp). Sai: Mô mỡ có 10% nước còn mô khác có 70 - 75% nước; nữ ít nước hơn nam do ít cơ và nhiều mỡ dưới da hơn; dịch kẽ chiếm 15% và huyết tương chiếm 5% trọng lượng cơ thể đều là các nhận định đúng.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Khi đối chiếu nồng độ các ion (đơn vị mEq/l) giữa dịch ngoại bào và dịch nội bào, cặp số liệu nào sau đây SAI?", "options": ["Ion Ca++ ở dịch ngoại bào là 1,3 và ở dịch nội bào là 0", "Ion Mg+ ở dịch ngoại bào là 20 và ở dịch nội bào là 0,8", "Ion HCO3- ở dịch ngoại bào là 28 và ở dịch nội bào là 10", "Ion SO4-- ở dịch ngoại bào là 0,5 và ở dịch nội bào là 1"], "answer": 1, "explain": "Đúng: Cặp số liệu của Mg+ bị đảo ngược; thực tế nồng độ Mg+ ở dịch ngoại bào chỉ là 0,8 mEq/l còn ở dịch nội bào là 20 mEq/l. Sai: Ba cặp còn lại đều chính xác (Ca++: ngoại bào 1,3 / nội bào 0; HCO3-: ngoại bào 28 / nội bào 10; SO4--: ngoại bào 0,5 / nội bào 1 mEq/l).", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Phát biểu nào sau đây KHÔNG đúng về các áp suất chi phối trao đổi dịch qua thành mao mạch tại đầu mao tĩnh mạch?", "options": ["Khi áp suất dịch kẽ mang giá trị dương, nó có tác dụng kéo nước và các chất hòa tan từ lòng mạch ra khoảng kẽ tế bào", "Áp suất keo của huyết tương có tác dụng giữ nước trong lòng mạch vẫn duy trì ở mức 28 mmHg", "Áp suất mao mạch tại đầu tiểu tĩnh mạch bình thường khoảng 10 mmHg", "Tổng lực đẩy dịch ra khỏi lòng mạch là 21 mmHg, nhỏ hơn lực giữ nước trong lòng mạch là 7 mmHg"], "answer": 0, "explain": "Đúng: Khi áp suất dịch kẽ mang giá trị dương, nó sẽ đẩy nước và các chất hòa tan từ khoảng kẽ tế bào vào lòng mạch; chỉ khi mang giá trị âm (bình thường âm 3 mmHg) mới kéo nước từ lòng mạch ra khoảng kẽ. Sai: Tại đầu mao tĩnh mạch, áp suất keo huyết tương giữ nguyên 28 mmHg, áp suất mao mạch là 10 mmHg và lực đẩy ra là 10 + 3 + 8 = 21 mmHg (nhỏ hơn 28 mmHg một hiệu số 7 mmHg) đều đúng.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Tất cả các yếu tố sau đây đều làm tăng áp suất dịch kẽ và kéo theo tăng lưu lượng dịch bạch huyết, NGOẠI TRỪ:", "options": ["Tăng áp suất mao mạch", "Tăng áp suất keo của huyết tương", "Tăng nồng độ protein trong dịch kẽ", "Tăng tính thấm của mao mạch"], "answer": 1, "explain": "Đúng: Tăng áp suất keo của huyết tương sẽ kéo nước từ dịch kẽ vào lòng mạch làm giảm áp suất dịch kẽ chứ không làm tăng lưu lượng bạch huyết; yếu tố làm tăng áp suất dịch kẽ phải là giảm áp suất keo huyết tương. Sai: Tăng áp suất mao mạch, tăng nồng độ protein trong dịch kẽ và tăng tính thấm mao mạch đều làm tăng đẩy dịch ra khoảng kẽ, tăng áp suất dịch kẽ và tăng lưu lượng dịch bạch huyết.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Nhận định nào sau đây SAI khi nói về cấu tạo và hoạt động sinh lý của hệ thống bạch huyết?", "options": ["Hệ bạch mạch đưa dịch bạch huyết trở về máu tĩnh mạch qua ống ngực và ống bạch huyết phải", "Lớp tế bào nội mô của mao mạch bạch huyết gắn với mô liên kết xung quanh bằng các sợi dây neo", "Trong hệ thống bạch huyết có nhiều bạch cầu lymphocyte tham gia bảo vệ cơ thể ngay trong hệ bạch huyết", "Thành mao mạch bạch huyết hoàn toàn không có khả năng co bóp vì tế bào nội mô thiếu các chất actin và myosin"], "answer": 3, "explain": "Đúng: Tế bào nội mô của mạch bạch huyết thực tế có chứa các chất actin và myosin, nhờ đó giúp mạch bạch huyết có khả năng co bóp nhịp nhàng. Sai: Dịch bạch huyết đổ về máu tĩnh mạch qua ống ngực và ống bạch huyết phải, lớp nội mô gắn với mô liên kết bằng sợi dây neo và trong hệ bạch huyết có nhiều bạch cầu lymphocyte đều là đặc điểm đúng.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Phát biểu nào sau đây KHÔNG đúng về thể tích, sự bài tiết và áp suất sinh lý của dịch não tủy ở người trưởng thành?", "options": ["Toàn bộ các khoang của não và tủy sống có thể tích khoảng 1600 ml, trong đó có khoảng 150 ml chứa dịch não tủy", "Mỗi ngày dịch não tủy được bài tiết khoảng 500 ml từ màng nhện, đám rối màng mạch của não thất và của tủy sống", "Ở tư thế ngồi, áp suất dịch não tủy thấp hơn tư thế nằm, chỉ dao động khoảng 50 - 80 mmH2O", "Van nhung mao thành tĩnh mạch mở để dịch não tủy đi một chiều vào tĩnh mạch khi áp suất dịch não tủy cao hơn áp suất máu xoang tĩnh mạch khoảng 1,5 mmHg"], "answer": 2, "explain": "Đúng: Ở người trưởng thành bình thường, áp suất dịch não tủy tư thế nằm là 100 - 200 mmH2O, còn ở tư thế ngồi là 200 mmH2O (không phải 50 - 80 mmH2O). Sai: Thể tích khoang não - tủy 1600 ml chứa 150 ml dịch não tủy, lượng bài tiết 500 ml/ngày từ màng nhện và đám rối màng mạch não thất/tủy sống, cùng ngưỡng mở van 1,5 mmHg đều đúng.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Phát biểu nào sau đây SAI về đặc điểm giải phẫu - sinh lý của dịch nhãn cầu và thủy dịch?", "options": ["Thủy tĩnh mạch là các tĩnh mạch nối từ kênh Schlemn với tĩnh mạch lớn hơn của mắt và chứa hỗn hợp máu động mạch với thủy dịch", "Dịch nhãn cầu gồm hai phần là phần trước thủy tinh thể và phần sau thủy tinh thể", "Thủy dịch được bài tiết liên tục từ u thể mi là những nếp gấp từ thể mi lồi vào sau mống mắt", "Áp suất trong nhãn cầu bình thường khoảng 15 mmHg, dao động từ 12 - 20 mmHg"], "answer": 0, "explain": "Đúng: Các tĩnh mạch nối từ kênh Schlemn với tĩnh mạch lớn hơn của mắt chỉ chứa duy nhất thủy dịch nên mới được gọi là thủy tĩnh mạch, không chứa máu động mạch. Sai: Dịch nhãn cầu gồm phần trước và sau thủy tinh thể, thủy dịch do u thể mi sau mống mắt bài tiết và áp suất nhãn cầu bình thường khoảng 15 mmHg (12 - 20 mmHg) đều chính xác.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Chọn phát biểu KHÔNG đúng về vai trò và phân loại của dịch kẽ, dịch xuyên bào và dịch não tủy:", "options": ["Dịch kẽ cung cấp chất dinh dưỡng, O2 cho tế bào và nhận CO2 cùng các sản phẩm đào thải đưa vào tuần hoàn rồi đến phổi và thận", "Dịch não tủy có chức năng đệm cho mô não nằm trong hộp sọ cứng trước các sang chấn", "Dịch não tủy thực hiện chức năng trao đổi chất dinh dưỡng của hệ thần kinh ở một chừng mực nào đó", "Các dịch xuyên bào như dịch não tủy, dịch nhãn cầu và dịch ổ khớp chiếm tỷ lệ lớn nhất trong tổng lượng dịch ngoại bào"], "answer": 3, "explain": "Đúng: Dịch xuyên bào (dịch não tủy, dịch nhãn cầu, dịch ổ khớp...) chỉ chiếm một tỷ lệ rất nhỏ trong tổng lượng dịch ngoại bào nhưng giữ chức năng sinh lý quan trọng. Sai: Ba phát biểu còn lại về chức năng trao đổi khí/chất thải của dịch kẽ, chức năng đệm cơ học và chức năng trao đổi chất dinh dưỡng của dịch não tủy đều đúng.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Một người khỏe mạnh vừa dùng một bữa ăn giàu lipid (mỡ). Con đường vận chuyển nào đóng vai trò quan trọng trong việc hấp thu chất dinh dưỡng này sau bữa ăn, và cuối cùng lượng dịch đó quay trở về máu tĩnh mạch qua cấu trúc nào?", "options": ["Hệ thống bạch huyết; trở về máu tĩnh mạch qua ống ngực và ống bạch huyết phải", "Hấp thu trực tiếp qua nhung mao màng nhện; đổ vào xoang tĩnh mạch não", "Vận chuyển qua kênh Schlemn; đổ trực tiếp vào hệ thủy tĩnh mạch", "Đi vào đám rối màng mạch của não thất; bài tiết cùng dịch não tủy"], "answer": 0, "explain": "Đúng: Hệ thống bạch huyết là một trong những con đường hấp thu chất dinh dưỡng quan trọng, đặc biệt là mỡ nhất là sau bữa ăn nhiều mỡ; hệ bạch mạch sau đó đưa bạch huyết về máu tĩnh mạch qua ống ngực và ống bạch huyết phải. Sai: Nhung mao màng nhện và đám rối màng mạch thuộc hệ dịch não tủy, còn kênh Schlemn và thủy tĩnh mạch thuộc hệ dẫn lưu thủy dịch nhãn cầu, không liên quan tới hấp thu mỡ sau ăn.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Ở một bệnh nhân ứ trệ tuần hoàn tĩnh mạch khiến áp suất mao mạch tại đầu mao tĩnh mạch tăng từ 10 mmHg lên 20 mmHg, trong khi áp suất âm dịch kẽ (3 mmHg), áp suất keo dịch kẽ (8 mmHg) và áp suất keo huyết tương (28 mmHg) chưa thay đổi. Quá trình trao đổi dịch tại đầu mao tĩnh mạch lúc này biến đổi như thế nào?", "options": ["Lực tái hấp thu dịch từ khoảng kẽ trở về máu vẫn giữ nguyên ở mức 7 mmHg", "Dịch vẫn tiếp tục được tái hấp thu về máu nhưng giảm hiệu số từ 7 mmHg xuống còn 3 mmHg", "Tổng lực đẩy dịch ra tăng lên 31 mmHg, vượt quá lực giữ nước 28 mmHg nên gây thoát dịch ra khoảng kẽ với hiệu số 3 mmHg", "Lực giữ nước trong lòng mạch tự động tăng lên 38 mmHg để cân bằng lại ngay lập tức"], "answer": 2, "explain": "Đúng: Tại đầu mao tĩnh mạch, lực đẩy ra gồm áp suất mao mạch mới (20) + áp suất âm dịch kẽ (3) + áp suất keo dịch kẽ (8) = 31 mmHg; lớn hơn lực giữ nước do áp suất keo huyết tương (28 mmHg) là 31 - 28 = 3 mmHg, làm dịch bị đẩy ra khoảng kẽ thay vì tái hấp thu. Sai: Hiệu số tái hấp thu 7 mmHg chỉ đúng khi áp suất mao mạch là 10 mmHg; dịch không thể còn được tái hấp thu 3 mmHg vì lực đẩy ra đã lớn hơn lực giữ nước; áp suất keo huyết tương không tự tăng lên 38 mmHg trong tình huống đã nêu.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Trong một phản ứng tại chỗ làm tăng nhẹ lượng protein từ mao mạch máu thoát ra dịch kẽ, cơ chế tự điều hòa kiểm soát thể tích dịch kẽ của hệ bạch huyết sẽ diễn ra theo trình tự sinh lý nào?", "options": ["Tăng áp suất keo dịch kẽ -> đẩy nước từ kẽ vào mao mạch máu -> giảm thể tích dịch kẽ -> giảm lưu lượng bạch huyết", "Tăng áp suất keo dịch kẽ -> kéo nước ra khoang kẽ làm tăng thể tích và áp suất dịch kẽ -> tăng lưu lượng bạch huyết đưa protein và dịch thừa về tuần hoàn", "Giảm áp suất keo dịch kẽ -> kéo nước ra khoang kẽ -> đóng chặt các van mao mạch bạch huyết để ngăn dịch trở về tim", "Tăng áp suất keo dịch kẽ -> ép protein thấm ngược trực tiếp qua đầu mao tĩnh mạch về máu tuần hoàn"], "answer": 1, "explain": "Đúng: Protein thoát ra dịch kẽ làm tăng áp suất keo dịch kẽ, kéo nước và chất hòa tan từ mao mạch máu ra khoang kẽ làm tăng thể tích và áp suất dịch kẽ; áp suất dịch kẽ tăng sẽ làm tăng lưu lượng dịch bạch huyết giúp vận chuyển protein và dịch thừa trở lại hệ tuần hoàn. Sai: Tăng áp suất keo dịch kẽ kéo nước ra chứ không đẩy vào máu và không làm giảm áp suất keo; protein không thể tái hấp thu trực tiếp qua mao tĩnh mạch mà phải đi vào mao mạch bạch huyết.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Một bệnh nhân xét nghiệm điện di huyết tương phát hiện thiếu hụt nặng thành phần gamma globulin. Bệnh nhân này sẽ bị suy giảm trực tiếp chức năng sinh lý nào sau đây?", "options": ["Chức năng đông máu do mất hoàn toàn fibrinogen do gan sản xuất", "Chức năng duy trì toàn bộ áp suất keo huyết tương 28 mmHg vì chỉ gamma globulin tạo ra áp suất keo", "Chức năng vận chuyển oxy trực tiếp qua hàng rào máu - não", "Chức năng bảo vệ cơ thể theo cơ chế miễn dịch dịch thể do thiếu các kháng thể IgA, IgG, IgM, IgD, IgE"], "answer": 3, "explain": "Đúng: Gamma globulin chứa các globulin miễn dịch (kháng thể) IgA, IgG, IgM, IgD, IgE giúp bảo vệ cơ thể theo cơ chế miễn dịch dịch thể, do đó thiếu hụt thành phần này sẽ làm suy giảm trực tiếp chức năng đó. Sai: Fibrinogen là yếu tố đông máu tách biệt với gamma globulin; áp suất keo 28 mmHg do các protein huyết tương nói chung tạo ra (gồm albumin, các globulin và fibrinogen) chứ không chỉ riêng gamma globulin; vận chuyển O2 qua hàng rào máu - não không phải vai trò của gamma globulin.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Bác sĩ sử dụng một loại thuốc gây mê tan trong lipid và đồng thời tiêm tĩnh mạch một loại kháng thể điều trị. Dựa vào đặc tính thấm của hàng rào máu - não và máu - dịch não tủy, nhận định ứng dụng nào sau đây đúng?", "options": ["Kháng thể vượt qua hàng rào rất dễ dàng để vào nhu mô não, còn thuốc gây mê tan trong lipid bị chặn lại hoàn toàn", "Cả thuốc gây mê tan trong lipid và kháng thể đều chỉ ít thấm tương tự ion Na+ và Cl-", "Thuốc gây mê tan trong lipid đi qua hàng rào dễ dàng, trong khi kháng thể không vượt qua được hàng rào để vào dịch não tủy hoặc nhu mô não", "Cả hai chất đều có tính thấm cao tương tự nước, O2 và CO2"], "answer": 2, "explain": "Đúng: Hàng rào máu - dịch não tủy và máu - não có tính thấm cao với nước, CO2, O2 và chất hòa tan trong lipid (như rượu, chất gây mê), nhưng không thấm với protein và chất hữu cơ khác nên kháng thể không vượt qua được hàng rào này. Sai: Kháng thể không qua được hàng rào chứ không đi qua dễ dàng; thuốc gây mê tan trong lipid thấm cao chứ không ít thấm như Na+/Cl-.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Một bệnh nhân có vết thương nhiễm khuẩn ở chi dưới làm vi khuẩn xâm nhập vào khoang kẽ tế bào. Quá trình nào sẽ xảy ra đối với các vi khuẩn lọt qua khe tế bào thành mao mạch bạch huyết?", "options": ["Khi dịch bạch huyết đi qua các hạch bạch huyết, vi khuẩn sẽ bị giữ lại và bị tiêu diệt", "Vi khuẩn bị chặn hoàn toàn bên ngoài mao mạch nhờ các sợi dây neo gắn vào mô liên kết", "Hệ bạch huyết hoàn toàn không có bạch cầu miễn dịch nên vi khuẩn đi tự do vào ống ngực mà không gặp bất kỳ sự cản trở nào", "Vi khuẩn bị đẩy ngược ra ngoài khoang kẽ nhờ các van một chiều ở thành mao mạch bạch huyết mở ra ngoài"], "answer": 0, "explain": "Đúng: Vi khuẩn có thể lọt qua khe tế bào thành mao mạch bạch huyết để vào hệ bạch huyết; khi dòng bạch huyết đi qua các hạch bạch huyết, vi khuẩn sẽ bị giữ lại và tiêu diệt (cùng sự tham gia bảo vệ của nhiều bạch cầu lymphocyte trong hệ bạch huyết). Sai: Sợi dây neo chỉ giúp cố định tế bào nội mô với mô liên kết xung quanh; hệ bạch huyết chứa nhiều bạch cầu lymphocyte bảo vệ cơ thể; van nội mô chỉ mở vào trong lòng mạch nên các chất đã vào không chảy ngược ra khoảng kẽ.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Một bệnh nhân nhập viện cấp cứu vì cản trở đường thoát thủy dịch từ góc giữa giác mạc - mống mắt qua kênh Schlemn, đo áp suất nhãn cầu tăng vọt lên 65 mmHg (glocom cấp). Nếu không được xử trí kịp thời, nguy cơ nghiêm trọng nhất đối với bệnh nhân là gì?", "options": ["Không đáng lo ngại vì 65 mmHg vẫn nằm trong giới hạn dao động bình thường của nhãn cầu", "Có thể gây mù mắt sau vài giờ hoặc vài ngày", "Kênh Schlemn sẽ tự động đảo chiều đẩy thủy dịch ngược vào hậu phòng để đưa áp suất về mức 15 mmHg", "Thủy dịch tràn trực tiếp qua hàng rào máu - não làm giảm áp suất dịch não tủy xuống dưới 100 mmH2O"], "answer": 1, "explain": "Đúng: Trong bệnh glocom, áp suất nhãn cầu tăng lên tới 60 - 70 mmHg và có thể gây mù mắt chỉ sau vài giờ hoặc vài ngày nếu không xử trí. Sai: Áp suất nhãn cầu bình thường chỉ khoảng 15 mmHg (dao động 12 - 20 mmHg); kênh Schlemn không có cơ chế đảo chiều đẩy thủy dịch về hậu phòng; thủy dịch không tràn trực tiếp qua hàng rào máu - não.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}, {"q": "Hai bệnh nhân trưởng thành cùng độ tuổi và cùng cân nặng 70 kg: bệnh nhân X bị béo phì (tỷ lệ mỡ rất cao), còn bệnh nhân Y giàu khối cơ và rất ít mỡ. Dựa vào tỷ lệ nước của mô mỡ và các mô khác, nhận định nào sau đây đúng?", "options": ["Bệnh nhân X có tỷ lệ nước so với trọng lượng cơ thể cao hơn bệnh nhân Y vì mô mỡ chứa tới 70 - 75% nước", "Hai bệnh nhân có tỷ lệ nước bằng nhau tuyệt đối vì có cùng cân nặng 70 kg và cùng độ tuổi", "Bệnh nhân X có tỷ lệ nước so với trọng lượng cơ thể thấp hơn bệnh nhân Y vì mô mỡ chỉ chứa khoảng 10% nước trong khi các mô khác chứa 70 - 75% nước", "Bệnh nhân Y có tỷ lệ nước thấp hơn bệnh nhân X vì mô cơ chỉ chứa khoảng 10% nước"], "answer": 2, "explain": "Đúng: Tỷ lệ nước chỉ chiếm 10% trong mô mỡ nhưng lại chiếm tới 70 - 75% trong các mô khác, do đó người béo (bệnh nhân X) có tỷ lệ nước ít hơn người gầy/giàu cơ (bệnh nhân Y) dù cùng cân nặng. Sai: Mô mỡ chỉ chứa 10% nước chứ không phải 70 - 75%; hai người cùng cân nặng nhưng khác lượng mỡ không thể có tỷ lệ nước bằng nhau; mô khác (như mô cơ) giàu nước hơn mô mỡ chứ không chỉ chứa 10% nước.", "topic": "[Module 3] Buổi 1 - Nội dung bài giảng\nTrang"}];
+const STORE_KEY = 'tbump_quiz_' + location.pathname;
+let saved = {wrong: [], mastered: []};
+try { saved = JSON.parse(localStorage.getItem(STORE_KEY) || '{"wrong":[],"mastered":[]}'); } catch(e) {}
+let wrongIds = new Set(saved.wrong || []);
+let masteredIds = new Set(saved.mastered || []);
+
+let current = rawData.map((x, i) => ({...x, _id: i}));
+let score = 0, doneCount = 0;
+let examMode = false, examSubmitted = false, examChoices = {}, timerHandle = null, secLeft = 480;
+
+function persist() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({wrong: [...wrongIds], mastered: [...masteredIds]})); } catch(e) {}
+}
+
+const topics = [...new Set(rawData.map(x => x.topic).filter(Boolean))];
+const tf = document.getElementById('topicFilter');
+if (topics.length > 1) {
+  tf.classList.remove('hide');
+  tf.innerHTML = '<option value="">Tất cả bài (' + rawData.length + ' câu)</option>' +
+    topics.map(t => `<option value="${t.replace(/"/g,'&quot;')}">${t}</option>`).join('');
+}
+
+function switchTab(name) {
+  document.getElementById('quizPane').classList.toggle('hide', name !== 'quiz');
+  document.getElementById('studyPane').classList.toggle('hide', name !== 'study');
+  document.getElementById('tabQuiz').classList.toggle('active', name === 'quiz');
+  document.getElementById('tabStudy').classList.toggle('active', name === 'study');
+}
+
+function stopTimer() {
+  if (timerHandle) { clearInterval(timerHandle); timerHandle = null; }
+  document.getElementById('timerBadge').classList.add('hide');
+  document.getElementById('submitExamBtn').classList.add('hide');
+}
+
+function updateBar() {
+  const s = examMode && !examSubmitted
+    ? `Đã chọn: ${Object.keys(examChoices).length}/${current.length}`
+    : `Đúng: ${score}/${current.length} · Thuộc: ${masteredIds.size}/${rawData.length}`;
+  document.getElementById('score').textContent = s;
+  document.getElementById('wrongCnt').textContent = wrongIds.size;
+}
+
+function render() {
+  score = 0; doneCount = 0;
+  const root = document.getElementById('quiz');
+  root.innerHTML = '';
+  current.forEach((item, idx) => {
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.dataset.qid = item._id;
+    const tag = topics.length > 1 && item.topic ? `<div class="tag">${item.topic}</div>` : '';
+    card.innerHTML = `${tag}<div><b>Câu ${idx+1}:</b> ${item.q}</div>`;
+    const exp = document.createElement('div');
+    exp.className = 'exp';
+    exp.textContent = item.explain || '';
+    let answered = false;
+
+    item.options.forEach((opt, oi) => {
+      const btn = document.createElement('button');
+      btn.className = 'opt';
+      btn.textContent = String.fromCharCode(65 + oi) + '. ' + opt;
+      btn.onclick = () => {
+        if (examMode) {
+          if (examSubmitted) return;
+          card.querySelectorAll('.opt').forEach(b => b.classList.remove('sel'));
+          btn.classList.add('sel');
+          examChoices[item._id] = oi;
+          updateBar();
+          return;
+        }
+        if (answered) return;
+        answered = true;
+        doneCount++;
+        const btns = card.querySelectorAll('.opt');
+        if (oi === item.answer) {
+          btn.classList.add('ok');
+          score++;
+          wrongIds.delete(item._id);
+          masteredIds.add(item._id);
+        } else {
+          btn.classList.add('bad');
+          if (btns[item.answer]) btns[item.answer].classList.add('ok');
+          wrongIds.add(item._id);
+          masteredIds.delete(item._id);
+        }
+        persist();
+        updateBar();
+        exp.style.display = 'block';
+      };
+      card.appendChild(btn);
+    });
+    card.appendChild(exp);
+    root.appendChild(card);
+  });
+  updateBar();
+}
+
+function startExam8Min() {
+  stopTimer();
+  examMode = true; examSubmitted = false; examChoices = {}; secLeft = 480;
+  document.getElementById('examResult').classList.add('hide');
+  const pool = rawData.map((x, i) => ({...x, _id: i}));
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  current = pool.slice(0, Math.min(12, pool.length));
+  document.getElementById('timerBadge').classList.remove('hide');
+  document.getElementById('submitExamBtn').classList.remove('hide');
+  render();
+  const tick = () => {
+    const m = String(Math.floor(secLeft / 60)).padStart(2, '0');
+    const s = String(secLeft % 60).padStart(2, '0');
+    document.getElementById('timerBadge').textContent = `⏱️ ${m}:${s}`;
+    if (secLeft <= 0) { submitExam(); return; }
+    secLeft--;
+  };
+  tick();
+  timerHandle = setInterval(tick, 1000);
+}
+
+function submitExam() {
+  if (!examMode || examSubmitted) return;
+  examSubmitted = true;
+  const used = 480 - Math.max(0, secLeft);
+  stopTimer();
+  score = 0;
+  document.querySelectorAll('#quiz .card').forEach((card, idx) => {
+    const item = current[idx];
+    const btns = card.querySelectorAll('.opt');
+    const chosen = examChoices[item._id];
+    btns.forEach(b => b.classList.remove('sel'));
+    if (chosen === item.answer) {
+      btns[chosen].classList.add('ok');
+      score++;
+      wrongIds.delete(item._id);
+      masteredIds.add(item._id);
+    } else {
+      if (chosen !== undefined && btns[chosen]) btns[chosen].classList.add('bad');
+      if (btns[item.answer]) btns[item.answer].classList.add('ok');
+      wrongIds.add(item._id);
+      masteredIds.delete(item._id);
+    }
+    card.querySelector('.exp').style.display = 'block';
+  });
+  persist();
+  const pt10 = (score * 10 / current.length).toFixed(1);
+  const mm = Math.floor(used / 60), ss = used % 60;
+  const res = document.getElementById('examResult');
+  res.textContent = `🎯 Kết quả thi thử 8 phút: ${score}/${current.length} câu (${pt10}/10 điểm) · Thời gian: ${mm}p${ss}s`;
+  res.classList.remove('hide');
+  updateBar();
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+function shuffleQuestions() {
+  stopTimer(); examMode = false;
+  document.getElementById('examResult').classList.add('hide');
+  for (let i = current.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [current[i], current[j]] = [current[j], current[i]];
+  }
+  render();
+}
+
+function retryWrong() {
+  stopTimer(); examMode = false;
+  document.getElementById('examResult').classList.add('hide');
+  if (!wrongIds.size) { alert('Tuyệt vời! Hiện không còn câu sai nào.'); return; }
+  current = rawData.map((x, i) => ({...x, _id: i})).filter(x => wrongIds.has(x._id));
+  render();
+}
+
+function resetAll() {
+  stopTimer(); examMode = false;
+  document.getElementById('examResult').classList.add('hide');
+  tf.value = '';
+  current = rawData.map((x, i) => ({...x, _id: i}));
+  render();
+}
+
+function applyFilter() {
+  stopTimer(); examMode = false;
+  document.getElementById('examResult').classList.add('hide');
+  const val = tf.value;
+  current = rawData.map((x, i) => ({...x, _id: i})).filter(x => !val || x.topic === val);
+  render();
+}
+
+render();
+</script>
+</body>
+</html>
